@@ -85,8 +85,7 @@
       <div type="diaryEntry" xml:id="Bae_TB_3_52"><head><date when="1898-09-22" type="diaryEntry"></date></head>
         <anchor xml:id="Bae_TB_3_5608"/>
         <addSpan spanTo="#Bae_TB_3_5510" type="insertion" xml:id="Bae_TB_3_61"/>
-        <p xml:id="Bae_TB_3_62">[handschriftlich:] " 
-          <orgName key="BotevonderYbbs" xml:id="Bae_TB_3_64">Bote von der Ybbs</orgName>", 
+        <p xml:id="Bae_TB_3_62">[handschriftlich:] "<orgName key="BotevonderYbbs" xml:id="Bae_TB_3_64">Bote von der Ybbs</orgName>", 
           <date when="1898-09-10" xml:id="Bae_TB_3_65">Samstag 10. 
             <choice xml:id="Bae_TB_3_66">
               <abbr xml:id="Bae_TB_3_67">Septbr.</abbr>
@@ -106,8 +105,7 @@
             </choice> Ybbs 
           </placeName> hatte sich hohen Besuches zu erfreuen. Am Freitag, den 
           <date when="1898-09-02" xml:id="Bae_TB_3_77">2. September</date> kam über Einladung der Sensenfabrikanten 
-          <placeName key="WaidhofenYbbs" ref="https://www.geonames.org/7871490/waidhofen-an-der-ybbs.html" xml:id="Bae_TB_3_78">Waidhofens</placeName>
-          <choice xml:id="Bae_TB_3_79">
+          <placeName key="WaidhofenYbbs" ref="https://www.geonames.org/7871490/waidhofen-an-der-ybbs.html" xml:id="Bae_TB_3_78">Waidhofens</placeName> <choice xml:id="Bae_TB_3_79">
             <abbr xml:id="Bae_TB_3_80">Se.</abbr>
             <expan xml:id="Bae_TB_3_81">Seine</expan>
           </choice> Excellenz der 
@@ -117,8 +115,7 @@
           <index xml:id="Bae_TB_3_85">
             <term key="Industrie" xml:id="Bae_TB_3_86">Kleineisenindustrie</term>
           </index> zu besichtigen. Am Bahnhofe wurde 
-          <persName key="BaernreitherJosephMaria" ref="https://d-nb.info/gnd/118505858" xml:id="Bae_TB_3_87">Se. 
-            <choice xml:id="Bae_TB_3_88">
+          <persName key="BaernreitherJosephMaria" ref="https://d-nb.info/gnd/118505858" xml:id="Bae_TB_3_87"><choice xml:id="Bae_TB_3_88">
               <abbr xml:id="Bae_TB_3_89">Se.</abbr>
               <expan xml:id="Bae_TB_3_90">Seine</expan>
             </choice> Excellenz 
@@ -141,17 +138,13 @@
             </choice> Excellenz 
           </persName> vom 
           <persName key="BraschL" xml:id="Bae_TB_3_105">Curator Director L. Brasch</persName> und 
-          <persName key="GrossauerH" xml:id="Bae_TB_3_106">Werkstättenleiter H.Grossauer</persName> empfangen. 
+          <persName key="GrossauerH" xml:id="Bae_TB_3_106">Werkstättenleiter H. Grossauer</persName> empfangen. 
         </p>
         <p xml:id="Bae_TB_3_107">An der Lehrwerkstätte wird gegenwärtig an 30 Lehrlinge praktischer Unterricht in Form und Zeitdauer gewöhnlicher Berufsarbeit, in der Werkzeugschlosserei ertheilt, nebenbei ist an dieser Anstalt mit Hilfe der von der Gewerbebeförderungsaction beigestellten Maschinen ein Hilfswerkstättendienst organisirt, der bezweckt, die Kleingewerbetreibenden mit auf maschinellem Wege, mittelst Fallwerken und Pressen, hergestellten Halbbfabrikaten zu versehen, welche bisher von Hand aus geschmiedet werden mußten. 
           <persName key="BaernreitherJosephMaria" ref="https://d-nb.info/gnd/118505858" xml:id="Bae_TB_3_108">Se. Excellenz</persName> interessirte sich hiefür ganz besonders und nahm mit großer Befriedigung die mit diesem Dienst bereits erzielten günstigen Resultate zur Kenntnis. In der von der 
           <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_TB_3_109">Kaiser Franz-Josef</persName> Stiftung den Gewerbetreibenden gegen sehr mäßigen Pachtzins zur Verfügung gestellten besteingerichteten Schleifereien konnte man fast alle in 
           <placeName key="WaidhofenYbbs" ref="https://www.geonames.org/7871490/waidhofen-an-der-ybbs.html" xml:id="Bae_TB_3_110">Waidhofen</placeName> erzeugten Werkzeuge, wie Zangen, Hämmer, Reifmesser, Feilen etc. bearbeitet sehen und auch eine Specialität der 
-          <placeName key="WaidhofenYbbs" ref="https://www.geonames.org/7871490/waidhofen-an-der-ybbs.html" xml:id="Bae_TB_3_111">Waidhofner</placeName>
-          <index xml:id="Bae_TB_3_112">
-            <term key="Industrie" xml:id="Bae_TB_3_113">Kleineisenindustrie</term>
-          </index>, die türkischen Rasiermesser, wovon jährlich ca. eine halbe Million Stück zu unglaublich billigen Preisen ( 
-          <choice xml:id="Bae_TB_3_114">
+          <placeName key="WaidhofenYbbs" ref="https://www.geonames.org/7871490/waidhofen-an-der-ybbs.html" xml:id="Bae_TB_3_111">Waidhofner</placeName> Kleineisenindustrie, die türkischen Rasiermesser, wovon jährlich ca. eine halbe Million Stück zu unglaublich billigen Preisen (<choice xml:id="Bae_TB_3_114">
             <abbr xml:id="Bae_TB_3_115">pr.</abbr>
             <expan xml:id="Bae_TB_3_116">pro</expan>
           </choice> Dutzend 60 Kreuzer) nach dem Orient exportirt werden. 
@@ -168,7 +161,7 @@
           </index> einer neuen, in einem kühnen Bogen von 43 Meter Spannweite die Ybbs übersetzenden Brücke zwischen 
           <placeName key="WaidhofenYbbs" ref="https://www.geonames.org/7871490/waidhofen-an-der-ybbs.html" xml:id="Bae_TB_3_124">Waidhofen</placeName> und 
           <placeName key="ZellYbbs" ref="https://www.geonames.org/2760630/zell-an-der-ybbs.html" xml:id="Bae_TB_3_125">Zell</placeName>, die nach System 
-          <persName key="MonierJoseph" ref="https://d-nb.info/gnd/124001653" xml:id="Bae_TB_3_126">LeMonier</persName> aus Cementguß hergestellt wird. – Nach einem Dejeuner im Hotel "zum goldenen Löwen" begab sich 
+          <persName key="MonierJoseph" ref="https://d-nb.info/gnd/124001653" xml:id="Bae_TB_3_126">Le Monier</persName> aus Cementguß hergestellt wird. – Nach einem Dejeuner im Hotel "zum goldenen Löwen" begab sich 
           <persName key="BaernreitherJosephMaria" ref="https://d-nb.info/gnd/118505858" xml:id="Bae_TB_3_127">
             <choice xml:id="Bae_TB_3_128">
               <abbr xml:id="Bae_TB_3_129">Se.</abbr>
@@ -299,10 +292,10 @@
             </choice> Fehrmüller 
           </persName>
           <choice xml:id="Bae_TB_3_152">
-            <abbr xml:id="Bae_TB_3_153">u.Co.</abbr>
+            <abbr xml:id="Bae_TB_3_153">u. Co.</abbr>
             <expan xml:id="Bae_TB_3_154">und Compagnie</expan>
           </choice> und die Drahtwarenfabrik von 
-          <persName key="SchroeckenfuchsFranz" xml:id="Bae_TB_3_155">Franz Schröckenfuchs</persName>besichtigt, in welch letzterer eine höchst ingeniöse amerikanischeStacheldrahtmaschine das besondere Interesse 
+          <persName key="SchroeckenfuchsFranz" xml:id="Bae_TB_3_155">Franz Schröckenfuchs</persName> besichtigt, in welch letzterer eine höchst ingeniöse amerikanische Stacheldrahtmaschine das besondere Interesse 
           <persName key="BaernreitherJosephMaria" ref="https://d-nb.info/gnd/118505858" xml:id="Bae_TB_3_156">
             <choice xml:id="Bae_TB_3_157">
               <abbr xml:id="Bae_TB_3_158">Sr.</abbr>
@@ -319,21 +312,17 @@
             <choice xml:id="Bae_TB_3_165">
               <abbr xml:id="Bae_TB_3_166">Mich.</abbr>
               <expan xml:id="Bae_TB_3_167">Michael</expan>
-            </choice> Zeitlinger 
-          </persName>, die ebenfalls den modernen Anforderungen entsprechend neu umgebaut und eingerichtet ist, per Tag an 400 Stück Sensen und Strohmesser erzeugt, die alle nach 
+            </choice> Zeitlinger</persName>, die ebenfalls den modernen Anforderungen entsprechend neu umgebaut und eingerichtet ist, per Tag an 400 Stück Sensen und Strohmesser erzeugt, die alle nach 
           <placeName key="Russland" ref="https://www.geonames.org/2017370/russian-federation.html" xml:id="Bae_TB_3_168">Rußland</placeName> und dem Orient exportiert werden. 
           <persName key="ZeitlingerMichael" xml:id="Bae_TB_3_169">Herr 
             <choice xml:id="Bae_TB_3_170">
               <abbr xml:id="Bae_TB_3_171">Mich.</abbr>
               <expan xml:id="Bae_TB_3_172">Michael</expan>
-            </choice> Zeitlinger 
-          </persName> nahm auch Veranlassung, 
-          <persName key="BaernreitherJosephMaria" ref="https://d-nb.info/gnd/118505858" xml:id="Bae_TB_3_173">
+            </choice> Zeitlinger</persName> nahm auch Veranlassung, <persName key="BaernreitherJosephMaria" ref="https://d-nb.info/gnd/118505858" xml:id="Bae_TB_3_173">
             <choice xml:id="Bae_TB_3_174">
               <abbr xml:id="Bae_TB_3_175">Sr.</abbr>
               <expan xml:id="Bae_TB_3_176">Seiner</expan>
-            </choice> Excellenz 
-          </persName> die von einer Studienreise in 
+            </choice> Excellenz</persName> die von einer Studienreise in 
           <placeName key="Schweden" ref="https://www.geonames.org/2661886/kingdom-of-sweden.html" xml:id="Bae_TB_3_177">Schweden</placeName> mitgebrachten Muster der Erzeugnisse der hochentwickelten 
           <index xml:id="Bae_TB_3_178">
             <term key="Industrie" xml:id="Bae_TB_3_179">Kleineisenindustrie</term>
@@ -342,14 +331,12 @@
             <choice xml:id="Bae_TB_3_181">
               <abbr xml:id="Bae_TB_3_182">Se.</abbr>
               <expan xml:id="Bae_TB_3_183">Seine</expan>
-            </choice> Excellenz 
-          </persName> mit hohem Interesse die Mittheilung entgegennahm, daß die junge 
+            </choice> Excellenz</persName> mit hohem Interesse die Mittheilung entgegennahm, daß die junge 
           <index xml:id="Bae_TB_3_184">
             <term key="Industrie" xml:id="Bae_TB_3_185">schwedische Kleineisenindustrie</term>
           </index> der uralten österreichischen in vielen Zweigen weit überlegen ist. 
         </p>
-        <p xml:id="Bae_TB_3_186">Von hier gieng es in flotter einstündiger Wagenfahrt 
-          <placeName key="Ybbsitz" ref="https://www.geonames.org/2760770/ybbsitz.html" xml:id="Bae_TB_3_187">Ybbsitz</placeName>. Es befinden sich dort über 30 Hammerwerke und Sägewerke und zahlreiche Werkstätten, in welchen Hacken, Beile, Hämmer, Zangen und Werkzeuge aller Art erzeugt werden. – 
+        <p xml:id="Bae_TB_3_186">Von hier gieng es in flotter einstündiger Wagenfahrt nach <placeName key="Ybbsitz" ref="https://www.geonames.org/2760770/ybbsitz.html" xml:id="Bae_TB_3_187">Ybbsitz</placeName>. Es befinden sich dort über 30 Hammerwerke und Sägewerke und zahlreiche Werkstätten, in welchen Hacken, Beile, Hämmer, Zangen und Werkzeuge aller Art erzeugt werden. – 
           <persName key="BaernreitherJosephMaria" ref="https://d-nb.info/gnd/118505858" xml:id="Bae_TB_3_188">
             <choice xml:id="Bae_TB_3_189">
               <abbr xml:id="Bae_TB_3_190">Se.</abbr>
@@ -360,8 +347,7 @@
           <index xml:id="Bae_TB_3_193">
             <term key="Arbeiter" xml:id="Bae_TB_3_194">Arbeiterverhältnisse</term>
           </index>. Die 
-          <placeName key="Ybbsitz" ref="https://www.geonames.org/2760770/ybbsitz.html" xml:id="Bae_TB_3_195">Ybbsitzer</placeName>
-          <index xml:id="Bae_TB_3_196">
+          <placeName key="Ybbsitz" ref="https://www.geonames.org/2760770/ybbsitz.html" xml:id="Bae_TB_3_195">Ybbsitzer</placeName> <index xml:id="Bae_TB_3_196">
             <term key="Industrie" xml:id="Bae_TB_3_197">Industrie</term>
           </index> zeigt im großen Ganzen noch ein Bild aus den alten patriarchalischen Zeiten. Der fast durchwegs noch geübte handwerksmäßige Betrieb kann selbstverständlich der Maschinenarbeit nur schwer mehr Stand halten. Hoffentlich wird aber hier der eben jetzt im Bau begriffene Flügel der Ybbsthalbahn nach 
           <placeName key="Ybbsitz" ref="https://www.geonames.org/2760770/ybbsitz.html" xml:id="Bae_TB_3_198">Ybbsitz</placeName> Wandel schaffen; allgemein aber war der Eindruck, daß in 
@@ -378,7 +364,7 @@
           <persName key="SmrzkaC" xml:id="Bae_TB_3_206">C. Smrzka</persName> in Schütt besichtigt, die durch ihre musterhafte Ordnung und überall herrschende Reinlichkeit den besten Eindruck machte, welche ihre Prima-Qualität-Erzeugnisse fast ausschließlich nach 
           <placeName key="England" ref="https://www.geonames.org/2635167/united-kingdom-of-great-britain-and-northern-ireland.html" xml:id="Bae_TB_3_208">England</placeName> exportiert. 
         </p>
-        <p xml:id="Bae_TB_3_209">Es war schon Dunkelheit eingebrochen, als man nach 7 Uhr abends bei der großartig angelegten, musterhaft eingerichteten Feilen- und Werkzeugfabrik "Böhlerwerk" der Firma Gebr. Böhler &amp; Com.einlangte, die nunmehr bei electrischem Lichte eingehend besichtigt wurde. Der Chef des Hauses, 
+        <p xml:id="Bae_TB_3_209">Es war schon Dunkelheit eingebrochen, als man nach 7 Uhr abends bei der großartig angelegten, musterhaft eingerichteten Feilen- und Werkzeugfabrik "Böhlerwerk" der Firma Gebr. Böhler &amp; Com. einlangte, die nunmehr bei electrischem Lichte eingehend besichtigt wurde. Der Chef des Hauses, 
           <persName key="BoehlerAlbert" ref="https://d-nb.info/gnd/143619993" xml:id="Bae_TB_3_210">Industrierath Albert Böhler</persName> empfieng 
           <persName key="BaernreitherJosephMaria" ref="https://d-nb.info/gnd/118505858" xml:id="Bae_TB_3_211">
             <choice xml:id="Bae_TB_3_212">
@@ -388,7 +374,7 @@
           </persName> und geleitete ihn persönlich durch alle Räume der Fabrik. Diese Fabrik, welche per Monat circa 2–3 Waggon Feilen und 1–2 Waggon Qualitätswerkzeuge (Bergwerksgezähe, Maschinenmesser, Magnete für Electricitätswerke etc.) erzeugt, steht in Bezug auf Einrichtung und Betrieb unbedingt auf der Höhe der Zeit, und dürfte das hervorragendste dieser Branche in 
           <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_TB_3_215">Oesterreich</placeName> sein, der größte Theil der Erzeugnisse wird exportiert und zwar nach 
           <placeName key="Russland" ref="https://www.geonames.org/2017370/russian-federation.html" xml:id="Bae_TB_3_216">Rußland</placeName>, 
-          <placeName key="Deutschland" ref="https://www.geonames.org/2921044/federal-republic-of-germany.html" xml:id="Bae_TB_3_217">Deutschland</placeName>
+          <placeName key="Deutschland" ref="https://www.geonames.org/2921044/federal-republic-of-germany.html" xml:id="Bae_TB_3_217">Deutschland</placeName>, 
           <placeName key="Frankreich" ref="https://www.geonames.org/3017382/republic-of-france.html" xml:id="Bae_TB_3_218">Frankreich</placeName> etc., weil diese Firma mit den ersten deutschen und englischen Firmen mit Erfolg concurriert, was 
           <persName key="BaernreitherJosephMaria" ref="https://d-nb.info/gnd/118505858" xml:id="Bae_TB_3_219">
             <choice xml:id="Bae_TB_3_220">
@@ -399,7 +385,7 @@
           <choice xml:id="Bae_TB_3_223">
             <abbr xml:id="Bae_TB_3_224">ca.</abbr>
             <expan xml:id="Bae_TB_3_225">cirka</expan>
-          </choice>ca. 400 
+          </choice> 400 
           <index xml:id="Bae_TB_3_226">
             <term key="Arbeiter" xml:id="Bae_TB_3_227">Arbeiter</term>
           </index>, sie ist noch in beständiger Entwicklung begriffen und es interessierte 
@@ -485,8 +471,7 @@
           </persName> drückte auch 
           <persName key="BoehlerAlbert" ref="https://d-nb.info/gnd/143619993" xml:id="Bae_TB_3_237">Herrn Böhler</persName> über den Unternehmungsgeist der Firma die vollste Anerkennung aus. 
         </p>
-        <p xml:id="Bae_TB_3_238">Die Besichtigung dieser Fabrik bildete den Schluß des reichen Programmes der Excursion, während welcher 
-          <persName key="BaernreitherJosephMaria" ref="https://d-nb.info/gnd/118505858" xml:id="Bae_TB_3_239">Se. Excellenz</persName> eine staunenswerte Agilität, ein unermüdetes Interesse und rasche und richtige Auffassung für alles sich darbietende bekundete. 
+        <p xml:id="Bae_TB_3_238">Die Besichtigung dieser Fabrik bildete den Schluß des reichen Programmes der Excursion, während welcher <persName key="BaernreitherJosephMaria" ref="https://d-nb.info/gnd/118505858" xml:id="Bae_TB_3_239">Se. Excellenz</persName> eine staunenswerte Agilität, ein unermüdetes Interesse und rasche und richtige Auffassung für alles sich darbietende bekundete. 
         </p>
         <p xml:id="Bae_TB_3_240">
           <persName key="BaernreitherJosephMaria" ref="https://d-nb.info/gnd/118505858" xml:id="Bae_TB_3_241">Se. Excellenz</persName> sprach zum Schlusse an den Leiter der Excursion, 
@@ -564,20 +549,17 @@
           </choice> Volkswirtschaft sind unermesslich. Eine 
           <index xml:id="Bae_TB_3_380">
             <term key="Industrie" xml:id="Bae_TB_3_381">Industrie</term>
-          </index>
-          <choice xml:id="Bae_TB_3_382">
+          </index> <choice xml:id="Bae_TB_3_382">
             <abbr xml:id="Bae_TB_3_383">u.</abbr>
             <expan xml:id="Bae_TB_3_384">und</expan>
           </choice> Gewerbepolitik müsste sozusagen mit den Grundsätzen der verschiedensten wirtschaftlichen Entwicklungsstufen parallel arbeiten je nachdem es sich um diese oder jene Gegend des Reiches handelt. Im Norden von 
-          <placeName key="Boehmen" ref="https://www.geonames.org/3078198/cechy.html" xml:id="Bae_TB_3_385">Böhmen</placeName>
-          <choice xml:id="Bae_TB_3_386">
+          <placeName key="Boehmen" ref="https://www.geonames.org/3078198/cechy.html" xml:id="Bae_TB_3_385">Böhmen</placeName> <choice xml:id="Bae_TB_3_386">
             <abbr xml:id="Bae_TB_3_387">u.</abbr>
             <expan xml:id="Bae_TB_3_388">und</expan>
           </choice> ähnlich entwickelten Gauen mit den modernsten Ideen der 
           <index xml:id="Bae_TB_3_389">
             <term key="Industrie" xml:id="Bae_TB_3_390">Industrie</term>
-          </index>
-          <choice xml:id="Bae_TB_3_391">
+          </index> <choice xml:id="Bae_TB_3_391">
             <abbr xml:id="Bae_TB_3_392">u.</abbr>
             <expan xml:id="Bae_TB_3_393">und</expan>
           </choice> socialen Förderung, Expansion, Export, Absatz, energische Verbesserung der Lebenslage der 
@@ -594,8 +576,7 @@
           <choice xml:id="Bae_TB_3_401">
             <abbr xml:id="Bae_TB_3_402">u.</abbr>
             <expan xml:id="Bae_TB_3_403">und</expan>
-          </choice>
-          <index xml:id="Bae_TB_3_404">
+          </choice> <index xml:id="Bae_TB_3_404">
             <term key="Arbeiter" xml:id="Bae_TB_3_405">Arbeiter</term>
           </index> bauen 
           <choice xml:id="Bae_TB_3_406">
@@ -624,8 +605,7 @@
             </choice>
           </placeName> oder 
           <add place="across" xml:id="Bae_TB_3_425">noch ausgeprägter</add> in 
-          <placeName key="Neumarktl" ref="https://www.geonames.org/3188687/obcina-trzic.html" xml:id="Bae_TB_3_426">Neumarktl</placeName>
-          <add place="across" xml:id="Bae_TB_3_427">gefunden habe</add>; eine Bevölkerung die arm 
+          <placeName key="Neumarktl" ref="https://www.geonames.org/3188687/obcina-trzic.html" xml:id="Bae_TB_3_426">Neumarktl</placeName> <add place="across" xml:id="Bae_TB_3_427">gefunden habe</add>; eine Bevölkerung die arm 
           <choice xml:id="Bae_TB_3_428">
             <abbr xml:id="Bae_TB_3_429">u.</abbr>
             <expan xml:id="Bae_TB_3_430">und</expan>
@@ -694,8 +674,7 @@
           <pb facs="#F_K-4_Bae_TB_3_013" n="5v" xml:id="Bae_TB_3_5332"/>
           <note type="editorial" xml:id="Bae_TB_3_5333">Diese Seite ist leer.</note>
           <pb facs="#F_K-4_Bae_TB_3_014" n="6r" xml:id="Bae_TB_3_477"/>war die See und nichts trübte unsere rasche Fahrt. Gerade um Mittag kamen wir nach 
-          <placeName key="Trau" ref="https://www.geonames.org/3188763/trogir.html" xml:id="Bae_TB_3_478">Trau</placeName>, wo ich anlegen lies 
-          <app from="#Bae_MF_2_1420" type="equal" xml:id="Bae_TB_3_479">
+          <placeName key="Trau" ref="https://www.geonames.org/3188763/trogir.html" xml:id="Bae_TB_3_478">Trau</placeName>, wo ich anlegen lies<app from="#Bae_MF_2_1420" type="equal" xml:id="Bae_TB_3_479">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_480">Wir lichteten bei glatter See und guten Wetteraspekten sofort die Anker und steuerten in den Quarnero hinaus mit der Bestimmung direkt nach Spalato. Lange blieben wir noch auf der Schiffsbrücke, die verschiedenen Leuchtfeuer beobachtend. Am andern Morgen waren wir, als ich ziemlich zeitlich das Deck betrat schon über Zara hinaus, dessen Häuserzeile am Quai im Sonnenlicht noch sichtbar war. Spiegelglatt war die See und nichts trübte unsere rasche Fahrt. Gerade um Mittag kamen wir nach Trau, wo ich anlegen ließ</rdg>
           </app>
           <anchor xml:id="Bae_TB_3_481"/>, da ich dieses alte Städtchen noch nicht kannte 
@@ -721,8 +700,7 @@
           <anchor xml:id="Bae_TB_3_496"/>Der Hafen in seiner natürlichen Configuration und der Möglichkeit seiner Erweiterung, der Verkehr in demselben, die vorhandnen Anfänge einer 
           <index xml:id="Bae_TB_3_497">
             <term key="Industrie" xml:id="Bae_TB_3_498">Industrie</term>
-          </index>
-          <choice xml:id="Bae_TB_3_499">
+          </index> <choice xml:id="Bae_TB_3_499">
             <abbr xml:id="Bae_TB_3_500">u.</abbr>
             <expan xml:id="Bae_TB_3_501">und</expan>
           </choice> des Gewerbes sowie die Möglichkeit der Ausdehnung, der Weinhandel mit seinen verschiedenen Beziehungen endlich die Communication, vor Allem die Bahnfrage – das waren die Dinge, über die ich mich durch persönlichen Verkehr mit den masgebenden 
@@ -745,8 +723,7 @@
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_515">Von der</rdg>
           </app>
           <anchor xml:id="Bae_TB_3_516"/>Lebensfrage 
-          <placeName key="Spalato" ref="https://www.geonames.org/3190261/split.html" xml:id="Bae_TB_3_517">Spalato's</placeName>
-          <app from="#Bae_MF_2_1456" type="equal" xml:id="Bae_TB_3_518">
+          <placeName key="Spalato" ref="https://www.geonames.org/3190261/split.html" xml:id="Bae_TB_3_517">Spalato's</placeName> <app from="#Bae_MF_2_1456" type="equal" xml:id="Bae_TB_3_518">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_519">Lebensfrage Spalatos</rdg>
           </app>
           <anchor xml:id="Bae_TB_3_520"/>ist die Bahnverbindung 
@@ -799,8 +776,7 @@
           </choice> mit der Eisenbahnstation in Verbindung zu bringen – wenn das Bedürfniss vorhanden wäre. Das kann aber nur mit einem 
           <index xml:id="Bae_TB_3_556">
             <term key="Infrastrukturprojekte" xml:id="Bae_TB_3_557">Bahnbau</term>
-          </index>
-          <choice xml:id="Bae_TB_3_558">
+          </index> <choice xml:id="Bae_TB_3_558">
             <abbr xml:id="Bae_TB_3_559">u.</abbr>
             <expan xml:id="Bae_TB_3_560">und</expan>
           </choice> Hebung des Verkehres kommen. Als wir Mittags ankamen, war der Hafen fast leer. Gegen Abend 
@@ -850,8 +826,7 @@
             <abbr xml:id="Bae_TB_3_593">u.</abbr>
             <expan xml:id="Bae_TB_3_594">und</expan>
           </choice> versteckt. Der Streit ob das Museum schliesslich in 
-          <placeName key="Spalato" ref="https://www.geonames.org/3190261/split.html" xml:id="Bae_TB_3_595">Spalato</placeName>
-          <choice xml:id="Bae_TB_3_596">
+          <placeName key="Spalato" ref="https://www.geonames.org/3190261/split.html" xml:id="Bae_TB_3_595">Spalato</placeName> <choice xml:id="Bae_TB_3_596">
             <abbr xml:id="Bae_TB_3_597">o.</abbr>
             <expan xml:id="Bae_TB_3_598">oder</expan>
           </choice> in 
@@ -875,13 +850,11 @@
           <note type="editorial" xml:id="Bae_TB_3_5339">Diese Seite ist leer.</note>
           <pb facs="#F_K-4_Bae_TB_3_020" n="9r" xml:id="Bae_TB_3_611"/>wir speisten in der herrlichen Luft. 
           <persName key="BulicFrane" ref="https://d-nb.info/gnd/119403137" xml:id="Bae_TB_3_612">Bulić</persName> der mit dem 
-          <persName key="PichlerAlexander" xml:id="Bae_TB_3_613">Bezirkshauptmann</persName>
-          <choice xml:id="Bae_TB_3_614">
+          <persName key="PichlerAlexander" xml:id="Bae_TB_3_613">Bezirkshauptmann</persName> <choice xml:id="Bae_TB_3_614">
             <abbr xml:id="Bae_TB_3_615">u.</abbr>
             <expan xml:id="Bae_TB_3_616">und</expan>
           </choice> dem Hafencapitän mein Gast war, erzählte ununterbrochen von 
-          <placeName key="Spalato" ref="https://www.geonames.org/3190261/split.html" xml:id="Bae_TB_3_617">Spalato</placeName>
-          <choice xml:id="Bae_TB_3_618">
+          <placeName key="Spalato" ref="https://www.geonames.org/3190261/split.html" xml:id="Bae_TB_3_617">Spalato</placeName> <choice xml:id="Bae_TB_3_618">
             <abbr xml:id="Bae_TB_3_619">u.</abbr>
             <expan xml:id="Bae_TB_3_620">und</expan>
           </choice>
@@ -902,7 +875,7 @@
           <choice xml:id="Bae_TB_3_632">
             <abbr xml:id="Bae_TB_3_633">u.</abbr>
             <expan xml:id="Bae_TB_3_634">und</expan>
-          </choice> steuerten in die blaue spiegelglatte See hinaus. Das günstige Wetterbenützten wir um auf unserem Wege nach 
+          </choice> steuerten in die blaue spiegelglatte See hinaus. Das günstige Wetter benützten wir um auf unserem Wege nach 
           <placeName key="Zara" ref="https://www.geonames.org/11055010/zadar.html" xml:id="Bae_TB_3_635">Zara</placeName> zwei Seeleuchten zu besuchen. Die eine, 
           <placeName key="Mulo" ref="https://www.geonames.org/3194668/hrid-mulo.html" xml:id="Bae_TB_3_636">Mulo</placeName>, liegt über die 
           <placeName key="PuntaPlanka" ref="https://www.geonames.org/3193153/rt-ploca.html" xml:id="Bae_TB_3_637">Punta Planka</placeName> hinaus in offener See auf einem kleinen Felsen, auf dem kein Grashalm wächst. Bei Sciroccostürmen schlagen die Wellen bis zum ersten Stock des Gebäudes, das auf dem höchsten Punkt des Felsens steht. Ich kroch im Leuchtturm bis hinauf 
@@ -921,10 +894,9 @@
           <del rendition="#s" xml:id="Bae_TB_3_647">10</del>
           <add place="across" xml:id="Bae_TB_3_648">6</add> Jahren, das aber die salzige Existenz nicht verträgt, weswegen der Mann auch um Versetzung auf einen andern Posten bat. 
         </p>
-        <p xml:id="Bae_TB_3_649">
           <pb facs="#F_K-4_Bae_TB_3_021" n="9v" xml:id="Bae_TB_3_5340"/>
           <note type="editorial" xml:id="Bae_TB_3_5341">Diese Seite ist leer.</note>
-          <pb facs="#F_K-4_Bae_TB_3_022" n="10r" xml:id="Bae_TB_3_650"/>Im Kanal von 
+          <pb facs="#F_K-4_Bae_TB_3_022" n="10r" xml:id="Bae_TB_3_650"/><p xml:id="Bae_TB_3_649">Im Kanal von 
           <placeName key="Zara" ref="https://www.geonames.org/11055010/zadar.html" xml:id="Bae_TB_3_651">Zara</placeName> gingen wir dann noch einmal ans Land. Auf einer kleinen Insel 
           <placeName key="SvetaKatarina" ref="https://www.geonames.org/3204121/biograd-na-moru.html" xml:id="Bae_TB_3_652">S. Katarina</placeName> eine Seeleuchte geringerer Ordnung, die darin besteht dass der Assistent eine grosse Lampe auf einem Gestell aus einem Fenster herausrückt. Hier sah es schon heimlicher aus. Die Insel ziemlich geräumig. Die Familie hatte gerodet 
           <choice xml:id="Bae_TB_3_653">
@@ -946,18 +918,14 @@
           </app>
           <anchor xml:id="Bae_TB_3_665"/>in 
           <placeName key="Zara" ref="https://www.geonames.org/11055010/zadar.html" xml:id="Bae_TB_3_666">Zara</placeName> betrug nur ein paar Stunden. Besuch beim 
-          <persName key="EmilDavidRhonfeld" ref="https://d-nb.info/gnd/136325106" xml:id="Bae_TB_3_667">Statthalter</persName>
-          <choice xml:id="Bae_TB_3_668">
+          <persName key="EmilDavidRhonfeld" ref="https://d-nb.info/gnd/136325106" xml:id="Bae_TB_3_667">Statthalter</persName> <choice xml:id="Bae_TB_3_668">
             <abbr xml:id="Bae_TB_3_669">u.</abbr>
             <expan xml:id="Bae_TB_3_670">und</expan>
-          </choice>
-          <persName key="BulatGajo" ref="https://d-nb.info/gnd/143917242" xml:id="Bae_TB_3_671">Landeshauptmann</persName>, Empfang des 
-          <persName key="TrigariNicolo" xml:id="Bae_TB_3_672">Podesta</persName>
-          <choice xml:id="Bae_TB_3_673">
+          </choice> <persName key="BulatGajo" ref="https://d-nb.info/gnd/143917242" xml:id="Bae_TB_3_671">Landeshauptmann</persName>, Empfang des 
+          <persName key="TrigariNicolo" xml:id="Bae_TB_3_672">Podesta</persName> <choice xml:id="Bae_TB_3_673">
             <abbr xml:id="Bae_TB_3_674">u.</abbr>
             <expan xml:id="Bae_TB_3_675">und</expan>
-          </choice>
-          <persName key="PerliniGiuseppe" xml:id="Bae_TB_3_676">Handelskammerpräsidenten</persName>, Besichtigung der Maraschinfabriken Drioli 
+          </choice> <persName key="PerliniGiuseppe" xml:id="Bae_TB_3_676">Handelskammerpräsidenten</persName>, Besichtigung der Maraschinfabriken Drioli 
           <choice xml:id="Bae_TB_3_677">
             <abbr xml:id="Bae_TB_3_678">u.</abbr>
             <expan xml:id="Bae_TB_3_679">und</expan>
@@ -985,12 +953,10 @@
           </choice> wärmer als in 
           <placeName key="Spalato" ref="https://www.geonames.org/3190261/split.html" xml:id="Bae_TB_3_696">Spalato</placeName>. 
         </p>
-        <p xml:id="Bae_TB_3_697">
           <pb facs="#F_K-4_Bae_TB_3_023" n="10v" xml:id="Bae_TB_3_5342"/>
           <note type="editorial" xml:id="Bae_TB_3_5343">Diese Seite ist leer.</note>
-          <pb facs="#F_K-4_Bae_TB_3_024" n="11r" xml:id="Bae_TB_3_698"/>Bei völliger Dunkelheit verliessen wir 
-          <placeName key="Zara" ref="https://www.geonames.org/11055010/zadar.html" xml:id="Bae_TB_3_699">Zara</placeName>
-          <choice xml:id="Bae_TB_3_700">
+          <pb facs="#F_K-4_Bae_TB_3_024" n="11r" xml:id="Bae_TB_3_698"/><p xml:id="Bae_TB_3_697">Bei völliger Dunkelheit verliessen wir 
+          <placeName key="Zara" ref="https://www.geonames.org/11055010/zadar.html" xml:id="Bae_TB_3_699">Zara</placeName> <choice xml:id="Bae_TB_3_700">
             <abbr xml:id="Bae_TB_3_701">u.</abbr>
             <expan xml:id="Bae_TB_3_702">und</expan>
           </choice> setzten uns zu Tisch, den der Koch mit einem auf 
@@ -1027,7 +993,7 @@
             <abbr xml:id="Bae_TB_3_727">u.</abbr>
             <expan xml:id="Bae_TB_3_728">und</expan>
           </choice> deutscher Unternehmungsgeist einen grossen Culturfortschritt durchzufüren im Begriffe ist. Vordem war die 
-          <placeName key="BrionischeInseln" ref="https://www.geonames.org/3203300/brijuni.html" xml:id="Bae_TB_3_729">Insel</placeName> mit Buschwerk und geringen Olivenpflanzungen bedeckt, jetzt sind Rodungen gemacht, Strassen gebaut, grosse Weingärten angelegt, eine Kellerei, eine Meierei gebaut, Milch 
+          <placeName key="BrionischeInseln" ref="https://www.geonames.org/3203300/brijuni.html" xml:id="Bae_TB_3_729">Insel</placeName> mit Buschwerk und geringen Olivenpflanzungen bedeckt, jetzt sind Rodungen gemacht, Strassen gebaut, grosse Weingärten angelegt, eine Kellerei, eine Meierei gebaut, Milch- 
           <pb facs="#F_K-4_Bae_TB_3_025" n="11v" xml:id="Bae_TB_3_5344"/>
           <note type="editorial" xml:id="Bae_TB_3_5345">Diese Seite ist leer.</note>
           <pb facs="#F_K-4_Bae_TB_3_026" n="12r" xml:id="Bae_TB_3_730"/>wirtschaft 
@@ -1147,15 +1113,14 @@
             <index xml:id="Bae_TB_3_814">
               <term key="Ausgleichsverhandlungen" xml:id="Bae_TB_3_815"/>
             </index>
-          </index>. Ich will diesen Dingen abgesonderte Capitel widmen, um die Entwicklung dieser Fragen für jede einzeln dazustellen, vorher aber ein Bild der 
+          </index>. Ich will diesen Dingen abgesonderte Capitel widmen, um die Entwicklung dieser Fragen für jede einzeln darzustellen, vorher aber ein Bild der 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_816">Thunischen</persName> Politik mit ihren Ansätzen zum Guten, mit ihren Rückfällen, ihren Schwankungen 
           <choice xml:id="Bae_TB_3_817">
             <abbr xml:id="Bae_TB_3_818">u.</abbr>
             <expan xml:id="Bae_TB_3_819">und</expan>
           </choice> ihrer zeitweiligen 
           <app from="#Bae_MF_2_1608" type="equal" xml:id="Bae_TB_3_820">
-            <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_821">II. Die Perpetien der Thun'schen Politik. Im Frühjahr und Sommer 
-              <date when="1898" xml:id="Bae_TB_3_822">1898</date> liefen einige Angelegenheiten parallell, ineinandergreifend, sich teilweise bedingend und hemmend: die Versuche, das Parlament arbeitsfähig zu machen, die Verhandlungen und Pläne wegen der Sprachenverordnungen, die Notwendigkeit, den § 14 der Verfassung in Anwendung zu bringen und vor allem die Ausgleichsverhandlungen mit Ungarn. Ich will diesen Dingen abgesonderte Kapitel widmen, um die Entwicklung dieser Fragen für jede einzelne dazustellen, vorher aber ein Bild der Thun'schen Politik mit ihren Ansätzen zum Guten, mit ihren Rückfällen, ihren Schwankungen und ihrer zeitweiligen 
+            <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_821">II. Die Perpetien der Thun'schen Politik. Im Frühjahr und Sommer 1898 liefen einige Angelegenheiten parallell, ineinandergreifend, sich teilweise bedingend und hemmend: die Versuche, das Parlament arbeitsfähig zu machen, die Verhandlungen und Pläne wegen der Sprachenverordnungen, die Notwendigkeit, den § 14 der Verfassung in Anwendung zu bringen und vor allem die Ausgleichsverhandlungen mit Ungarn. Ich will diesen Dingen abgesonderte Kapitel widmen, um die Entwicklung dieser Fragen für jede einzelne darzustellen, vorher aber ein Bild der Thun'schen Politik mit ihren Ansätzen zum Guten, mit ihren Rückfällen, ihren Schwankungen und ihrer zeitweiligen 
             </rdg>
           </app>
           <anchor xml:id="Bae_TB_3_823"/>völligen 
@@ -1174,11 +1139,10 @@
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_833">.</rdg>
           </app>
         </p>
-        <p xml:id="Bae_TB_3_834">
-          <anchor xml:id="Bae_TB_3_835"/>
           <pb facs="#F_K-4_Bae_TB_3_029" n="13v" xml:id="Bae_TB_3_5348"/>
           <note type="editorial" xml:id="Bae_TB_3_5349">Diese Seite ist leer.</note>
-          <pb facs="#F_K-4_Bae_TB_3_030" n="14r" xml:id="Bae_TB_3_836"/>Eingehend habe ich nicht nur vor meinem Eintritt ins Cabinett sondern auch nachher 
+          <pb facs="#F_K-4_Bae_TB_3_030" n="14r" xml:id="Bae_TB_3_836"/><p xml:id="Bae_TB_3_834">
+          <anchor xml:id="Bae_TB_3_835"/>Eingehend habe ich nicht nur vor meinem Eintritt ins Cabinett sondern auch nachher 
           <choice xml:id="Bae_TB_3_837">
             <abbr xml:id="Bae_TB_3_838">u.</abbr>
             <expan xml:id="Bae_TB_3_839">und</expan>
@@ -1197,10 +1161,10 @@
           </choice> folgte den Regungen des kaiserlichen Willens, suchte ihnen sogar zuvorzukommen, statt an dieser Stelle Vorurteile zu zerstreuen, die Dinge zu schildern wie sie sind, selbst auf die Gefahr hin, durch diese Schilderungen momentan 
           <hi rendition="#ul" xml:id="Bae_TB_3_850">nicht</hi> zu gefallen. 
         </p>
-        <p xml:id="Bae_TB_3_851">
+        
           <pb facs="#F_K-4_Bae_TB_3_031" n="14v" xml:id="Bae_TB_3_5350"/>
           <note type="editorial" xml:id="Bae_TB_3_5351">Diese Seite ist leer.</note>
-          <pb facs="#F_K-4_Bae_TB_3_032" n="15r" xml:id="Bae_TB_3_852"/>Die erste Erklärung die 
+          <pb facs="#F_K-4_Bae_TB_3_032" n="15r" xml:id="Bae_TB_3_852"/><p xml:id="Bae_TB_3_851">Die erste Erklärung die 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_853">Thun</persName> im 
           <orgName key="Reichsrat" ref="https://d-nb.info/gnd/35882-4" xml:id="Bae_TB_3_854">Parlament</orgName> am 
           <date when="1898-03-21" xml:id="Bae_TB_3_855">21. März</date> abgab war das Resultat einer langen bewegten 
@@ -1214,12 +1178,10 @@
             <abbr xml:id="Bae_TB_3_862">u.</abbr>
             <expan xml:id="Bae_TB_3_863">und</expan>
           </choice> Herreden über einzelne Ausdrücke, aber kein principieller Widerstand. Die Erklärung besagte nicht viel, ihre Bedeutung lag darin, dass nichts von dem Programm der Rechten darin anklang. Dies verstimmte auch auf dieser Seite des 
-          <orgName key="Abgeordnetenhaus" ref="https://d-nb.info/gnd/41998-9" xml:id="Bae_TB_3_864">Hauses</orgName>
-          <choice xml:id="Bae_TB_3_865">
+          <orgName key="Abgeordnetenhaus" ref="https://d-nb.info/gnd/41998-9" xml:id="Bae_TB_3_864">Hauses</orgName> <choice xml:id="Bae_TB_3_865">
             <abbr xml:id="Bae_TB_3_866">u.</abbr>
             <expan xml:id="Bae_TB_3_867">und</expan>
-          </choice>
-          <persName key="PalffyEduard" ref="https://d-nb.info/gnd/138693420" xml:id="Bae_TB_3_868">Pálffy</persName> quittirte gleich am andern Tage die Worte des Ministers durch die Erklärung am Programm der Rechten unbedingt festzuhalten. Dieses Programm konnte aber nicht das Programm der Regierung sein, die geschlossene Rechte also nie Regierungspartei, wenn man an eine Ausgleichung der Gegensätze dachte. Damals machte 
+          </choice> <persName key="PalffyEduard" ref="https://d-nb.info/gnd/138693420" xml:id="Bae_TB_3_868">Pálffy</persName> quittirte gleich am andern Tage die Worte des Ministers durch die Erklärung am Programm der Rechten unbedingt festzuhalten. Dieses Programm konnte aber nicht das Programm der Regierung sein, die geschlossene Rechte also nie Regierungspartei, wenn man an eine Ausgleichung der Gegensätze dachte. Damals machte 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_869">Thun</persName> den ersten unrichtigen 
           <choice xml:id="Bae_TB_3_870">
             <abbr xml:id="Bae_TB_3_871">u.</abbr>
@@ -1254,13 +1216,11 @@
             <abbr xml:id="Bae_TB_3_893">u.</abbr>
             <expan xml:id="Bae_TB_3_894">und</expan>
           </choice> meinte er müsse im 
-          <orgName key="Abgeordnetenhaus" ref="https://d-nb.info/gnd/41998-9" xml:id="Bae_TB_3_895">Hause</orgName> die bestehende Majorität erhalten, solange er keine andere habe. Nur in unserem Kreis 
-          <app from="#Bae_MF_2_1645" type="equal" xml:id="Bae_TB_3_896">
+          <orgName key="Abgeordnetenhaus" ref="https://d-nb.info/gnd/41998-9" xml:id="Bae_TB_3_895">Hause</orgName> die bestehende Majorität erhalten, solange er keine andere habe. Nur in unserem Kreis <app from="#Bae_MF_2_1645" type="equal" xml:id="Bae_TB_3_896">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_897">Eingehend habe ich nicht nur vor meinem Eintritt ins Kabinett, sondern auch nachher und zwar während meiner ganzen Amtsdauer mit Thun über die allgemeinen Politik gesprochen, denn ich machte es mir von Anfang an zur Regel mit ihm stets in Kontakt zu bleiben, was durch fast tägliche Besprechungen geschah. Oft, besonders am Anfang schien er mit mir einverstanden, als ich ihm vorstellte: es sei in Oesterreich die große Aufgabe zu lösen, die wachsenden Kulturbedürfnisse der Slaven mit der grossen, historischen, wichtigen deutschen Verwaltungsgrundlage des Staates in Einklang zu bringen, die Deutschen wieder für die Staatsarbeit zu gewinnen, eine ruhige, nach allen Seiten hin feste Politik zu machen. Mehr als einen Anlauf hat er auch dazu gemacht, aber es kam ihm nicht vom Herzen. Er hätte in dieser Richtung sogar einen gewissen Widerwillen oder wenigstens eine grosse Skepsis des Kaisers überwinden müssen, aber statt an dieser Stelle seiner Ueberredung, Argumente geltend zu machen, handelte er als Hofmann und nicht als Staatsmann und folgte den Regungen des kaiserlichen Willens, suchte ihnen sogar zuvorzukommen, statt an dieser Stelle Vorurteile zu zerstreuen, die Dinge zu schildern wie sie sind, selbst auf die Gefahr hin, durch diese Schilderungen momentan nicht zu gefallen. Die erste Erklärung die Thun im Parlament am 21. März abgab, war das Resultat einer langen bewegten Ministerratssitzung. Mir lag vor allem daran, dass der verfassungsmäßige Weg ohne Rückhalt versprochen werde. Ich glaube, daß einen Teil des Entwurfes dieser Erklärung Bylandt gemacht hat, der überhaupt in der ersten Zeit in den Ministerberatungen sehr im Vordergrund stand, bis die Verhältnisse sich komplizierten und er ein stiller Mann wurde. Es gelang mir, gewisse markante Worte in die Erklärung hineinzubringen: "verfassungsmäßiger Weg" – "parlamentarische Beschlußfassung" – "regelmäßiger Gang der Gesetzgebung". Langes, unnützes Hin- und Herreden über einzelne Ausdrücke, aber kein prinzipieller Widerstand. Die Erklärung besagte nicht viel, ihre Bedeutung lag darin, daß nichts von dem Programm der Rechten darin anklang. Dies verstimmte auch auf dieser Seite des Hauses und Palffy quittierte gleich am andern Tage die Worte des Ministers durch die Erklärung am Programm der Rechten unbedingt festzuhalten. Dieses Programm konnte aber nicht das Programm der Regierung sein, die geschlossene Rechte also nie Regierungspartei, wenn man an eine Ausgleichung der Gegensätze dachte. Damals machte Thun den ersten unrichtigen und unaufrichtigen Schritt. Die katholische Volkspartei schwankte. Es wäre möglich gewesen sie mit dem Großgrundbesitz und den Italienern zu einer Mittelgruppe zu vereinigen, dadurch auf die Slaven zu drücken und die gemäßigten Deutschen herauszuziehen. Das wollte er offenbar nicht. Im Gegenteil, ohne seinen Ministerkollegen etwas zu sagen ließ er Dipauli zum Kaiser berufen und ihm nahelegen bei der Rechten zu bleiben und die Majorität nicht zu sprengen. Als ich Thun darüber zur Rede stellte, gab er mir ausweichende Antworten und meinte er müsse im Hause die bestehende Majorität erhalten, solange er keine andere habe. Nur in unserem Kreis</rdg>
           </app>
-          <anchor xml:id="Bae_TB_3_898"/> der 
-          <orgName key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X" xml:id="Bae_TB_3_899">Grossgrundbesitzer</orgName>
-          <app from="#Bae_MF_2_1673" type="notEqual" xml:id="Bae_TB_3_900">
+          <anchor xml:id="Bae_TB_3_898"/>der 
+          <orgName key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X" xml:id="Bae_TB_3_899">Grossgrundbesitzer</orgName> <app from="#Bae_MF_2_1673" type="notEqual" xml:id="Bae_TB_3_900">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_901">des Großgrundbesitzes</rdg>
           </app>
           <anchor xml:id="Bae_TB_3_902"/>war diese 
@@ -1269,8 +1229,7 @@
             <index xml:id="Bae_TB_3_905">
               <term key="Audienzen" xml:id="Bae_TB_3_906"/>
             </index>
-          </index>
-          <persName key="DipauliJosef" ref="https://d-nb.info/gnd/135666082" xml:id="Bae_TB_3_907">Dipauli's</persName> bekannt, sonst blieb sie geheim, sonst wäre damals gleich 
+          </index> <persName key="DipauliJosef" ref="https://d-nb.info/gnd/135666082" xml:id="Bae_TB_3_907">Dipauli's</persName> bekannt, sonst blieb sie geheim, sonst wäre damals gleich 
           <del rendition="#s" xml:id="Bae_TB_3_908">die</del>
           <add place="across" xml:id="Bae_TB_3_909">eine schlechte</add> Stimmung gegen 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_910">Thun</persName> zum Ausbruch gekommen. Dies war aber in jenen ersten Tagen des 
@@ -1284,8 +1243,7 @@
             <choice xml:id="Bae_TB_3_917">
               <abbr xml:id="Bae_TB_3_918">M.</abbr>
               <expan xml:id="Bae_TB_3_919">Minister</expan>
-            </choice>Präsidenten 
-          </persName> her, der 
+            </choice>Präsidenten</persName> her, der 
           <choice xml:id="Bae_TB_3_920">
             <abbr xml:id="Bae_TB_3_921">u.a.</abbr>
             <expan xml:id="Bae_TB_3_922">unter anderem</expan>
@@ -1313,9 +1271,7 @@
           <pb facs="#F_K-4_Bae_TB_3_036" n="17r" xml:id="Bae_TB_3_936"/>bei Seite gelassen hatte. Auch diese Erklärung war wieder ein Anlauf zum Guten. Er missbilligte offen die 
           <index xml:id="Bae_TB_3_937">
             <term key="Reichsrat" xml:id="Bae_TB_3_938">
-              <persName key="BadeniKasimir" ref="https://d-nb.info/gnd/118651625" xml:id="Bae_TB_3_939">Badeni'schen</persName> Verordnungen 
-            </term>
-            <index xml:id="Bae_TB_3_940">
+              <persName key="BadeniKasimir" ref="https://d-nb.info/gnd/118651625" xml:id="Bae_TB_3_939">Badeni'schen</persName> Verordnungen</term><index xml:id="Bae_TB_3_940">
               <term key="SprachenverordnungenBadeni" xml:id="Bae_TB_3_941"/>
             </index>
           </index>, anerkannte die Notwendigkeit gesetzlicher Regelung der Materie 
@@ -1325,8 +1281,7 @@
           </choice> stellte die Aufhebung der 
           <index xml:id="Bae_TB_3_945">
             <term key="Reichsrat" xml:id="Bae_TB_3_946">
-              <persName key="GautschPaul" ref="https://d-nb.info/gnd/137078080" xml:id="Bae_TB_3_947">Gautsch'schen</persName>
-              <choice xml:id="Bae_TB_3_948">
+              <persName key="GautschPaul" ref="https://d-nb.info/gnd/137078080" xml:id="Bae_TB_3_947">Gautsch'schen</persName> <choice xml:id="Bae_TB_3_948">
                 <abbr xml:id="Bae_TB_3_949">V.</abbr>
                 <expan xml:id="Bae_TB_3_950">Verordnung</expan>
               </choice>
@@ -1344,8 +1299,7 @@
             <choice xml:id="Bae_TB_3_958">
               <abbr xml:id="Bae_TB_3_959">M.</abbr>
               <expan xml:id="Bae_TB_3_960">Minister</expan>
-            </choice>Rath 
-          </orgName> gab es stundenlange Debatten darüber. Ich wollte natürlich die Aufhebung der 
+            </choice>Rath</orgName> gab es stundenlange Debatten darüber. Ich wollte natürlich die Aufhebung der 
           <index xml:id="Bae_TB_3_961">
             <term key="Reichsrat" xml:id="Bae_TB_3_962">Sprachen 
               <choice xml:id="Bae_TB_3_963">
@@ -1357,17 +1311,7 @@
               <term key="SprachenverordnungenGautsch" xml:id="Bae_TB_3_967"/>
             </index>
           </index> prägnanter gemacht, dieselbe nähergerückt haben, aber diesmal schlug es mir fehl. Unter vier Augen als ich 
-          <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_968">Thun</persName> vorstellte er solle die Aufhebung doch nicht an eine Bedingung knüpfen die ihm, wenn er sie doch vornehmen wollte, hinderlich wäre, sagte er mir: ein Staatsmann ist, wenn sich die Notwendigkeit ergibt durch so eine Erklärung nicht gebunden. 
-          <app from="#Bae_MF_2_1677" type="equal" xml:id="Bae_TB_3_969">
-            <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_970">war diese Audienz Dipaulis bekannt, sonst blieb sie geheim, sonst wäre damals gleich eine schlechte Stimmung gegen Thun zum Ausbruch gekommen. Dies war aber in jenen ersten Tagen des 
-              <orgName key="Reichsrat" ref="https://d-nb.info/gnd/35882-4" xml:id="Bae_TB_3_971">Parlamentes</orgName> nicht der Fall, im Gegenteil die früheren Beziehungen Thuns zu den Deutschböhmen stellten einen gewissen nicht unfreundlichen Kontakt zwischen der Linken und dem Ministerpräsidenten her, der u.a. dadurch zum Ausdruck kam, daß die Deutschböhmen das Kompromiß bezüglich der Delegationswahlen annahmen, bekanntlich von jeher ein Symptom zahmer Gesinnung. Mit Ende des Monats trat eine längere Pause wegen der Osterferien ein und das Haus kam erst am 20. April wieder zusammen. Bald darauf, am 27. April gab Thun eine Erklärung in der Sprachenfrage ab, die er in der ersten Ansprache beiseite gelassen hatte. Auch diese Erklärung war wieder ein Anlauf zum Guten. Er missbilligte offen die Badeni'schen Verordnungen, anerkannte die Notwendigkeit gesetzlicher Regelung der Materie und stellte die Aufhebung der Gautsch'sch Verordnung als möglich dar noch vor Zustandekommen des Gesetzes wenn beide Teile in den Grundzügen desselben übereinstimmen würden. Stückweise wie Thun diese Erklärung verfasste, las er mir sie vor und schon in diesem Stadium nahm er manche Aenderung, die ich vorschlug, an. Im Ministerrar gab es stundenlange Debatten darüber. Ich wollte natürlich die Aufhebung der Sprachenverordnung prägnanter gemacht, dieselbe näher gerückt haben, aber diesmal schlug es mir fehl. Unter vier Augen, als ich Thun vorstellte er solle die Aufhebung doch nicht an eine Bedingung knüpfen die ihm, wenn er sie doch vornehmen wollte, hinderlich wäre, sagte er mir: ein Staatsmann ist, wenn sich die Notwendigkeit ergibt durch so eine Erklärung nicht gebunden. 
-            </rdg>
-          </app>
-          <anchor xml:id="Bae_TB_3_972"/>
-          <app from="#Bae_MF_2_1725" type="missing" xml:id="Bae_TB_3_973">
-            <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_974">Damals war er innerlich der</rdg>
-          </app>
-          <anchor xml:id="Bae_TB_3_975"/>Aufhebung warscheinlich am nächsten, aber es kam dann die Rede 
+          <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_968">Thun</persName> vorstellte er solle die Aufhebung doch nicht an eine Bedingung knüpfen die ihm, wenn er sie doch vornehmen wollte, hinderlich wäre, sagte er mir: ein Staatsmann ist, wenn sich die Notwendigkeit ergibt durch so eine Erklärung nicht gebunden. Damals war er innerlich der Aufhebung warscheinlich am nächsten, aber es kam dann die Rede 
           <persName key="LiechtensteinAlois" ref="https://d-nb.info/gnd/120125838" xml:id="Bae_TB_3_976">Liechtensteins</persName> welche die deutsche Gemeinbürgschaft besiegelte, es kamen die Einschüchterungen seitens der Čechen, es wurde ihm die Abneigung der 
           <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_TB_3_977">Krone</persName> diesen Schritt zu thun immer klarer – 
           <choice xml:id="Bae_TB_3_978">
@@ -1387,8 +1331,8 @@
           <date when="1898-05" xml:id="Bae_TB_3_987">Mai</date> das kleine Stück blauen Himmels, das sich der politischen Welt 
           <del rendition="#s" xml:id="Bae_TB_3_988">zeigte</del>
           <add place="across" xml:id="Bae_TB_3_989">gezeigt hatte</add>
-          <app from="#Bae_MF_2_1728" type="equal" xml:id="Bae_TB_3_990">
-            <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_991">Aufhebung warscheinlich am nächsten, aber es kam dann die Rede Liechtensteins, welche die deutsche Gemeinbürgschaft besiegelte, es kamen die Einschüchterungen seitens der Čechen, es wurde ihm die Abneigung der Krone, diesen Schritt zu tun immer klarer – und er handelte seit Anfang Mai immer mehr und mehr gegen den Geist dessen, was er gesagt hatte, zuerst mehr unbewusst, dann im steigenden Groll gegen die Deutschen, welche keine Miene machten ihm irgend wie entgegenzukommen, bevor er in der Sprachenfrage irgend etwas getan haben würde. So verfinsterte sich seit Anfang Mai das kleine Stück blauen Himmels, das sich der politischen Welt gezeigt hatte</rdg>
+          <app from="#Bae_MF_2_1673" type="equal" xml:id="Bae_TB_3_990">
+            <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_991">war diese Audienz Dipaulis bekannt, sonst blieb sie geheim, sonst wäre damals gleich eine schlechte Stimmung gegen Thun zum Ausbruch gekommen. Dies war aber in jenen ersten Tagen des Parlamentes nicht der Fall, im Gegenteil die früheren Beziehungen Thuns zu den Deutschböhmen stellten einen gewissen nicht unfreundlichen Kontakt zwischen der Linken und dem Ministerpräsidenten her, der u.a. dadurch zum Ausdruck kam, daß die Deutschböhmen das Kompromiß bezüglich der Delegationswahlen annahmen, bekanntlich von jeher ein Symptom zahmer Gesinnung. Mit Ende des Monats trat eine längere Pause wegen der Osterferien ein und das Haus kam erst am 20. April wieder zusammen. Bald darauf, am 27. April gab Thun eine Erklärung in der Sprachenfrage ab, die er in der ersten Ansprache beiseite gelassen hatte. Auch diese Erklärung war wieder ein Anlauf zum Guten. Er missbilligte offen die Badeni'schen Verordnungen, anerkannte die Notwendigkeit gesetzlicher Regelung der Materie und stellte die Aufhebung der Gautsch'sch Verordnung als möglich dar noch vor Zustandekommen des Gesetzes wenn beide Teile in den Grundzügen desselben übereinstimmen würden. Stückweise wie Thun diese Erklärung verfasste, las er mir sie vor und schon in diesem Stadium nahm er manche Aenderung, die ich vorschlug, an. Im Ministerrar gab es stundenlange Debatten darüber. Ich wollte natürlich die Aufhebung der Sprachenverordnung prägnanter gemacht, dieselbe näher gerückt haben, aber diesmal schlug es mir fehl. Unter vier Augen, als ich Thun vorstellte er solle die Aufhebung doch nicht an eine Bedingung knüpfen die ihm, wenn er sie doch vornehmen wollte, hinderlich wäre, sagte er mir: ein Staatsmann ist, wenn sich die Notwendigkeit ergibt durch so eine Erklärung nicht gebunden. Damals war er innerlich der Aufhebung warscheinlich am nächsten, aber es kam dann die Rede Liechtensteins, welche die deutsche Gemeinbürgschaft besiegelte, es kamen die Einschüchterungen seitens der Čechen, es wurde ihm die Abneigung der Krone, diesen Schritt zu tun immer klarer – und er handelte seit Anfang Mai immer mehr und mehr gegen den Geist dessen, was er gesagt hatte, zuerst mehr unbewusst, dann im steigenden Groll gegen die Deutschen, welche keine Miene machten ihm irgend wie entgegenzukommen, bevor er in der Sprachenfrage irgend etwas getan haben würde. So verfinsterte sich seit Anfang Mai das kleine Stück blauen Himmels, das sich der politischen Welt gezeigt hatte</rdg>
           </app>
           <anchor xml:id="Bae_TB_3_992"/>wieder 
           <app from="#Bae_MF_2_1740" type="missing" xml:id="Bae_TB_3_993">
@@ -1439,8 +1383,7 @@
             <choice xml:id="Bae_TB_3_1028">
               <abbr xml:id="Bae_TB_3_1029">M.</abbr>
               <expan xml:id="Bae_TB_3_1030">Minister</expan>
-            </choice>Rathe 
-          </orgName> vom 
+            </choice>Rathe</orgName> vom 
           <date when="1898-05-08" xml:id="Bae_TB_3_1031">8. Mai</date>
           <app from="#Bae_MF_2_1743" type="equal" xml:id="Bae_TB_3_1032">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_1033">zusehends bis zu jenen gewitterschwülen Tagen im Juni, denen die Regierung nur durch die Vertagung des Hauses ein Ende machen konnte. Anfang Mai drehte sich alles um die Wahl des Sprachenausschusses. Der Ausgleich lag zwar vor, aber niemand nahm Notiz davon. Alles drehte sich um den Sprachenausschuß. Die Čechen häuften Schwierigkeiten, die Deutschen wollten vorher ein Votum des Hauses zu Gunsten der Aufhebung erzielen, Thun verhielt sich wie in allen kritischen Momenten passiv. Dipauli erklärte am 3. Mai: "die Aufrechterhaltung der Verordnung scheint tatsächlich unhaltbar zu sein" und sprach sich offen für die Aufhebung aus. Ein Votum dafür wäre vom Hause zu erhalten gewesen, hätte auf die Čechen gewiß einen Eindruck gemacht und wäre eine Brücke gewesen, wenigstens zur Sistierung. Alle Mühe der Ueberredung war aber umsonst. Thun konnte sich zu nichts aufraffen, sondern griff zu ganz kleinlichen Mitteln. Er versprach Dipauli die geheime Ratswürde, die derselbe sehr ambitionierte, fiel aber mit seinem diesbezüglichen Antrag im Ministerrate vom 8. Mai</rdg>
@@ -1485,16 +1428,14 @@
           <choice xml:id="Bae_TB_3_1064">
             <abbr xml:id="Bae_TB_3_1065">u.</abbr>
             <expan xml:id="Bae_TB_3_1066">und</expan>
-          </choice>
-          <persName key="GleispachJohann" ref="https://d-nb.info/gnd/136541127" xml:id="Bae_TB_3_1067">Gleispach</persName> der geeignete Mann. Auf meine bis zum äussersten erstaunte Einwendung replicirte 
+          </choice> <persName key="GleispachJohann" ref="https://d-nb.info/gnd/136541127" xml:id="Bae_TB_3_1067">Gleispach</persName> der geeignete Mann. Auf meine bis zum äussersten erstaunte Einwendung replicirte 
           <persName key="RuberIgnaz" ref="https://d-nb.info/gnd/1028692110" xml:id="Bae_TB_3_1068">Ruber</persName> er könne mir eine unanfechtbare Autorität entgegenhalten, den 
           <persName key="AttemsEdmund" ref="https://d-nb.info/gnd/130095303" xml:id="Bae_TB_3_1069">Landeshauptmann Attems</persName>, der es für vollkommen möglich erklärt habe, 
           <persName key="GleispachJohann" ref="https://d-nb.info/gnd/136541127" xml:id="Bae_TB_3_1070">Gleispach</persName> zu ernennen. Ich war für den Moment auf den Mund geschlagen, telegrafirte sofort an 
           <persName key="AttemsEdmund" ref="https://d-nb.info/gnd/130095303" xml:id="Bae_TB_3_1071">Attems</persName>, denn es 
           <hi rendition="#ul" xml:id="Bae_TB_3_1072">musste</hi> meiner Ansicht nach ein Missverständniss vorliegen, 
           <persName key="AttemsEdmund" ref="https://d-nb.info/gnd/130095303" xml:id="Bae_TB_3_1073">Attems</persName> kam sofort nach 
-          <placeName key="Wien" ref="https://www.geonames.org/2761369/vienna.html" xml:id="Bae_TB_3_1074">Wien</placeName>
-          <choice xml:id="Bae_TB_3_1075">
+          <placeName key="Wien" ref="https://www.geonames.org/2761369/vienna.html" xml:id="Bae_TB_3_1074">Wien</placeName> <choice xml:id="Bae_TB_3_1075">
             <abbr xml:id="Bae_TB_3_1076">u.</abbr>
             <expan xml:id="Bae_TB_3_1077">und</expan>
           </choice> erklärte mir in aller Ruhe, es sei allerdings seine Meinung, dass die Ernennung 
@@ -1506,12 +1447,10 @@
             <abbr xml:id="Bae_TB_3_1081">u.</abbr>
             <expan xml:id="Bae_TB_3_1082">und</expan>
           </choice> beliebter Präsident gewesen sei jetzt keine Aufregung mehr verursachen werde. Alle meine Vorstellungen bei 
-          <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_1083">Thun</persName>
-          <choice xml:id="Bae_TB_3_1084">
+          <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_1083">Thun</persName> <choice xml:id="Bae_TB_3_1084">
             <abbr xml:id="Bae_TB_3_1085">u.</abbr>
             <expan xml:id="Bae_TB_3_1086">und</expan>
-          </choice>
-          <persName key="RuberIgnaz" ref="https://d-nb.info/gnd/1028692110" xml:id="Bae_TB_3_1087">Ruber</persName> waren natürlich vergebens als ich zugleich zugestehen musste, dass bezüglich 
+          </choice> <persName key="RuberIgnaz" ref="https://d-nb.info/gnd/1028692110" xml:id="Bae_TB_3_1087">Ruber</persName> waren natürlich vergebens als ich zugleich zugestehen musste, dass bezüglich 
           <persName key="AttemsEdmund" ref="https://d-nb.info/gnd/130095303" xml:id="Bae_TB_3_1088">Attems</persName> kein Missverständnis vorliege 
           <choice xml:id="Bae_TB_3_1089">
             <abbr xml:id="Bae_TB_3_1090">u.</abbr>
@@ -1537,11 +1476,8 @@
           <choice xml:id="Bae_TB_3_1106">
             <abbr xml:id="Bae_TB_3_1107">u.</abbr>
             <expan xml:id="Bae_TB_3_1108">und</expan>
-          </choice> zu weitgehend gewesen. Was auf diese Masregeln folgte, ist bekannt. Der 
-          <app from="#Bae_MF_2_1821" type="equal" xml:id="Bae_TB_3_1109">
-            <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_1110">Bemühungen, Thun begreiflich zu machen, daß die Sache nicht nur eine militärische, sondern auch eine politische Seite habe, prallten ab. Sogar Welsersheimb ließ einmal die Bemerkung fallen, das Urteil sei, was die Zahl der Verurteilten anbelangt, willkürlich und zu weitgehend gewesen. Was auf diese Maßregeln folgte 
-              <add place="across" xml:id="Bae_TB_3_1111">,</add> ist bekannt. Der 
-            </rdg>
+          </choice> zu weitgehend gewesen. Was auf diese Masregeln folgte, ist bekannt. Der <app from="#Bae_MF_2_1821" type="equal" xml:id="Bae_TB_3_1109">
+            <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_1110">Bemühungen, Thun begreiflich zu machen, daß die Sache nicht nur eine militärische, sondern auch eine politische Seite habe, prallten ab. Sogar Welsersheimb ließ einmal die Bemerkung fallen, das Urteil sei, was die Zahl der Verurteilten anbelangt, willkürlich und zu weitgehend gewesen. Was auf diese Maßregeln folgte, ist bekannt. Der</rdg>
           </app>
           <anchor xml:id="Bae_TB_3_1112"/>
           <app from="#Bae_MF_2_1828" type="missing" xml:id="Bae_TB_3_1113">
@@ -1576,9 +1512,7 @@
           <note type="editorial" xml:id="Bae_TB_3_5363">Diese Seite ist leer.</note>
           <pb facs="#F_K-4_Bae_TB_3_040e" n="21r" xml:id="Bae_TB_3_1135"/>
           <persName key="BacquehemOlivier" ref="https://d-nb.info/gnd/143865420" xml:id="Bae_TB_3_1136">Bacquehem</persName> hatte sich in der ganzen Sache schlapp und unfähig erwiesen, warscheinlich sogar übelwollend. Zu der Auflösung des 
-          <orgName key="GemeinderatGraz" ref="https://d-nb.info/gnd/7725681-5" xml:id="Bae_TB_3_1137">
-            <placeName key="Graz" ref="https://www.geonames.org/2778058/graz-stadt.html" xml:id="Bae_TB_3_1138">Grazer</placeName> Gemeinderathes 
-          </orgName> kamen aber in dieser Zeit noch eine Reihe kleinerer Steine des Anstosses, so der Sprachenerlass 
+          <orgName key="GemeinderatGraz" ref="https://d-nb.info/gnd/7725681-5" xml:id="Bae_TB_3_1137">Grazer Gemeinderathes</orgName> kamen aber in dieser Zeit noch eine Reihe kleinerer Steine des Anstosses, so der Sprachenerlass 
           <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_TB_3_1139">Kaizl's</persName> an die Finanzbehörden in 
           <placeName key="Prag" ref="https://www.geonames.org/3067696/prague.html" xml:id="Bae_TB_3_1140">Prag</placeName>, der Ueberfall 
           <app from="#Bae_MF_2_1840" type="equal" xml:id="Bae_TB_3_1141">
@@ -1597,8 +1531,7 @@
         <p xml:id="Bae_TB_3_1150">Die Pforten des 
           <orgName key="Abgeordnetenhaus" ref="https://d-nb.info/gnd/41998-9" xml:id="Bae_TB_3_1151">Abgeordnetenhauses</orgName> öffneten sich unter ganz veränderter Stimmung, die 
           <placeName key="Graz" ref="https://www.geonames.org/2778058/graz-stadt.html" xml:id="Bae_TB_3_1152">Grazer</placeName> Ereignisse bildeten auf der Linken den Mittelpunkt 
-          <add place="across" xml:id="Bae_TB_3_1153">der Erörterungen</add>
-          <choice xml:id="Bae_TB_3_1154">
+          <add place="across" xml:id="Bae_TB_3_1153">der Erörterungen</add> <choice xml:id="Bae_TB_3_1154">
             <abbr xml:id="Bae_TB_3_1155">u.</abbr>
             <expan xml:id="Bae_TB_3_1156">und</expan>
           </choice> als die Auflösung am 
@@ -1637,8 +1570,7 @@
               <abbr xml:id="Bae_TB_3_1181">M.R.</abbr>
               <expan xml:id="Bae_TB_3_1182">Ministerrat</expan>
             </choice>
-          </orgName>
-          <hi rendition="#ul" xml:id="Bae_TB_3_1183">mich</hi> ersuchte einen andern Entwurf zu machen. Ich verwahrte 
+          </orgName> <hi rendition="#ul" xml:id="Bae_TB_3_1183">mich</hi> ersuchte einen andern Entwurf zu machen. Ich verwahrte 
           <del rendition="#s" xml:id="Bae_TB_3_1184">als Antwort meinen</del>
           <add place="across" xml:id="Bae_TB_3_1185">mich zwar entschieden da 
             <app from="#Bae_MF_2_1862" type="equal" xml:id="Bae_TB_3_1186">
@@ -1676,12 +1608,10 @@
           <orgName key="Abgeordnetenhaus" ref="https://d-nb.info/gnd/41998-9" xml:id="Bae_TB_3_1209">Hause</orgName> kam es nicht, eigentlich durch einen Zufall. 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_1210">Thun</persName> hatte sich in der Sitzung vom 
           <date when="1898-06-07" xml:id="Bae_TB_3_1211">7.</date> zu diesem Zwecke erhoben, aber 
-          <persName key="SchoenererGeorg" ref="https://d-nb.info/gnd/118610163" xml:id="Bae_TB_3_1212">Schönerer</persName>
-          <choice xml:id="Bae_TB_3_1213">
+          <persName key="SchoenererGeorg" ref="https://d-nb.info/gnd/118610163" xml:id="Bae_TB_3_1212">Schönerer</persName> <choice xml:id="Bae_TB_3_1213">
             <abbr xml:id="Bae_TB_3_1214">u.</abbr>
             <expan xml:id="Bae_TB_3_1215">und</expan>
-          </choice>
-          <persName key="WolfKarl" ref="https://d-nb.info/gnd/1013678079" xml:id="Bae_TB_3_1216">Wolf</persName> veranstalteten (wie sich später herausstellte 
+          </choice> <persName key="WolfKarl" ref="https://d-nb.info/gnd/1013678079" xml:id="Bae_TB_3_1216">Wolf</persName> veranstalteten (wie sich später herausstellte 
           <del rendition="#s" xml:id="Bae_TB_3_1217">ganz</del> aus Missverständniss einer Verfügung des 
           <persName key="FuchsVictor" ref="https://d-nb.info/gnd/136325777" xml:id="Bae_TB_3_1218">Präsidenten</persName>) einen Spektakel, so dass 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_1219">Thun</persName> sich niedersetzte 
@@ -1734,8 +1664,7 @@
             <choice xml:id="Bae_TB_3_1255">
               <abbr xml:id="Bae_TB_3_1256">M.</abbr>
               <expan xml:id="Bae_TB_3_1257">Minister</expan>
-            </choice>Rathe 
-          </orgName> Vorsicht 
+            </choice>Rathe</orgName> Vorsicht 
           <choice xml:id="Bae_TB_3_1258">
             <abbr xml:id="Bae_TB_3_1259">u.</abbr>
             <expan xml:id="Bae_TB_3_1260">und</expan>
@@ -1745,10 +1674,9 @@
             <expan xml:id="Bae_TB_3_1263">und</expan>
           </choice> war statt geduldig passiv, das heisst ohne Plan. 
         </p>
-        <p xml:id="Bae_TB_3_1264">
           <pb facs="#F_K-4_Bae_TB_3_045" n="23v" xml:id="Bae_TB_3_5368"/>
           <note type="editorial" xml:id="Bae_TB_3_5369">Hier finden sich Ergänzungen, Korrekturen oder Kommentare Baernreithers. Diese finden sich an der entsprechenden Stelle im Tagebuch oder im Manuskript Fragmente.</note>
-          <pb facs="#F_K-4_Bae_TB_3_046" n="24r" xml:id="Bae_TB_3_1265"/>In der jetzt folgenden parlamentlosen Zeit wechselten die politischen Bilder rasch aufeinander. Bis zum 
+          <pb facs="#F_K-4_Bae_TB_3_046" n="24r" xml:id="Bae_TB_3_1265"/><p xml:id="Bae_TB_3_1264">In der jetzt folgenden parlamentlosen Zeit wechselten die politischen Bilder rasch aufeinander. Bis zum 
           <date when="1898-07-24" xml:id="Bae_TB_3_1266">24. Juli</date> als 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_1267">Thun</persName> den 
           <orgName key="Reichsrat" ref="https://d-nb.info/gnd/35882-4" xml:id="Bae_TB_3_1268">Reichsrat</orgName> schloss, war sein Denken 
@@ -1776,9 +1704,7 @@
             <choice xml:id="Bae_TB_3_1284">
               <abbr xml:id="Bae_TB_3_1285">R.R.</abbr>
               <expan xml:id="Bae_TB_3_1286">Reichsrates</expan>
-            </choice>
-          </orgName>
-          <choice xml:id="Bae_TB_3_1287">
+            </choice></orgName> <choice xml:id="Bae_TB_3_1287">
             <abbr xml:id="Bae_TB_3_1288">u.</abbr>
             <expan xml:id="Bae_TB_3_1289">und</expan>
           </choice> mit ihr der Kampf der Deutschen gegen das Ministerium 
@@ -1925,26 +1851,17 @@
               <term key="Obmaennerkonferenz" xml:id="Bae_TB_3_1443"/>
             </index>
           </index> hatten sich eingefunden: für 
-          <placeName key="Boehmen" ref="https://www.geonames.org/3078198/cechy.html" xml:id="Bae_TB_3_1444">Böhmen</placeName>
-          <persName key="ThunOswald" ref="https://d-nb.info/gnd/108021190X" xml:id="Bae_TB_3_1445">Graf Oswald Thun</persName> und 
+          <placeName key="Boehmen" ref="https://www.geonames.org/3078198/cechy.html" xml:id="Bae_TB_3_1444">Böhmen</placeName> <persName key="ThunOswald" ref="https://d-nb.info/gnd/108021190X" xml:id="Bae_TB_3_1445">Graf Oswald Thun</persName> und 
           <persName key="BaernreitherJosephMaria" ref="https://d-nb.info/gnd/118505858" xml:id="Bae_TB_3_1446">Minister Dr. Bärnreither</persName>; für 
-          <placeName key="Maehren" ref="https://www.geonames.org/3070359/moravia.html" xml:id="Bae_TB_3_1447">Mähren</placeName>
-          <persName key="DubskyGuido" xml:id="Bae_TB_3_1448">Graf Guido Dubsky</persName>; für 
-          <placeName key="Schlesien" ref="https://www.geonames.org/11748058/silesian-metropolis.html" xml:id="Bae_TB_3_1449">Schlesien</placeName>
-          <persName key="SpensEmanuel" ref="https://d-nb.info/gnd/1035444178" xml:id="Bae_TB_3_1450">Baron Spens</persName>; für 
-          <placeName key="Niederoesterreich" ref="https://www.geonames.org/2770542/niederoesterreich.html" xml:id="Bae_TB_3_1451">Niederösterreich</placeName>
-          <persName key="ColloredoFranz" ref="https://d-nb.info/gnd/1253102716" xml:id="Bae_TB_3_1452">Graf Franz Colloredo</persName> und 
+          <placeName key="Maehren" ref="https://www.geonames.org/3070359/moravia.html" xml:id="Bae_TB_3_1447">Mähren</placeName> <persName key="DubskyGuido" xml:id="Bae_TB_3_1448">Graf Guido Dubsky</persName>; für 
+          <placeName key="Schlesien" ref="https://www.geonames.org/11748058/silesian-metropolis.html" xml:id="Bae_TB_3_1449">Schlesien</placeName> <persName key="SpensEmanuel" ref="https://d-nb.info/gnd/1035444178" xml:id="Bae_TB_3_1450">Baron Spens</persName>; für 
+          <placeName key="Niederoesterreich" ref="https://www.geonames.org/2770542/niederoesterreich.html" xml:id="Bae_TB_3_1451">Niederösterreich</placeName> <persName key="ColloredoFranz" ref="https://d-nb.info/gnd/1253102716" xml:id="Bae_TB_3_1452">Graf Franz Colloredo</persName> und 
           <persName key="LudwigstorffAnton" ref="https://d-nb.info/gnd/132995271" xml:id="Bae_TB_3_1453">Baron Ludwigstorff</persName>; für 
-          <placeName key="Oberoesterreich" ref="https://www.geonames.org/2769848/oberoesterreich.html" xml:id="Bae_TB_3_1454">Oberösterreich</placeName>
-          <persName key="StarhembergCamilloHeinrich" ref="https://d-nb.info/gnd/130156701" xml:id="Bae_TB_3_1455">Fürst Starhemberg</persName>; für 
-          <placeName key="Steiermark" ref="https://www.geonames.org/2764581/steiermark.html" xml:id="Bae_TB_3_1456">Steiermark</placeName>
-          <persName key="KottulinskyAdalbert" ref="https://d-nb.info/gnd/1018229493" xml:id="Bae_TB_3_1457">Graf Kottulinsky</persName>, 
-          <persName key="AttemsEdmund" ref="https://d-nb.info/gnd/130095303" xml:id="Bae_TB_3_1458">Graf Edmund Attems</persName> und 
-          <persName key="StuergkhKarl" ref="https://d-nb.info/gnd/117677957" xml:id="Bae_TB_3_1459">Graf Stürgkh</persName>; für 
-          <placeName key="Krain" ref="https://www.geonames.org/3197905/kokra.html" xml:id="Bae_TB_3_1460">Krain</placeName>
-          <persName key="SchwegelJoseph" ref="https://d-nb.info/gnd/130652784" xml:id="Bae_TB_3_1461">Baron Schwegel</persName>; für 
-          <placeName key="Tirol" ref="https://www.geonames.org/2763587/tyrol.html" xml:id="Bae_TB_3_1462">Tirol</placeName>
-          <persName key="TerlagoRobert" ref="https://d-nb.info/gnd/117273228" xml:id="Bae_TB_3_1463">Graf Terlago</persName>. 
+          <placeName key="Oberoesterreich" ref="https://www.geonames.org/2769848/oberoesterreich.html" xml:id="Bae_TB_3_1454">Oberösterreich</placeName> <persName key="StarhembergCamilloHeinrich" ref="https://d-nb.info/gnd/130156701" xml:id="Bae_TB_3_1455">Fürst Starhemberg</persName>; für 
+          <placeName key="Steiermark" ref="https://www.geonames.org/2764581/steiermark.html" xml:id="Bae_TB_3_1456">Steiermark</placeName> <persName key="KottulinskyAdalbert" ref="https://d-nb.info/gnd/1018229493" xml:id="Bae_TB_3_1457">Graf Kottulinsky</persName>, 
+          <persName key="AttemsEdmund" ref="https://d-nb.info/gnd/130095303" xml:id="Bae_TB_3_1458">Graf Edmund Attems</persName> und <persName key="StuergkhKarl" ref="https://d-nb.info/gnd/117677957" xml:id="Bae_TB_3_1459">Graf Stürgkh</persName>; für 
+          <placeName key="Krain" ref="https://www.geonames.org/3197905/kokra.html" xml:id="Bae_TB_3_1460">Krain</placeName> <persName key="SchwegelJoseph" ref="https://d-nb.info/gnd/130652784" xml:id="Bae_TB_3_1461">Baron Schwegel</persName>; für 
+          <placeName key="Tirol" ref="https://www.geonames.org/2763587/tyrol.html" xml:id="Bae_TB_3_1462">Tirol</placeName> <persName key="TerlagoRobert" ref="https://d-nb.info/gnd/117273228" xml:id="Bae_TB_3_1463">Graf Terlago</persName>. 
           <persName key="ChlumeckyJohann" ref="https://d-nb.info/gnd/116505907" xml:id="Bae_TB_3_1464">Baron Chlumecky</persName>, der in 
           <placeName key="Karlsbad" ref="https://www.geonames.org/3073803/karlovy-vary.html" xml:id="Bae_TB_3_1465">Karlsbald</placeName> zur Cur weilt, hatte sein Fernbleiben entschuldigt. 
         </p>
@@ -1958,7 +1875,7 @@
           </index> bildete, hat seither von ihrem ernsten Charakter leider nichts verloren, und die innere Krise, die nun schon mehr als ein Jahr auf dem Reiche lastet, zehrt an der Kraft, dem Ansehen und der Würde unseres Vaterlandes. 
         </p>
         <p xml:id="Bae_TB_3_1472">Wir sind in 
-          <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_TB_3_1473">Oesterreich</placeName> durch die bestehenden politischen und parlamentarischen Verhältnisse an jeder positiven Thätigkeit, an der Erledigung der dringendsten Staatsaufgaben gehindert; aber diese Hemmung, in ihrer Fortdauer an sich von einschneidenden wirthschaftlichen Nachtheilen begleitet, droht jetzt einen Zustand zu zeitigen, welcher, wenn ihm nicht noch in lezter Stunde Einhalt gethan wird, die Fortdauer des wirthschaftlichen Verhältnisses zur anderen Reichshälfte ernstlich in Frage stellt und damit in weiterer Folge unabsehbare Rückwirkungen auf das staatsrechtliche Gefüge der beiden Reichshälften und auf die Einheit und Machtstellung der Monarchie ausüben muß. 
+          <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_TB_3_1473">Oesterreich</placeName> durch die bestehenden politischen und parlamentarischen Verhältnisse an jeder positiven Thätigkeit, an der Erledigung der dringendsten Staatsaufgaben gehindert; aber diese Hemmung, in ihrer Fortdauer an sich von einschneidenden wirthschaftlichen Nachtheilen begleitet, droht jetzt einen Zustand zu zeitigen, welcher, wenn ihm nicht noch in letzter Stunde Einhalt gethan wird, die Fortdauer des wirthschaftlichen Verhältnisses zur anderen Reichshälfte ernstlich in Frage stellt und damit in weiterer Folge unabsehbare Rückwirkungen auf das staatsrechtliche Gefüge der beiden Reichshälften und auf die Einheit und Machtstellung der Monarchie ausüben muß. 
         </p>
         <p xml:id="Bae_TB_3_1474">Bei voller Würdigung der Schwierigkeiten der Lage müssen wir aber heute mit erhöhtem Nachdrucke betonen, daß eine Lösung der bestehenden Krise nur im Rahmen der geltenden Verfassung gesucht und gefunden werden und daß Alles vermieden werden muß, was eine Erschütterung des staatsrechtlichen Zustandes herbeiführen würde. Mit unerbittlicher Nothwendigkeit weist Alles auf die Ermittlung eines Ausweges aus den inneren Wirren hin. Wir betonen wiederholt, daß unsere Gruppe alle Bemühungen in dieser Richtung zu unterstützen bereit ist. Wir anerkennen rückhaltlos die Rechte und Bedürfnisse der anderen Nationalitäten in 
           <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_TB_3_1475">Oesterreich</placeName> und glauben, daß in unserer Zeit keinem Volksstamme seine culturelle Entwicklung vorenthalten werden soll. 
@@ -1977,12 +1894,10 @@
             <abbr xml:id="Bae_TB_3_1374">u.</abbr>
             <expan xml:id="Bae_TB_3_1375">und</expan>
           </choice> wenn er noch am Anfang der Parlamentscampagne im 
-          <date when="1898-03" xml:id="Bae_TB_3_1376">März</date>
-          <choice xml:id="Bae_TB_3_1377">
+          <date when="1898-03" xml:id="Bae_TB_3_1376">März</date> <choice xml:id="Bae_TB_3_1377">
             <abbr xml:id="Bae_TB_3_1378">u.</abbr>
             <expan xml:id="Bae_TB_3_1379">und</expan>
-          </choice>
-          <date when="1898-04" xml:id="Bae_TB_3_1380">April</date> hie 
+          </choice> <date when="1898-04" xml:id="Bae_TB_3_1380">April</date> hie 
           <choice xml:id="Bae_TB_3_1381">
             <abbr xml:id="Bae_TB_3_1382">u.</abbr>
             <expan xml:id="Bae_TB_3_1383">und</expan>
@@ -2043,8 +1958,7 @@
             <choice xml:id="Bae_TB_3_1514">
               <abbr xml:id="Bae_TB_3_1515">M.</abbr>
               <expan xml:id="Bae_TB_3_1516">Minister</expan>
-            </choice>Präsident 
-          </persName> wurde in dieser Manifestation schliesslich aufgefordert, "aus dem Stadium der Erwägungen 
+            </choice>Präsident</persName> wurde in dieser Manifestation schliesslich aufgefordert, "aus dem Stadium der Erwägungen 
           <hi rendition="#ul" xml:id="Bae_TB_3_1517">endlich</hi>
           <app from="#Bae_MF_2_2023" type="equal" xml:id="Bae_TB_3_5629">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_5630">Der Ministerpräsident wurde in dieser Manifestation schließlich aufgefordert, "aus dem Stadium der Erwägungen</rdg>
@@ -2120,17 +2034,13 @@
             <choice xml:id="Bae_TB_3_1528">
               <abbr xml:id="Bae_TB_3_1529">M.R.</abbr>
               <expan xml:id="Bae_TB_3_1530">Ministerrats</expan>
-            </choice>Sitzung 
-          </orgName> die Rede von diesem Gerücht, über das sich 
-          <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_1531">Thun</persName> lustig machte wobei die Ministersectionschefs ( 
-          <del rendition="#s" xml:id="Bae_TB_3_1532">d.h.</del>
+            </choice>Sitzung</orgName> die Rede von diesem Gerücht, über das sich <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_1531">Thun</persName> lustig machte wobei die Ministersectionschefs (<del rendition="#s" xml:id="Bae_TB_3_1532">d.h.</del>
           <add place="across" xml:id="Bae_TB_3_1533">so nenne ich</add> alle mit Ausnahme von 
           <persName key="WelserZeno" ref="https://d-nb.info/gnd/1207883832" xml:id="Bae_TB_3_1534">
             <choice xml:id="Bae_TB_3_1535">
               <abbr xml:id="Bae_TB_3_1536">Wheimb</abbr>
               <expan xml:id="Bae_TB_3_1537">Welsersheimb</expan>
-            </choice>Welsersheimb 
-          </persName>
+            </choice></persName>
           <choice xml:id="Bae_TB_3_1538">
             <abbr xml:id="Bae_TB_3_1539">u.</abbr>
             <expan xml:id="Bae_TB_3_1540">und</expan>
@@ -2185,12 +2095,10 @@
             <choice xml:id="Bae_TB_3_1575">
               <abbr xml:id="Bae_TB_3_1576">M.R</abbr>
               <expan xml:id="Bae_TB_3_1577">Ministerrat</expan>
-            </choice>
-          </orgName> am 
+            </choice></orgName> am 
           <date when="1898-06-15" xml:id="Bae_TB_3_1578">15. Juni</date> kam die Sache zur Sprache, natürlich waren alle dafür. 
           <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_TB_3_1579">Kaizl</persName> machte Gründe der Bequemlichkeit geltend, bei 
-          <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_1580">Thun</persName>
-          <choice xml:id="Bae_TB_3_1581">
+          <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_1580">Thun</persName> <choice xml:id="Bae_TB_3_1581">
             <abbr xml:id="Bae_TB_3_1582">u.</abbr>
             <expan xml:id="Bae_TB_3_1583">und</expan>
           </choice> einem 
@@ -2253,8 +2161,7 @@
             <index xml:id="Bae_TB_3_1626">
               <term key="Audienzen" xml:id="Bae_TB_3_1627"/>
             </index>
-          </index>
-          <choice xml:id="Bae_TB_3_1628">
+          </index> <choice xml:id="Bae_TB_3_1628">
             <abbr xml:id="Bae_TB_3_1629">u.</abbr>
             <expan xml:id="Bae_TB_3_1630">und</expan>
           </choice> wurde sofort am 
@@ -2270,16 +2177,14 @@
             <expan xml:id="Bae_TB_3_1640">und</expan>
           </choice> wie ich ebenfalls sofort merkte, entschlossen, meinem Votum diesmal stattzugeben. 
         </p>
-        <p xml:id="Bae_TB_3_1641">
           <pb facs="#F_K-4_Bae_TB_3_056a" n="29v" xml:id="Bae_TB_3_5377"/>
           <note type="editorial" xml:id="Bae_TB_3_5378">Diese Seite ist leer.</note>
-          <pb facs="#F_K-4_Bae_TB_3_056b" n="30r" xml:id="Bae_TB_3_1642"/>Am Nachmittag war 
+          <pb facs="#F_K-4_Bae_TB_3_056b" n="30r" xml:id="Bae_TB_3_1642"/><p xml:id="Bae_TB_3_1641">Am Nachmittag war 
           <orgName key="Ministerrat" ref="https://d-nb.info/gnd/4236755-4" xml:id="Bae_TB_3_1643">
             <choice xml:id="Bae_TB_3_1644">
               <abbr xml:id="Bae_TB_3_1645">M.</abbr>
               <expan xml:id="Bae_TB_3_1646">Minister</expan>
-            </choice>Rath 
-          </orgName>, 
+            </choice>Rath</orgName>, 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_1647">Thun</persName> leitete den Umschwung in seiner Meinung geschickt ein, ich sprach nicht viel 
           <choice xml:id="Bae_TB_3_1648">
             <abbr xml:id="Bae_TB_3_1649">u.</abbr>
@@ -2312,9 +2217,7 @@
             <choice xml:id="Bae_TB_3_1670">
               <abbr xml:id="Bae_TB_3_1671">M.</abbr>
               <expan xml:id="Bae_TB_3_1672">Minister</expan>
-            </choice>Präsidenten 
-          </persName>
-          <choice xml:id="Bae_TB_3_1673">
+            </choice>Präsidenten</persName> <choice xml:id="Bae_TB_3_1673">
             <abbr xml:id="Bae_TB_3_1674">u.</abbr>
             <expan xml:id="Bae_TB_3_1675">und</expan>
           </choice> noch höher der Fall. Langwierige Debatten bezogen sich in diesen 
@@ -2334,8 +2237,7 @@
             <choice xml:id="Bae_TB_3_1686">
               <abbr xml:id="Bae_TB_3_1687">M.R.</abbr>
               <expan xml:id="Bae_TB_3_1688">Ministerrats</expan>
-            </choice>Sitzungen 
-          </orgName> über die Beschaffung der Mittel für die Deckung des Investitionscredits, den in Anspruch zu nehmen mittelst 
+            </choice>Sitzungen</orgName> über die Beschaffung der Mittel für die Deckung des Investitionscredits, den in Anspruch zu nehmen mittelst 
           <index xml:id="Bae_TB_3_1689">
             <term key="KaiserlichesNotverordnungsrecht" xml:id="Bae_TB_3_1690">§ 14</term>
             <index xml:id="Bae_TB_3_1691">
@@ -2394,8 +2296,7 @@
           <orgName key="Abgeordnetenhaus" ref="https://d-nb.info/gnd/41998-9" xml:id="Bae_TB_3_1728">Hause</orgName> ein 
           <index xml:id="Bae_TB_3_1729">
             <term key="Budget" xml:id="Bae_TB_3_1730">Budget</term>
-          </index>
-          <choice xml:id="Bae_TB_3_1731">
+          </index> <choice xml:id="Bae_TB_3_1731">
             <abbr xml:id="Bae_TB_3_1732">o.</abbr>
             <expan xml:id="Bae_TB_3_1733">oder</expan>
           </choice> ein Provisorium zu bekommen, soll abtreten". Das ist der constitutionelle Codex, der aber bei uns ein Loch hat. Hat eine Regierung keine "working majority" soll sie abtreten, aber es soll 
@@ -2528,12 +2429,10 @@
         </app>
         <p xml:id="Bae_TB_3_1822">
           <anchor xml:id="Bae_TB_3_1823"/>Ich ging mit 
-          <persName key="SchwegelJoseph" ref="https://d-nb.info/gnd/130652784" xml:id="Bae_TB_3_1824">Schwegel</persName>
-          <choice xml:id="Bae_TB_3_1825">
+          <persName key="SchwegelJoseph" ref="https://d-nb.info/gnd/130652784" xml:id="Bae_TB_3_1824">Schwegel</persName> <choice xml:id="Bae_TB_3_1825">
             <abbr xml:id="Bae_TB_3_1826">u.</abbr>
             <expan xml:id="Bae_TB_3_1827">und</expan>
-          </choice>
-          <persName key="StuergkhKarl" ref="https://d-nb.info/gnd/117677957" xml:id="Bae_TB_3_1828">Stürgkh</persName> als Deputation des 
+          </choice> <persName key="StuergkhKarl" ref="https://d-nb.info/gnd/117677957" xml:id="Bae_TB_3_1828">Stürgkh</persName> als Deputation des 
           <orgName key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X" xml:id="Bae_TB_3_1829">Grossgrundbesitzes</orgName>
           <app from="#Bae_MF_2_2215" type="equal" xml:id="Bae_TB_3_1830">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_1831">Ich ging mit Schwegel und Stürgkh als Deputation des Großgrundbesitzes</rdg>
@@ -2564,10 +2463,9 @@
           <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_TB_3_1849">Österreich</placeName>, aus dem ich allerdings – nicht zu meinem Erstaunen – entnahm, dass 
           <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_TB_3_1850">Kaizl</persName> den "Parteimann" gründlich ausgezogen habe. 
         </p>
-        <p xml:id="Bae_TB_3_1851">
           <pb facs="#F_K-4_Bae_TB_3_059" n="32v" xml:id="Bae_TB_3_5383"/>
           <note type="editorial" xml:id="Bae_TB_3_5384">Diese Seite ist leer.</note>
-          <pb facs="#F_K-4_Bae_TB_3_060" n="33r" xml:id="Bae_TB_3_1852"/>Wohl in diese Zeit fallen einige Gespräche, die ich mit 
+          <pb facs="#F_K-4_Bae_TB_3_060" n="33r" xml:id="Bae_TB_3_1852"/><p xml:id="Bae_TB_3_1851">Wohl in diese Zeit fallen einige Gespräche, die ich mit 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_1853">Thun</persName> über die mögliche Politik der Zukunft hatte. Er beschäftigte sich damals eben sehr intensiv mit dem Entwurfe eines Sprachengesetzes, aber schon damals, noch mehr nach dem Scheitern der Verhandlungen mit den deutschen Parteien, spann er an dem Gedanken einer Verfassungsänderung. Seine einfache Formel war: Rückgabe des 
           <index xml:id="Bae_TB_3_1854">
             <term key="Wahlrecht" xml:id="Bae_TB_3_1855">Wahlrechtes</term>
@@ -2643,8 +2541,7 @@
             <choice xml:id="Bae_TB_3_1906">
               <abbr xml:id="Bae_TB_3_1907">M.</abbr>
               <expan xml:id="Bae_TB_3_1908">Minister</expan>
-            </choice>Rath 
-          </orgName> regte er alle möglichen Dinge an, lies sie aber dann fallen. 
+            </choice>Rath</orgName> regte er alle möglichen Dinge an, lies sie aber dann fallen. 
           <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_TB_3_1909">Kaizl</persName>, dem ich zwar politisch selbst 
           <pb facs="#F_K-4_Bae_TB_3_063" n="34v" xml:id="Bae_TB_3_5387"/>
           <note type="editorial" xml:id="Bae_TB_3_5388">Diese Seite ist leer.</note>
@@ -2658,8 +2555,7 @@
             <abbr xml:id="Bae_TB_3_1916">u.</abbr>
             <expan xml:id="Bae_TB_3_1917">und</expan>
           </choice> zugleich eine grosse Bildung – sehr gute gesellschaftliche Beziehungen unterhielt, sagte mir einmal nicht ohne Anflug von Naivität, die im trotz Allem eigen ist – er begreife eigentlich nicht 
-          <hi rendition="#ul" xml:id="Bae_TB_3_1918">wann</hi>
-          <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_1919">Thun</persName> eigentlich über die Staatsgeschäfte nachdenke, da am Tage doch keine Zeit sei 
+          <hi rendition="#ul" xml:id="Bae_TB_3_1918">wann</hi> <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_1919">Thun</persName> eigentlich über die Staatsgeschäfte nachdenke, da am Tage doch keine Zeit sei 
           <choice xml:id="Bae_TB_3_1920">
             <abbr xml:id="Bae_TB_3_1921">u.</abbr>
             <expan xml:id="Bae_TB_3_1922">und</expan>
@@ -2709,32 +2605,28 @@
           <del rendition="#s" xml:id="Bae_TB_3_1953">Er</del>
           <add place="across" xml:id="Bae_TB_3_1954">
             <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_1955">Thun</persName>
-          </add> hatte nach dem Scheitern derSprachenverhandlungen das Bedürfniss nach einer "That". Er wollte nicht glauben, dass es ein ganz unnötiger Schlag ins Wasser sein werde 
+          </add> hatte nach dem Scheitern der Sprachenverhandlungen das Bedürfniss nach einer "That". Er wollte nicht glauben, dass es ein ganz unnötiger Schlag ins Wasser sein werde 
           <choice xml:id="Bae_TB_3_1956">
             <abbr xml:id="Bae_TB_3_1957">u.</abbr>
             <expan xml:id="Bae_TB_3_1958">und</expan>
           </choice> war dann sehr verstimmt, als er sehr bald darauf merkte, dass er sich selbst damit den schwersten Schlag beigebracht hatte. 
           <app from="#Bae_MF_2_2292" type="equal" xml:id="Bae_TB_3_1959">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_1960">Nicht durchdacht, rein impulsiv war auch die Schliessung des Reichsrates am 24. Juli. Thun hatte nach dem Scheitern der Sprachenverhandlungen das Bedürfnis nach einer "Tat". Er wollte nicht glauben, daß es ein ganz unnötiger Schlag ins Wasser sein werde und war dann sehr verstimmt, als er sehr bald darauf merkte, daß er sich selbst damit den schwersten Schlag beigebracht hatte.</rdg>
-          </app>
+          </app></p></div>
           <pb facs="#F_K-4_Bae_TB_3_065" n="35v" xml:id="Bae_TB_3_5389"/>
           <note type="editorial" xml:id="Bae_TB_3_5390">Diese Seite ist leer.</note>
-        </p>
-      </div>
-      <pb facs="#F_K-4_Bae_TB_3_066" n="36r" xml:id="Bae_TB_3_1962"/>
+             <pb facs="#F_K-4_Bae_TB_3_066" n="36r" xml:id="Bae_TB_3_1962"/>
       <div type="diaryEntry" xml:id="Bae_TB_3_1961">
         <head><date when="1898-09-26" type="diaryEntry"></date></head>
         <p xml:id="Bae_TB_3_1963">
           <anchor xml:id="Bae_TB_3_1964"/>
           <hi rendition="#ul" xml:id="Bae_TB_3_1965">Von der 
             <index xml:id="Bae_TB_3_1966">
-              <term key="Reichsrat" xml:id="Bae_TB_3_1967">Schliessung des 
-                <orgName key="Reichsrat" ref="https://d-nb.info/gnd/35882-4" xml:id="Bae_TB_3_1968">
+              <term key="Reichsrat" xml:id="Bae_TB_3_1967">Schliessung des <orgName key="Reichsrat" ref="https://d-nb.info/gnd/35882-4" xml:id="Bae_TB_3_1968">
                   <choice xml:id="Bae_TB_3_1969">
                     <abbr xml:id="Bae_TB_3_1970">R.R.</abbr>
                     <expan xml:id="Bae_TB_3_1971">Reichsrates</expan>
-                  </choice>
-                </orgName>
+                  </choice></orgName>
               </term>
               <index xml:id="Bae_TB_3_1972">
                 <term key="Schließung" xml:id="Bae_TB_3_1973"/>
@@ -2810,8 +2702,7 @@
           <date when="1898-08-22" xml:id="Bae_TB_3_2022">22. August</date> sprach ich eine ganze Reihe ruhiger besonnener Männer in Deutschböhmen, 
           <persName key="SchreinerGustav" ref="https://d-nb.info/gnd/1032808500" xml:id="Bae_TB_3_2023">Dr. Schreiner</persName> in 
           <placeName key="Pilsen" ref="https://www.geonames.org/11921103/plzen.html" xml:id="Bae_TB_3_2024">Pilsen</placeName>, den 
-          <placeName key="Aussig" ref="https://www.geonames.org/3063548/usti-nad-labem.html" xml:id="Bae_TB_3_2025">Aussiger</placeName>
-          <persName key="Apfel" xml:id="Bae_TB_3_2026">Stadtrat Apfel</persName> in 
+          <placeName key="Aussig" ref="https://www.geonames.org/3063548/usti-nad-labem.html" xml:id="Bae_TB_3_2025">Aussiger</placeName> <persName key="Apfel" xml:id="Bae_TB_3_2026">Stadtrat Apfel</persName> in 
           <placeName key="Karlsbad" ref="https://www.geonames.org/3073803/karlovy-vary.html" xml:id="Bae_TB_3_2027">Carlsbad</placeName>, den 
           <persName key="PohnertKarl" ref="https://d-nb.info/gnd/1026274990" xml:id="Bae_TB_3_2028">Bürgermeister Pohnert</persName> und 
           <persName key="BihlGustav" ref="https://d-nb.info/gnd/1012177394" xml:id="Bae_TB_3_2029">Direktor Bihl</persName> in 
@@ -3018,12 +2909,10 @@
           </choice> meinen Reisen nach dem 
           <placeName key="Kuestenland" ref="https://www.geonames.org/3175397/istria.html" xml:id="Bae_TB_3_2176">Küstenland</placeName>, nach 
           <placeName key="BadIschl" ref="https://www.geonames.org/2782052/bad-ischl.html" xml:id="Bae_TB_3_2177">Ischl</placeName>, 
-          <placeName key="Budapest" ref="https://www.geonames.org/3054638/budapest.html" xml:id="Bae_TB_3_2178">Budapest</placeName>
-          <choice xml:id="Bae_TB_3_2179">
+          <placeName key="Budapest" ref="https://www.geonames.org/3054638/budapest.html" xml:id="Bae_TB_3_2178">Budapest</placeName> <choice xml:id="Bae_TB_3_2179">
             <abbr xml:id="Bae_TB_3_2180">u.</abbr>
             <expan xml:id="Bae_TB_3_2181">und</expan>
-          </choice>
-          <placeName key="Boehmen" ref="https://www.geonames.org/3078198/cechy.html" xml:id="Bae_TB_3_2182">Böhmen</placeName> beschäftigten mich mehrere wichtige Ressortangelegenheiten 
+          </choice> <placeName key="Boehmen" ref="https://www.geonames.org/3078198/cechy.html" xml:id="Bae_TB_3_2182">Böhmen</placeName> beschäftigten mich mehrere wichtige Ressortangelegenheiten 
           <choice xml:id="Bae_TB_3_2183">
             <abbr xml:id="Bae_TB_3_2184">u.</abbr>
             <expan xml:id="Bae_TB_3_2185">und</expan>
@@ -3067,8 +2956,7 @@
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_2217">Neben meiner Anteilnahme an den Ausgleichsfragen und meinen Reisen nach dem Küstenland, nach Ischl, Budapest und Böhmen beschäftigten mich mehrere wichtige Ressortangelegenheiten und wenn ich mein Diarium des Monats August überblicke, so wundere ich mich selbst, wie ich alles zu Stande brachte. Vom 1. bis 5. in Krain und im Küstenland, den 6. und 7. scharfe Ausgleichskonferenzen in Wien, vom 13. bis 16. in Ischl wegen des Ausgleiches, am 17. und 18. wichtige Ministerberatungen wegen Ungarn in Wien, vom 19. bis 22. in Pilsen, Karlsbad und Brüx, vom 23. bis</rdg>
           </app>
           <anchor xml:id="Bae_TB_3_2218"/>
-          <date when="1898-08-25" xml:id="Bae_TB_3_2219">25.</date>
-          <app from="#Bae_MF_2_2429" type="notEqual" xml:id="Bae_TB_3_2220">
+          <date when="1898-08-25" xml:id="Bae_TB_3_2219">25.</date> <app from="#Bae_MF_2_2429" type="notEqual" xml:id="Bae_TB_3_2220">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_2221">24.</rdg>
           </app>
           <anchor xml:id="Bae_TB_3_2222"/>in 
@@ -3081,8 +2969,7 @@
               <choice xml:id="Bae_TB_3_2229">
                 <abbr xml:id="Bae_TB_3_2230">ung.</abbr>
                 <expan xml:id="Bae_TB_3_2231">ungarisches</expan>
-              </choice> Ausgleiches! 
-            </term>
+              </choice> Ausgleiches!</term>
             <index xml:id="Bae_TB_3_2232">
               <term key="Ausgleich" xml:id="Bae_TB_3_2233"/>
             </index>
@@ -3094,8 +2981,7 @@
             <choice xml:id="Bae_TB_3_2237">
               <abbr xml:id="Bae_TB_3_2238">arbeitsstat.</abbr>
               <expan xml:id="Bae_TB_3_2239">arbeitsstatistische</expan>
-            </choice> Amt 
-          </orgName>, von dem ich schon gesprochen habe 
+            </choice> Amt</orgName>, von dem ich schon gesprochen habe 
           <choice xml:id="Bae_TB_3_2240">
             <abbr xml:id="Bae_TB_3_2241">u.</abbr>
             <expan xml:id="Bae_TB_3_2242">und</expan>
@@ -3157,8 +3043,7 @@
             <index xml:id="Bae_TB_3_2264">
               <term key="Ausgleichsverhandlungen" xml:id="Bae_TB_3_2265"/>
             </index>
-          </index>
-          <choice xml:id="Bae_TB_3_2266">
+          </index> <choice xml:id="Bae_TB_3_2266">
             <abbr xml:id="Bae_TB_3_2267">u.</abbr>
             <expan xml:id="Bae_TB_3_2268">und</expan>
           </choice> als klar war, dass die Regierung mit der ungarischen ein Abkommen für den Fall getroffen habe, als der 
@@ -3168,17 +3053,14 @@
               <term key="Ausgleich" xml:id="Bae_TB_3_2272"/>
             </index>
           </index> diesseitig im 
-          <orgName key="Reichsrat" ref="https://d-nb.info/gnd/35882-4" xml:id="Bae_TB_3_2273">Parlament</orgName>
-          <hi rendition="#ul" xml:id="Bae_TB_3_2274">nicht</hi> zu Stande kommen würde, hielt ich eine Besprechung mit meinen allernächsten Parteifreunden für notwendig. Bei 
+          <orgName key="Reichsrat" ref="https://d-nb.info/gnd/35882-4" xml:id="Bae_TB_3_2273">Parlament</orgName> <hi rendition="#ul" xml:id="Bae_TB_3_2274">nicht</hi> zu Stande kommen würde, hielt ich eine Besprechung mit meinen allernächsten Parteifreunden für notwendig. Bei 
           <persName key="ThunOswald" ref="https://d-nb.info/gnd/108021190X" xml:id="Bae_TB_3_2275">Oswald Thun</persName> kamen am 
           <date when="1898-09-06" xml:id="Bae_TB_3_2276">6. 
             <choice xml:id="Bae_TB_3_2277">
               <abbr xml:id="Bae_TB_3_2278">Septbr.</abbr>
               <expan xml:id="Bae_TB_3_2279">September</expan>
             </choice>
-          </date>
-          <persName key="AuerspergKarlMaria" ref="https://d-nb.info/gnd/135828651" xml:id="Bae_TB_3_2280">
-            <choice xml:id="Bae_TB_3_2281">
+          </date> <persName key="AuerspergKarlMaria" ref="https://d-nb.info/gnd/135828651" xml:id="Bae_TB_3_2280"> <choice xml:id="Bae_TB_3_2281">
               <abbr xml:id="Bae_TB_3_2282">Aperg</abbr>
               <expan xml:id="Bae_TB_3_2283">Auersperg</expan>
             </choice>
@@ -3238,8 +3120,7 @@
             <choice xml:id="Bae_TB_3_2316">
               <abbr xml:id="Bae_TB_3_2317">Osw.</abbr>
               <expan xml:id="Bae_TB_3_2318">Oswald</expan>
-            </choice> Thun 
-          </persName> war halb 
+            </choice> Thun</persName> war halb 
           <choice xml:id="Bae_TB_3_2319">
             <abbr xml:id="Bae_TB_3_2320">u.</abbr>
             <expan xml:id="Bae_TB_3_2321">und</expan>
@@ -3265,8 +3146,7 @@
             <index xml:id="Bae_TB_3_2336">
               <term key="Obstruktion" xml:id="Bae_TB_3_2337"/>
             </index>
-          </index>
-          <hi rendition="#ul" xml:id="Bae_TB_3_2338">nicht</hi> entgegenzutreten. Das Ministerium würde den 
+          </index> <hi rendition="#ul" xml:id="Bae_TB_3_2338">nicht</hi> entgegenzutreten. Das Ministerium würde den 
           <index xml:id="Bae_TB_3_2339">
             <term key="KaiserlichesNotverordnungsrecht" xml:id="Bae_TB_3_2340">§ 14</term>
             <index xml:id="Bae_TB_3_2341">
@@ -3600,8 +3480,7 @@
           <choice xml:id="Bae_TB_3_2553">
             <abbr xml:id="Bae_TB_3_2554">u.</abbr>
             <expan xml:id="Bae_TB_3_2555">und</expan>
-          </choice>
-          <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_2556">Thun</persName> musste diesbezüglich seine Bereitwilligkeit protocollarisch erklären. Es verdient jedenfalls bemerkt zu werden, dass der 
+          </choice> <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_2556">Thun</persName> musste diesbezüglich seine Bereitwilligkeit protocollarisch erklären. Es verdient jedenfalls bemerkt zu werden, dass der 
           <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_TB_3_2557">Kaiser</persName> zwei Tage nach der Beisetzung der 
           <persName key="KaiserinElisabeth" ref="https://d-nb.info/gnd/118529897" xml:id="Bae_TB_3_2558">Kaiserin</persName> stundenlang mit seinen Ministern über die verschiedensten Fragen conferirte 
           <choice xml:id="Bae_TB_3_2559">
@@ -3610,8 +3489,7 @@
           </choice> dabei bis in Details des 
           <index xml:id="Bae_TB_3_2562">
             <term key="Budget" xml:id="Bae_TB_3_2563">Budgets</term>
-          </index>
-          <choice xml:id="Bae_TB_3_2564">
+          </index> <choice xml:id="Bae_TB_3_2564">
             <abbr xml:id="Bae_TB_3_2565">u.</abbr>
             <expan xml:id="Bae_TB_3_2566">und</expan>
           </choice> der Eisenbahnpolitik sich einlies. 
@@ -3686,8 +3564,7 @@
               <term key="SprachenverordnungenGautsch" xml:id="Bae_TB_3_2612"/>
             </index>
           </index>
-          <hi rendition="#ul" xml:id="Bae_TB_3_2613">nicht</hi>
-          <app from="#Bae_MF_2_2629" type="equal" xml:id="Bae_TB_3_2614">
+          <hi rendition="#ul" xml:id="Bae_TB_3_2613">nicht</hi> <app from="#Bae_MF_2_2629" type="equal" xml:id="Bae_TB_3_2614">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_2615">III. Die Sprachenfrage. Wenn ich jetzt so im Zusammenhang zurückblicke auf die Aktion Thuns in der Sprachenfrage, kann ich mich nicht des Urteils erwehren: politischer Dilettant! Manches spricht allerdings zu seiner Entschuldigung, aber nichts durchschlagendes. Als wir am 7. März antraten, stand das tobende Parlament wie ein Gespenst vor uns. All sein Denken hatte Thun darauf gerichtet, durch "Vorsicht" zu verhindern, daß das Spektakel nicht wieder anging, ferner war die Zusammensetzung des Ministeriums so heterogen, daß er auch nicht wissen konnte, ob das auch nur 4 Wochen gehen werde, endlich das Jubiläumsjahr, dem er ja mit Recht um jeden Preis einen anständigen Verlauf sichern wollte. Er begegnete diesen Schwierigkeiten durch Temporisieren, Ausweichen, während die Situation doch nur durch Klarheit, durch die Entfaltung einer Fahne, durch wiederholtes Eingreifen in die Debatten zu gewinnen war. Es war vielleicht ganz unmöglich, in der schwierigen Situation Fehler ganz zu vermeiden, aber die Passivität war doch der größte Fehler. Noch eines Umstandes muß ich erwähnen, der ihm und wohl auch mir zur Entschuldigung dient. Thun trat ins Amt zugleich mit der Aufhebung der Badenischen Verordnung und Erlassung der Gautschischen. Ich habe schon gesagt, daß die – teilweise verzeihliche – Täuschung weit verbreitet war, daß damit der heftigste Widerstand der Deutschen doch beseitigt sei. Nur als man sah, daß die Deutschen mit Recht sich der Gautsch-Verordnung nicht</rdg>
           </app>
           <anchor xml:id="Bae_TB_3_2616"/>fügen, 
@@ -3723,9 +3600,7 @@
           </orgName> im 
           <date when="1898-06" xml:id="Bae_TB_3_2638">Juni</date>, 
           <hi rendition="#ul" xml:id="Bae_TB_3_2639">nach</hi> der Auflösung des 
-          <orgName key="GemeinderatGraz" ref="https://d-nb.info/gnd/7725681-5" xml:id="Bae_TB_3_2640">
-            <placeName key="Graz" ref="https://www.geonames.org/2778058/graz-stadt.html" xml:id="Bae_TB_3_2641">Grazer</placeName> Gemeinderathes 
-          </orgName>, 
+          <orgName key="GemeinderatGraz" ref="https://d-nb.info/gnd/7725681-5" xml:id="Bae_TB_3_2640">Grazer Gemeinderathes</orgName>, 
           <hi rendition="#ul" xml:id="Bae_TB_3_2642">nachdem</hi> sich die wichtigste Essenz für Ausgleichsverhandlungen, die Conivenz 
           <choice xml:id="Bae_TB_3_2643">
             <abbr xml:id="Bae_TB_3_2644">u.</abbr>
@@ -3811,37 +3686,33 @@
               <term key="Sprachenfrage" xml:id="Bae_TB_3_2700"/>
             </index>
           </index> in 
-          <placeName key="Boehmen" ref="https://www.geonames.org/3078198/cechy.html" xml:id="Bae_TB_3_2701">Böhmen</placeName>
-          <choice xml:id="Bae_TB_3_2702">
+          <placeName key="Boehmen" ref="https://www.geonames.org/3078198/cechy.html" xml:id="Bae_TB_3_2701">Böhmen</placeName> <choice xml:id="Bae_TB_3_2702">
             <abbr xml:id="Bae_TB_3_2703">u.</abbr>
             <expan xml:id="Bae_TB_3_2704">und</expan>
-          </choice>
-          <placeName key="Maehren" ref="https://www.geonames.org/3070359/moravia.html" xml:id="Bae_TB_3_2705">Mähren</placeName> regeln wollte. Das hatte den Nachteil des Unbestimmten, verschiedener Auslegung ausgesetzten, ganz wie seinerzeit 
+          </choice> <placeName key="Maehren" ref="https://www.geonames.org/3070359/moravia.html" xml:id="Bae_TB_3_2705">Mähren</placeName> regeln wollte. Das hatte den Nachteil des Unbestimmten, verschiedener Auslegung ausgesetzten, ganz wie seinerzeit 
           <persName key="BadeniKasimir" ref="https://d-nb.info/gnd/118651625" xml:id="Bae_TB_3_2706">Badeni</persName>. Denselben fehlerhaften Spuren folgte er, indem er diese Grundzüge zunächst – am 
           <date when="1898-06-30" xml:id="Bae_TB_3_2707">30. Juni</date> – den Čechen und gleich darauf den Feudalen mitteilte. Auch machte er diesen Parteien, um sie zu gewinnen, sofort gewisse bindende Erklärungen, wieder genau der 
           <persName key="BadeniKasimir" ref="https://d-nb.info/gnd/118651625" xml:id="Bae_TB_3_2708">Badeni’sche</persName> Fehler. Mir hatte er in wiederholten Besprechungen den Inhalt seiner "Grundzüge" mitgeteilt, und ich verfasste ein Resumé daraus, das mir bei den Verhandlungen mit meinen Parteigenossen diente (Beilage S. I.). Am 
           <date when="1898-07-03" xml:id="Bae_TB_3_2709">3. Juli</date> trug ich die Sache dem Exekutivcomité 
           <orgName key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X" xml:id="Bae_TB_3_2710">unserer Partei</orgName> in 
-          <placeName key="Prag" ref="https://www.geonames.org/3067696/prague.html" xml:id="Bae_TB_3_2711">Prag</placeName> vor, manches wurd eingewendet, manches als unannehmbar, vieles als unklar bezeichnet, jedoch beschlossen unter allen Umständen die Einladung zu unverbindlichen Besprechungen anzunehmen. In die entscheidende Phase trat[en] die Verhandlungen als 
+          <placeName key="Prag" ref="https://www.geonames.org/3067696/prague.html" xml:id="Bae_TB_3_2711">Prag</placeName> vor, manches wurde eingewendet, manches als unannehmbar, vieles als unklar bezeichnet, jedoch beschlossen unter allen Umständen die Einladung zu unverbindlichen Besprechungen anzunehmen. In die entscheidende Phase trat[en] die Verhandlungen als 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_2712">Thun</persName> nunmehr mit den Deutschen in Verbindung zu treten suchte. 
           <app from="#Bae_MF_2_2672" type="equal" xml:id="Bae_TB_3_5663">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_5664"> musste ein Staatsmann sofort auf andere Mittel und Wege sinnen, wollte er seine Absicht – ich rede nicht von Programm – die gemäßigten Elemente des Parlaments zu raillieren, nicht von vornherein aufgeben. Aber Thun ließ die Zeit sowie die anfangs für ihn unter den Deutschen günstige Stimmung verstreichen und nahm die Aufgabe, in der Sprachenfrage etwas zu tun erst auf: nach der Vertagung des Reichsrates im Juni, nach der Auflösung des Grazer Gemeinderates, nachdem sich die wichtigste Essenz für Ausgleichsverhandlungen, die Conivenz und das bißchen Vertrauen, das die Deutschen in Thun hatten, gänzlich verflüchtigt hatte. Im Juni, insbesondere nach Vertagung des Reichsrates beschäftigte sich Thun sehr intensiv mit der Sprachenfrage. Er hatte die Idee, ein Sprachengesetz zu verfassen, nach erhaltener Zustimmung der Parteien zu den Grundsätzen desselben dieses Gesetz mittels des § 14 zu publizieren und gleichzeitig die Gautschsche Sprachenverordnung aufzuheben. Gewiß widersprach dies dem eigentlichen Sinn des § 14, aber wäre es gelungen den Inhalt des Gesetzes nur halbwegs befriedigend zu gestalten, so wäre diese Form wahrscheinlich als ein Auskunftsmittel akzeptiert worden. Ich sprach in diesen Tagen in Karlsbad eingehend mit Chlumetzky und Kuenburg über die Frage und beide waren, allerdings unter der erwähnten Voraussetzung nicht dagegen. Freilich kam alles darauf an, daß der Inhalt befriedigend und auch die Verhandlungen geschickt geleitet werden, um sich wenigstens zu vergewissern, daß beide Parteien nicht unbedingt dagegen seien. Nach beiden Richtungen häufte aber Thun Fehler auf Fehler. Zunächst arbeitete er "Grundsätze" aus, nach denen er die Sprachenfrage in Böhmen und Mähren regeln wollte. Das hatte den Nachteil des Unbestimmten, verschiedener Auslegung ausgesetzten, ganz wie seinerzeit Badeni. Denselben fehlerhaften Spuren folgte er, indem er diese Grundzüge zunächst – am 30. Juni – den Čechen und gleich darauf den Feudalen mitteilte. Auch machte er diesen Parteien, um sie zu gewinnen, sofort gewisse bindende Erklärungen, wieder genau der Badenische Fehler. Mir hatte er in wiederholten Besprechungen den Inhalt seiner "Grundzüge" mitgeteilt, und ich verfasste ein Resumé daraus, das mir bei den Verhandlungen mit meinen Parteigenossen diente. Am 3. Juli trug ich die Sache dem Exekutivkomitee unserer Partei in Prag vor, manches wurde eingewendet, manches als unannehmbar, vieles als unklar bezeichnet, jedoch beschlossen unter allen Umständen die Einladung zu unverbindlichen Besprechungen anzunehmen. In die entscheidende Phase traten die Verhandlungen, als Thun nunmehr mit den Deutschen in Verbindung zu treten suchte.</rdg>
           </app>
         </p>
-        <p xml:id="Bae_TB_3_2748">
           <pb facs="#F_K-4_Bae_TB_3_087" n="48v" xml:id="Bae_TB_3_5406"/>
           <addSpan spanTo="#Bae_TB_3_5570" type="insertion" xml:id="Bae_TB_3_2747"/>
-          <anchor xml:id="Bae_TB_3_2749"/>[handschriftlich]: Wie ungeschickt 
+          <anchor xml:id="Bae_TB_3_2749"/><p xml:id="Bae_TB_3_2748">[handschriftlich]: Wie ungeschickt 
           <choice xml:id="Bae_TB_3_2750">
             <abbr xml:id="Bae_TB_3_2751">u.</abbr>
             <expan xml:id="Bae_TB_3_2752">und</expan>
-          </choice> die Deutschen verletzend die Offiziösen in diesen Tagen arbeiteten, beweist nachstehende Mitheilg der 
+          </choice> die Deutschen verletzend die Offiziösen in diesen Tagen arbeiteten, beweist nachstehende <choice><abbr>Mitheilg</abbr><expan>Mittheilung</expan></choice> der 
           <orgName key="NeueFreiePresse" ref="https://d-nb.info/gnd/7640546-1" xml:id="Bae_TB_3_2753">
             <choice xml:id="Bae_TB_3_2754">
               <abbr xml:id="Bae_TB_3_2755">N. fr.</abbr>
               <expan xml:id="Bae_TB_3_2756">Neuen freien</expan>
-            </choice>Presse 
-          </orgName> vom 
+            </choice>Presse</orgName> vom 
           <date when="1898-07-10" xml:id="Bae_TB_3_2757">10. Juli 98</date>. 
         </p>
         <p xml:id="Bae_TB_3_2758">Eine officiöse Auslassung.</p>
@@ -3928,8 +3799,7 @@
             <abbr xml:id="Bae_TB_3_2739">u.</abbr>
             <expan xml:id="Bae_TB_3_2740">und</expan>
           </choice>
-          <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_2741">Thun</persName>
-          <choice xml:id="Bae_TB_3_2742">
+          <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_2741">Thun</persName> <choice xml:id="Bae_TB_3_2742">
             <abbr xml:id="Bae_TB_3_2743">u.</abbr>
             <expan xml:id="Bae_TB_3_2744">und</expan>
           </choice> hat letzterem in dieser ganzen Phase gut geraten, wenn auch ohne Erfolg. 
@@ -3984,8 +3854,7 @@
             </index>
           </index> am 
           <date when="1898-07-11" xml:id="Bae_TB_3_2827">11.</date> und 
-          <date when="1898-07-12" xml:id="Bae_TB_3_2828">12. Juli</date>
-          <choice xml:id="Bae_TB_3_2829">
+          <date when="1898-07-12" xml:id="Bae_TB_3_2828">12. Juli</date> <choice xml:id="Bae_TB_3_2829">
             <abbr xml:id="Bae_TB_3_2830">u.z.</abbr>
             <expan xml:id="Bae_TB_3_2831">und zwar</expan>
           </choice> unter Zuziehung von 
@@ -4040,16 +3909,15 @@
         </p>
         <p xml:id="Bae_TB_3_2795">Mißlingt auch dieser Versuch, dann wird der in maßgebenden Kreisen jetzt schon vielfach vertretene und gegen den Bestand des jetztigen 
           <orgName key="Reichsrat" ref="https://d-nb.info/gnd/35882-4" xml:id="Bae_TB_3_2796">Parlaments</orgName> ausgespielte Beweis unwiderleglich gegeben sein, daß es so nicht weitergeht, und allen mehr oder minder verborgenen Plänen zur Aenderung der gegenwärtigen Verfassung ist dann Thür und Thor geöffnet. Eine Entscheidung von weittragender Bedeutung ruht also in den Händen der deutschen Vertrauensmänner, die sich am Sonntag in den Räumen des 
-          <orgName key="Abgeordnetenhaus" ref="https://d-nb.info/gnd/41998-9" xml:id="Bae_TB_3_2797">Abgeordnetenhauses</orgName> versammeln. Ein negativer Beschluß kann Alles in Frage stellen, was die Entwicklung von vier Jahrhunderten gezeigt hat. Im Interesse einer gefundenen Entwicklung der österreichischen Monarchie, im Interesse des politischen und wirthschaftlichen Gedeihens aller Völker dieses Staates kann man nur lebhaft wünschen, daß der große Moment auch ein großes Geschlecht finde." 
-          <app from="#Bae_MF_2_6480" type="missing" xml:id="Bae_TB_3_2798">
+          <orgName key="Abgeordnetenhaus" ref="https://d-nb.info/gnd/41998-9" xml:id="Bae_TB_3_2797">Abgeordnetenhauses</orgName> versammeln. Ein negativer Beschluß kann Alles in Frage stellen, was die Entwicklung von vier Jahrhunderten gezeigt hat. Im Interesse einer gefundenen Entwicklung der österreichischen Monarchie, im Interesse des politischen und wirthschaftlichen Gedeihens aller Völker dieses Staates kann man nur lebhaft wünschen, daß der große Moment auch ein großes Geschlecht finde."<app from="#Bae_MF_2_6480" type="missing" xml:id="Bae_TB_3_2798">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_2799"/>
           </app>
         </p>
         <anchor xml:id="Bae_TB_3_5324"/>
         <!-- CA: anchor für addspan 49v -->
-        <p xml:id="Bae_TB_3_2863">
           <pb facs="#F_K-4_Bae_TB_3_090" n="50r" xml:id="Bae_TB_3_2864"/>
-          <anchor xml:id="Bae_TB_3_5671"/>Die drei Deputirten waren in seinem Bureau, hatten ausfürlich 
+          <anchor xml:id="Bae_TB_3_5671"/>
+        <p xml:id="Bae_TB_3_2863">Die drei Deputirten waren in seinem Bureau, hatten ausfürlich 
           <choice xml:id="Bae_TB_3_2865">
             <abbr xml:id="Bae_TB_3_2866">u.</abbr>
             <expan xml:id="Bae_TB_3_2867">und</expan>
@@ -4095,25 +3963,23 @@
           <persName key="SchwegelJoseph" ref="https://d-nb.info/gnd/130652784" xml:id="Bae_TB_3_2896">Schwegel</persName> wollte niemals alles erzählen was 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_2897">Thun</persName> damals in kindischem Ärger gesagt hatte. 
         </p>
-        <p xml:id="Bae_TB_3_2898">
           <pb facs="#F_K-4_Bae_TB_3_091" n="50v" xml:id="Bae_TB_3_5408"/>
           <note type="editorial" xml:id="Bae_TB_3_5409">Diese Seite ist leer.</note>
-          <pb facs="#F_K-4_Bae_TB_3_092" n="51r" xml:id="Bae_TB_3_2899"/>Es ist jetzt wohl am Platze, wenn ich meine eigenen Bedenken gegen die 
+          <pb facs="#F_K-4_Bae_TB_3_092" n="51r" xml:id="Bae_TB_3_2899"/>
+        <p xml:id="Bae_TB_3_2898">Es ist jetzt wohl am Platze, wenn ich meine eigenen Bedenken gegen die 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_2900">Thun'schen</persName> "Grundzüge" kurz zusammenfasse. 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_2901">Thun</persName> hatte dieselben nie formell in den 
           <orgName key="Ministerrat" ref="https://d-nb.info/gnd/4236755-4" xml:id="Bae_TB_3_2902">
             <choice xml:id="Bae_TB_3_2903">
               <abbr xml:id="Bae_TB_3_2904">M.</abbr>
               <expan xml:id="Bae_TB_3_2905">Minister</expan>
-            </choice>Rath 
-          </orgName> gebracht, sondern dort nur allgemein davon gesprochen 
+            </choice>Rath</orgName> gebracht, sondern dort nur allgemein davon gesprochen 
           <choice xml:id="Bae_TB_3_2906">
             <abbr xml:id="Bae_TB_3_2907">u.</abbr>
             <expan xml:id="Bae_TB_3_2908">und</expan>
           </choice> ich glaube nicht dass ausser 
           <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_TB_3_2909">Kaizl</persName>, 
-          <persName key="BylandtRheidtArthur" ref="https://d-nb.info/gnd/1049718305" xml:id="Bae_TB_3_2910">Bylant</persName>
-          <choice xml:id="Bae_TB_3_2911">
+          <persName key="BylandtRheidtArthur" ref="https://d-nb.info/gnd/1049718305" xml:id="Bae_TB_3_2910">Bylant</persName> <choice xml:id="Bae_TB_3_2911">
             <abbr xml:id="Bae_TB_3_2912">u.</abbr>
             <expan xml:id="Bae_TB_3_2913">und</expan>
           </choice> mir einer der andern Minister dieselben genau gekannt haben, vielleicht 
@@ -4122,8 +3988,7 @@
             <choice xml:id="Bae_TB_3_2916">
               <abbr xml:id="Bae_TB_3_2917">M.</abbr>
               <expan xml:id="Bae_TB_3_2918">Minister</expan>
-            </choice>Rathe 
-          </orgName> hatte 
+            </choice>Rathe</orgName> hatte 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_2919">Thun</persName> nur die Vollmacht eingeholt mit den Parteien zu verhandeln; über das Meritum hätte man sich nie 
           <choice xml:id="Bae_TB_3_2920">
             <abbr xml:id="Bae_TB_3_2921">u.</abbr>
@@ -4141,8 +4006,7 @@
             <expan xml:id="Bae_TB_3_2930">und</expan>
           </choice> er veranstaltete daher eine "Ministerbesprechung" ohne Schriftfürer, an der nur 
           <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_TB_3_2931">Kaizl</persName>, 
-          <persName key="BylandtRheidtArthur" ref="https://d-nb.info/gnd/1049718305" xml:id="Bae_TB_3_2932">Bylant</persName>
-          <choice xml:id="Bae_TB_3_2933">
+          <persName key="BylandtRheidtArthur" ref="https://d-nb.info/gnd/1049718305" xml:id="Bae_TB_3_2932">Bylant</persName> <choice xml:id="Bae_TB_3_2933">
             <abbr xml:id="Bae_TB_3_2934">u.</abbr>
             <expan xml:id="Bae_TB_3_2935">und</expan>
           </choice> ich, vielleicht auch 
@@ -4198,13 +4062,12 @@
             <abbr xml:id="Bae_TB_3_2973">u.</abbr>
             <expan xml:id="Bae_TB_3_2974">und</expan>
           </choice> bis dahin kein Aufhören des Kampfes, sondern eine Steigerung. Unläugbar hing die ganze Idee 
-          <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_2975">Thun's</persName> mit der Abgrenzung der Bezirke zusammen, da das Sprachenrecht Bezirks weise gelten sollte; diese Abgrenzung hing aber wieder vom 
+          <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_2975">Thun's</persName> mit der Abgrenzung der Bezirke zusammen, da das Sprachenrecht Bezirksweise gelten sollte; diese Abgrenzung hing aber wieder vom 
           <orgName key="LandtagBoehmen" ref="https://d-nb.info/gnd/5005623-2" xml:id="Bae_TB_3_2976">
             <choice xml:id="Bae_TB_3_2977">
               <abbr xml:id="Bae_TB_3_2978">böhm.</abbr>
               <expan xml:id="Bae_TB_3_2979">böhmischen</expan>
-            </choice> Landtage 
-          </orgName> ab, mit dem die Deutschen gerade in dieser Frage die schlechtesten Erfahrungen gemacht hatten! Und keine Garantie dass es jetzt anders sein werde! Nun aber die staatliche Seite der ganzen Sache! In 114 Bezirken in 
+            </choice> Landtage</orgName> ab, mit dem die Deutschen gerade in dieser Frage die schlechtesten Erfahrungen gemacht hatten! Und keine Garantie dass es jetzt anders sein werde! Nun aber die staatliche Seite der ganzen Sache! In 114 Bezirken in 
           <placeName key="Boehmen" ref="https://www.geonames.org/3078198/cechy.html" xml:id="Bae_TB_3_2980">Böhmen</placeName> sollte das Čechische ausschliesslich 
           <pb facs="#F_K-4_Bae_TB_3_093e" n="53v" xml:id="Bae_TB_3_5414"/>
           <note type="editorial" xml:id="Bae_TB_3_5415">Diese Seite ist leer.</note>
@@ -4217,8 +4080,7 @@
           <choice xml:id="Bae_TB_3_2986">
             <abbr xml:id="Bae_TB_3_2987">u.</abbr>
             <expan xml:id="Bae_TB_3_2988">und</expan>
-          </choice>
-          <choice xml:id="Bae_TB_3_2989">
+          </choice> <choice xml:id="Bae_TB_3_2989">
             <abbr xml:id="Bae_TB_3_2990">polit.</abbr>
             <expan xml:id="Bae_TB_3_2991">politischen</expan>
           </choice> Behörden, bei Steuerämtern 
@@ -4337,8 +4199,7 @@
             <choice xml:id="Bae_TB_3_3074">
               <abbr xml:id="Bae_TB_3_3075">M.</abbr>
               <expan xml:id="Bae_TB_3_3076">Minister</expan>
-            </choice>Präsident 
-          </persName> meinte, das sei allerdings eine ganz andere Auffassung. 
+            </choice>Präsident</persName> meinte, das sei allerdings eine ganz andere Auffassung. 
           <persName key="BylandtRheidtArthur" ref="https://d-nb.info/gnd/1049718305" xml:id="Bae_TB_3_3077">Bylant</persName> machte dann noch einige nichtssagende Bemerkungen 
           <choice xml:id="Bae_TB_3_3078">
             <abbr xml:id="Bae_TB_3_3079">u.</abbr>
@@ -4363,8 +4224,7 @@
             <choice xml:id="Bae_TB_3_3092">
               <abbr xml:id="Bae_TB_3_3093">Osw.</abbr>
               <expan xml:id="Bae_TB_3_3094">Oswald</expan>
-            </choice> Thun 
-          </persName>, 
+            </choice> Thun</persName>, 
           <persName key="RohanAlain" ref="https://d-nb.info/gnd/139262210" xml:id="Bae_TB_3_3095">Rohan</persName>, 
           <persName key="AuerspergKarlMaria" ref="https://d-nb.info/gnd/135828651" xml:id="Bae_TB_3_3096">
             <choice xml:id="Bae_TB_3_3097">
@@ -4378,8 +4238,7 @@
             <choice xml:id="Bae_TB_3_3103">
               <abbr xml:id="Bae_TB_3_3104">Osw.</abbr>
               <expan xml:id="Bae_TB_3_3105">Oswald</expan>
-            </choice> Thun 
-          </persName> discutirt 
+            </choice> Thun</persName> discutirt 
           <choice xml:id="Bae_TB_3_3106">
             <abbr xml:id="Bae_TB_3_3107">u.</abbr>
             <expan xml:id="Bae_TB_3_3108">und</expan>
@@ -4438,8 +4297,7 @@
             <choice xml:id="Bae_TB_3_3148">
               <abbr xml:id="Bae_TB_3_3149">M.</abbr>
               <expan xml:id="Bae_TB_3_3150">Minister</expan>
-            </choice>Präsident 
-          </persName> darauf vorbereitet wurde. 
+            </choice>Präsident</persName> darauf vorbereitet wurde. 
           <app from="#Bae_MF_2_2952" type="equal" xml:id="Bae_TB_3_3151">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_3152">erreichbar scheinen. Die andern waren über diese Aufgeknöpftheit sehr erstaunt und tadelten sie, aber Auersperg hatte mir – der mich ja früher privatim gefragt hatte, ob er es sagen solle – hatte mir damit einen sehr erwünschten Dienst geleistet, denn die politische Lage gestaltete sich mehr und mehr so, daß mein Austritt nur eine Frage der Zeit war und es mir sehr gelegen kam, daß der Ministerpräsident darauf vorbereitet wurde.</rdg>
           </app>
@@ -4463,7 +4321,7 @@
         <p xml:id="Bae_TB_3_3164">
           <anchor xml:id="Bae_TB_3_3165"/>Im 
           <orgName key="Ministerrat" ref="https://d-nb.info/gnd/4236755-4" xml:id="Bae_TB_3_3166">Ministerrate</orgName> verfolgte 
-          <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_3167">Thun</persName> die Sache noch einige Zeit weiter; ob wirklich inder Absicht sie weiter zu gestalten oder ob nur um seinen Misserfolg zu masciren, das weis ich nicht. Am 
+          <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_3167">Thun</persName> die Sache noch einige Zeit weiter; ob wirklich in der Absicht sie weiter zu gestalten oder ob nur um seinen Misserfolg zu masciren, das weis ich nicht. Am 
           <date when="1898-07-16" xml:id="Bae_TB_3_3168">16. Juli</date> referirte er im 
           <orgName key="Ministerrat" ref="https://d-nb.info/gnd/4236755-4" xml:id="Bae_TB_3_3169">
             <choice xml:id="Bae_TB_3_3170">
@@ -4479,8 +4337,7 @@
             <choice xml:id="Bae_TB_3_3177">
               <abbr xml:id="Bae_TB_3_3178">verf.</abbr>
               <expan xml:id="Bae_TB_3_3179">verfassungstreuen</expan>
-            </choice> Großgrundbesitz 
-          </orgName> aus. Er wollte damals noch einmal mit 
+            </choice> Großgrundbesitz</orgName> aus. Er wollte damals noch einmal mit 
           <persName key="ChlumeckyJohann" ref="https://d-nb.info/gnd/116505907" xml:id="Bae_TB_3_3180">Chlumetzky</persName> über die Sache reden 
           <choice xml:id="Bae_TB_3_3181">
             <abbr xml:id="Bae_TB_3_3182">u.</abbr>
@@ -4497,11 +4354,10 @@
           <choice xml:id="Bae_TB_3_3190">
             <abbr xml:id="Bae_TB_3_3191">u.</abbr>
             <expan xml:id="Bae_TB_3_3192">und</expan>
-          </choice> die Formulirung fertig zu machen. 
+          </choice> die Formulirung fertig zu machen.</p> 
           <pb facs="#F_K-4_Bae_TB_3_101" n="57v" xml:id="Bae_TB_3_5422"/>
           <note type="editorial" xml:id="Bae_TB_3_5423">Diese Seite ist leer.</note>
           <pb facs="#F_K-4_Bae_TB_3_102" n="58r" xml:id="Bae_TB_3_3193"/>
-        </p>
         <p xml:id="Bae_TB_3_3194">Die Idee den 
           <index xml:id="Bae_TB_3_3195">
             <term key="KaiserlichesNotverordnungsrecht" xml:id="Bae_TB_3_3196">§ 14</term>
@@ -4514,8 +4370,7 @@
             <choice xml:id="Bae_TB_3_3201">
               <abbr xml:id="Bae_TB_3_3202">M.</abbr>
               <expan xml:id="Bae_TB_3_3203">Minister</expan>
-            </choice>Rathe 
-          </orgName> einen Beschluss über die "Grundzüge" einzuholen. Ich aber bereitete alles vor, um nicht nur bezüglich 
+            </choice>Rathe</orgName> einen Beschluss über die "Grundzüge" einzuholen. Ich aber bereitete alles vor, um nicht nur bezüglich 
           <orgName key="Handelsministerium" ref="https://d-nb.info/gnd/7648853-6" xml:id="Bae_TB_3_3204">meines Ministeriums</orgName>, sondern 
           <choice xml:id="Bae_TB_3_3205">
             <abbr xml:id="Bae_TB_3_3206">insbes.</abbr>
@@ -4525,8 +4380,7 @@
             <choice xml:id="Bae_TB_3_3209">
               <abbr xml:id="Bae_TB_3_3210">M.</abbr>
               <expan xml:id="Bae_TB_3_3211">Minister</expan>
-            </choice>Rathe 
-          </orgName> zur Beratung kommen würde einen bis ins Detail sachlichen, aber darum umso wirksameren Widerstand zu leisten. Die Anwendung der "Grundzüge" auf mein Ressort war 
+            </choice>Rathe</orgName> zur Beratung kommen würde einen bis ins Detail sachlichen, aber darum umso wirksameren Widerstand zu leisten. Die Anwendung der "Grundzüge" auf mein Ressort war 
           <choice xml:id="Bae_TB_3_3212">
             <abbr xml:id="Bae_TB_3_3213">überhpt.</abbr>
             <expan xml:id="Bae_TB_3_3214">überhaupt</expan>
@@ -4574,8 +4428,7 @@
               <choice xml:id="Bae_TB_3_3245">
                 <abbr xml:id="Bae_TB_3_3246">ungar.</abbr>
                 <expan xml:id="Bae_TB_3_3247">ungarische</expan>
-              </choice> Ausgleich 
-            </term>
+              </choice> Ausgleich</term>
             <index xml:id="Bae_TB_3_3248">
               <term key="Ausgleich" xml:id="Bae_TB_3_3249"/>
             </index>
@@ -4705,8 +4558,7 @@
             <index xml:id="Bae_TB_3_3335">
               <term key="Ausgleich" xml:id="Bae_TB_3_3336"/>
             </index>
-          </index>
-          <choice xml:id="Bae_TB_3_3337">
+          </index> <choice xml:id="Bae_TB_3_3337">
             <abbr xml:id="Bae_TB_3_3338">u.</abbr>
             <expan xml:id="Bae_TB_3_3339">und</expan>
           </choice> gewiss war ihm an dem Ganzen nichts klar als der immer wiederkehrende Ausspruch des 
@@ -4730,7 +4582,7 @@
             <abbr xml:id="Bae_TB_3_3353">u.</abbr>
             <expan xml:id="Bae_TB_3_3354">und</expan>
           </choice>
-          <persName key="GautschPaul" ref="https://d-nb.info/gnd/137078080" xml:id="Bae_TB_3_3355">Gautsch</persName> samt allen Akten einzusehen - wenn ich ein vollberechtigtes Urteil über den critischen Stand der 
+          <persName key="GautschPaul" ref="https://d-nb.info/gnd/137078080" xml:id="Bae_TB_3_3355">Gautsch</persName> samt allen Akten einzusehen – wenn ich ein vollberechtigtes Urteil über den critischen Stand der 
           <index xml:id="Bae_TB_3_3356">
             <term key="OesterreichUngarn" xml:id="Bae_TB_3_3357">
               <choice xml:id="Bae_TB_3_3358">
@@ -4829,8 +4681,7 @@
           <choice xml:id="Bae_TB_3_3423">
             <abbr xml:id="Bae_TB_3_3424">u.</abbr>
             <expan xml:id="Bae_TB_3_3425">und</expan>
-          </choice> ganz entschieden auf dem junctim 
-          <app from="#Bae_MF_2_3085" type="equal" xml:id="Bae_TB_3_3426">
+          </choice> ganz entschieden auf dem junctim<app from="#Bae_MF_2_3085" type="equal" xml:id="Bae_TB_3_3426">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_3427">unsere Regierungen mit Schwäche gegen Ungarn erblich belastet sind. Die Verhandlungen bezüglich des Zoll und Handelsbündnisses wurden durch Glanz in ehrlicher bureaukratischer Weise, aber ohne Kraft und vor allem ohne Uebersicht und ohne Kenntniss der Verhältnisse und Ansprüche geführt, die wir den Ungarn gegenüber hätten geltend machen können und sollen. Trotz allen notorischen, rein unbegreiflichen Fehlern, die Bilinski gemacht hat, erscheint er, sowie seine Nachfolger Böhm in einem bessern Lichte, als Kaizl später auf sie fallen ließ. Beide beharrten auf einer Quote von 36 und ganz entschieden auf dem junctim</rdg>
           </app>
           <anchor xml:id="Bae_TB_3_3428"/>
@@ -4894,15 +4745,14 @@
             <choice xml:id="Bae_TB_3_3472">
               <abbr xml:id="Bae_TB_3_3473">M.</abbr>
               <expan xml:id="Bae_TB_3_3474">Minister</expan>
-            </choice>Präsidenten 
-          </persName> vom 
+            </choice>Präsidenten</persName> vom 
           <date when="1898-01-06" xml:id="Bae_TB_3_3475">6. Jänner 1898</date> () 
           <app from="#Bae_MF_2_3139" type="equal" xml:id="Bae_TB_3_3476">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_3477">Note des ungarischen Ministerpräsidenten vom 6. Jänner 1898</rdg>
           </app>
           <anchor xml:id="Bae_TB_3_3478"/>lässt vermuten, 
           <app from="#Bae_MF_2_3145" type="notEqual" xml:id="Bae_TB_3_3479">
-            <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_3480">zeige, </rdg>
+            <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_3480">zeige,</rdg>
           </app>
           <anchor xml:id="Bae_TB_3_3481"/>dass 
           <persName key="GautschPaul" ref="https://d-nb.info/gnd/137078080" xml:id="Bae_TB_3_3482">Gautsch</persName> versucht hatte, sich auf die Hinterfüsse zu stellen. 
@@ -4932,8 +4782,7 @@
               <choice xml:id="Bae_TB_3_3500">
                 <abbr xml:id="Bae_TB_3_3501">u.</abbr>
                 <expan xml:id="Bae_TB_3_3502">und</expan>
-              </choice> Handelsbündnisses 
-            </term>
+              </choice> Handelsbündnisses</term>
             <index xml:id="Bae_TB_3_3503">
               <term key="Zollbuendnis" xml:id="Bae_TB_3_3504"/>
             </index>
@@ -4966,11 +4815,9 @@
           <anchor xml:id="Bae_TB_3_3523"/>vorgelegt ohne 
           <index xml:id="Bae_TB_3_3524">
             <term key="OesterreichUngarn" xml:id="Bae_TB_3_3525">Quote</term>
-            <index xml:id="Bae_TB_3_3526">
-              <term key="Quote" xml:id="Bae_TB_3_3527"/>
+            <index xml:id="Bae_TB_3_3526"><term key="Quote" xml:id="Bae_TB_3_3527"/>
             </index>
-          </index>
-          <app from="#Bae_MF_2_3173" type="notEqual" xml:id="Bae_TB_3_3528">
+          </index> <app from="#Bae_MF_2_3173" type="notEqual" xml:id="Bae_TB_3_3528">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_3529">ohne Quote vorzulegen</rdg>
           </app>
           <anchor xml:id="Bae_TB_3_3530"/>war aber die Pforte, durch die 
@@ -4985,14 +4832,11 @@
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_3537">war aber die Pforte, durch die Ungarn zu entschlüpfen dachte. Ein charakteristisches Licht auf die ungarische Wirtschaftspolitik wirft der Notenwechsel</rdg>
           </app>
           <anchor xml:id="Bae_TB_3_3538"/>zwischen 
-          <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_TB_3_3539">Banffy</persName>
-          <choice xml:id="Bae_TB_3_3540">
+          <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_TB_3_3539">Banffy</persName> <choice xml:id="Bae_TB_3_3540">
             <abbr xml:id="Bae_TB_3_3541">u.</abbr>
             <expan xml:id="Bae_TB_3_3542">und</expan>
-          </choice>
-          <persName key="KallayBeni" ref="https://d-nb.info/gnd/119001993" xml:id="Bae_TB_3_3543">Kallay</persName> aus dem Jahre 
-          <date when="1896" xml:id="Bae_TB_3_3544">1896</date>
-          <app from="#Bae_MF_2_3185" type="notEqual" xml:id="Bae_TB_3_3545">
+          </choice> <persName key="KallayBeni" ref="https://d-nb.info/gnd/119001993" xml:id="Bae_TB_3_3543">Kallay</persName> aus dem Jahre 
+          <date when="1896" xml:id="Bae_TB_3_3544">1896</date> <app from="#Bae_MF_2_3185" type="notEqual" xml:id="Bae_TB_3_3545">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_3546">(Spätherbst 1896) zwischen Banffy und Kallay</rdg>
           </app>
           <anchor xml:id="Bae_TB_3_3547"/>in betreff der dalmatinisch-bosnischen Eisenbahnanschlüsse. 
@@ -5004,8 +4848,7 @@
             <rdg xml:id="Bae_TB_3_5580">…</rdg>
           </app>
           <!-- hier die Einfügung von 65v -->
-          <anchor xml:id="Bae_TB_3_3553"/>Es ist egoistische Mittelstaatspolitik 
-          <app from="#Bae_MF_2_3206" type="equal" xml:id="Bae_TB_3_3554">
+          <anchor xml:id="Bae_TB_3_3553"/>Es ist egoistische Mittelstaatspolitik<app from="#Bae_MF_2_3206" type="equal" xml:id="Bae_TB_3_3554">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_3555">Es ist egoistische Mittelstaatspolitik</rdg>
           </app>
           <anchor xml:id="Bae_TB_3_3556"/>, die sich offenbart; 
@@ -5054,16 +4897,14 @@
           </choice> fühlen zu lernen. 
           <app from="#Bae_MF_2_3229" type="equal" xml:id="Bae_TB_3_3590">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_3591">Wir hatten während des Sommers 1898 reichlich Gelegenheit diesen ungarischen Standpunkt kennen und fühlen zu lernen.</rdg>
-          </app>
+          </app></p>
           <pb facs="#F_K-4_Bae_TB_3_111" n="64v" xml:id="Bae_TB_3_5436"/>
           <note type="editorial" xml:id="Bae_TB_3_5437">Hier finden sich Ergänzungen, Korrekturen oder Kommentare Baernreithers. Diese finden sich an der entsprechenden Stelle im Tagebuch oder im Manuskript Fragmente.</note>
-        </p>
+      <pb facs="#F_K-4_Bae_TB_3_112" n="65r" xml:id="Bae_TB_3_3594"/>
         <p xml:id="Bae_TB_3_3592">
           <anchor xml:id="Bae_TB_3_3593"/>
-          <pb facs="#F_K-4_Bae_TB_3_112" n="65r" xml:id="Bae_TB_3_3594"/>
           <hi rendition="#ul" xml:id="Bae_TB_3_3595">2. Unser erster Besuch in 
-            <placeName key="Budapest" ref="https://www.geonames.org/3054638/budapest.html" xml:id="Bae_TB_3_3596">Budapest</placeName>. 
-          </hi> Es war Sache der Courtoisie dass 
+            <placeName key="Budapest" ref="https://www.geonames.org/3054638/budapest.html" xml:id="Bae_TB_3_3596">Budapest</placeName>.</hi> Es war Sache der Courtoisie dass 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_3597">Thun</persName> mit den beiden Ressortministern bald nach seinem Amtsantritte nach 
           <placeName key="Budapest" ref="https://www.geonames.org/3054638/budapest.html" xml:id="Bae_TB_3_3598">Budapest</placeName> ging um Fühlung mit der 
           <choice xml:id="Bae_TB_3_3599">
@@ -5102,12 +4943,10 @@
             </index>
           </index> bis 
           <date when="1898-05-01" xml:id="Bae_TB_3_3626">1. Mai</date> vorlegen zu wollen. 
-          <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_3627">Thun</persName>
-          <choice xml:id="Bae_TB_3_3628">
+          <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_3627">Thun</persName> <choice xml:id="Bae_TB_3_3628">
             <abbr xml:id="Bae_TB_3_3629">u.</abbr>
             <expan xml:id="Bae_TB_3_3630">und</expan>
-          </choice>
-          <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_TB_3_3631">Kaizl</persName> sprachen wohl davon das junctim 
+          </choice> <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_TB_3_3631">Kaizl</persName> sprachen wohl davon das junctim 
           <app from="#Bae_MF_2_3253" type="equal" xml:id="Bae_TB_3_3632">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_3633">dieser Punkt sowie die sich daraus ergebende Konsequenz, daß dann neue Verhandlungen mit Ungarn notwendig werden würden nicht weiter ausgesponnen. Diese erste Konferenz in Budapest bewegte sich in Allgemeinheiten, das Wertvollste für die Ungarn war ja die Zusage den Ausgleich bis 1. Mai vorlegen zu wollen. Thun und Kaizl sprachen wohl davon, das junctim</rdg>
           </app>
@@ -5123,8 +4962,7 @@
             </index>
           </index> damals ex professo nicht behandelt, wenn ich mich recht erinnere. Nach den allgemeinen Erörterungen kamen einige Ressortfragen an die Reihe. 
           <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_TB_3_3642">Kaizl</persName> bereinigte einige Details mit 
-          <persName key="LukacsLaszlo" ref="https://d-nb.info/gnd/101976869X" xml:id="Bae_TB_3_3643">Lukacs</persName>
-          <choice xml:id="Bae_TB_3_3644">
+          <persName key="LukacsLaszlo" ref="https://d-nb.info/gnd/101976869X" xml:id="Bae_TB_3_3643">Lukacs</persName> <choice xml:id="Bae_TB_3_3644">
             <abbr xml:id="Bae_TB_3_3645">u.A.</abbr>
             <expan xml:id="Bae_TB_3_3646">unter anderem</expan>
           </choice> auch das Material betreffend, welches der 
@@ -5164,8 +5002,7 @@
               <choice xml:id="Bae_TB_3_3655">
                 <abbr xml:id="Bae_TB_3_3656">u.</abbr>
                 <expan xml:id="Bae_TB_3_3657">und</expan>
-              </choice> Handelsbündniss 
-            </term>
+              </choice> Handelsbündniss</term>
             <index xml:id="Bae_TB_3_3658">
               <term key="Zollbuendnis" xml:id="Bae_TB_3_3659"/>
             </index>
@@ -5285,17 +5122,14 @@
           <persName key="WekerleSandor" ref="https://d-nb.info/gnd/119128691" xml:id="Bae_TB_3_3745">Wekerle</persName>, 
           <persName key="SzaparyGyula" ref="https://d-nb.info/gnd/1050990978" xml:id="Bae_TB_3_3746">Szápáry</persName> – das Entscheidende ist aber, dass in dieser Reihe auch 
           <add place="across" xml:id="Bae_TB_3_3747">das Bild</add> des 
-          <persName key="BatthyanyLajos" ref="https://d-nb.info/gnd/118850385" xml:id="Bae_TB_3_3748">Ministerpräsidenten Batthyány</persName>
-          <app from="#Bae_MF_2_3314" type="equal" xml:id="Bae_TB_3_3749">
+          <persName key="BatthyanyLajos" ref="https://d-nb.info/gnd/118850385" xml:id="Bae_TB_3_3748">Ministerpräsidenten Batthyány</persName> <app from="#Bae_MF_2_3314" type="equal" xml:id="Bae_TB_3_3749">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_3750">ich, daß dies bei den Ungarn nicht verfing. Sie setzten alle dem die geschlossene Macht einer Parteiregierung entgegen, sie beriefen sich stets auf die Verpflichtungen gegenüber ihrem Land und ihrer Majorität und wenn nötig umgekehrt darauf, daß niemand anderer als sie die Majorität hinter sich habe. Mir machte es den Eindruck Männer vor mir zu haben, die gewohnt waren in den Verhandlungen mit Oesterreich Sieger zu bleiben; sie traten als beati possidentes mit Sicherheit auf. Die Ursachen ihres sicheren Auftretens liegen allerdings noch viel tiefer. Unsere Beratungen, jetzt und in der Folge, fanden in den Räumen des Ministerpräsidiums statt in Ofen gegenüber der Burg. Aus den den Zimmern ist eine herrliche Aussicht über die beiden Städte, den Lauf der Donau – ein großartiges belebtes Bild des Wachstums, der Verschönerung, des Verkehrs der Hauptstadt. Das pulsierende Leben derselben blickt hier sozusagen in die Fenster herein, die Minister zu steter Kraftanstrengung im Interesse des Vaterlandes aneifernd. In den Zimmern hängen die Porträts der gewesenen Ministerpräsidenten, Andrássy, Tisza, Wenkheim, Szlávy, Bittó, Wekerle, Szápáry – das Entscheidende ist aber, daß in dieser Reihe auch das Bild des Ministerpräsidenten Batthyány</rdg>
           </app>
-          <anchor xml:id="Bae_TB_3_3751"/>dort 
-          <app from="#Bae_MF_2_3337" type="missing" xml:id="Bae_TB_3_3752">
+          <anchor xml:id="Bae_TB_3_3751"/>dort <app from="#Bae_MF_2_3337" type="missing" xml:id="Bae_TB_3_3752">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_3_3753"/>
           </app>
           <anchor xml:id="Bae_TB_3_3754"/>hängt, im Jahre 
-          <date when="1848" xml:id="Bae_TB_3_3755">1848</date>
-          <note xml:id="Bae_TB_3_3756">Von Baernreither mit Bleistift korrigiert in: 1849</note>für die ungarische Idee erschossen, Blutzeuge der Rechtscontinuität, welche das 
+          <date when="1848" xml:id="Bae_TB_3_3755">1848</date> für die ungarische Idee erschossen, Blutzeuge der Rechtscontinuität, welche das 
           <choice xml:id="Bae_TB_3_3757">
             <abbr xml:id="Bae_TB_3_3758">ungar.</abbr>
             <expan xml:id="Bae_TB_3_3759">ungarische</expan>
@@ -5362,7 +5196,7 @@
         <p xml:id="Bae_TB_3_5596">bezüglich der Erneuerung des Zoll- und Handelsbündnisses fordert die ungarische Regierung in Oesterreich "vollkräftige Gesetze", widrigenfalls das Selbstbestimmungsrecht Ungarns Platz greift; ein in 
           <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_TB_3_5597">Oesterreich</placeName> auf Grund des Notparagraphen beruhendes Zoll- und Handelsbündnis könne 
           <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_TB_3_5598">Ungarn</placeName> nicht eingehen; ebenso wenig könnte es einem Provisorium zustimmen, ausser in dem einzigen Fall als das Zoll- und Handelbündnis in aussichtsreicher parlamentarischer Verhandlung in 
-          <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_TB_3_5599">Oesterreich</placeName> stände und nur ein weiterer Zeitaufwand noch nötig wäre. Damit war der österreichischen Regierung die Schling um den Hals gelegt. 
+          <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_TB_3_5599">Oesterreich</placeName> stände und nur ein weiterer Zeitaufwand noch nötig wäre. Damit war der österreichischen Regierung die Schlinge um den Hals gelegt. 
         </p>
         <note type="editorial" xml:id="Bae_TB_3_5600">Hier handelt es sich um eine nachträgliche Einfügung von Baernreither für das Manuskript Fragmente.</note>
         <anchor xml:id="Bae_TB_3_5601"/>
@@ -5554,8 +5388,7 @@
             <choice xml:id="Bae_TB_3_3929">
               <abbr xml:id="Bae_TB_3_3930">M.</abbr>
               <expan xml:id="Bae_TB_3_3931">Minister</expan>
-            </choice>Rathe 
-          </orgName> die dringende Wichtigkeit der 
+            </choice>Rathe</orgName> die dringende Wichtigkeit der 
           <index xml:id="Bae_TB_3_3932">
             <term key="OesterreichUngarn" xml:id="Bae_TB_3_3933">Ausgleichsfrage</term>
             <index xml:id="Bae_TB_3_3934">
@@ -5806,9 +5639,7 @@
           </orgName>, am 
           <date when="1898-05-27" xml:id="Bae_TB_3_4112">27. Mai</date>, in welchem über unsere 
           <placeName key="Budapest" ref="https://www.geonames.org/3054638/budapest.html" xml:id="Bae_TB_3_4113">Budapester</placeName> Mission referirt wurde, wurde die Auflösung des 
-          <orgName key="GemeinderatGraz" ref="https://d-nb.info/gnd/7725681-5" xml:id="Bae_TB_3_4114">
-            <placeName key="Graz" ref="https://www.geonames.org/2778058/graz-stadt.html" xml:id="Bae_TB_3_4115">Grazer</placeName> Gemeinderates 
-          </orgName> beschlossen trotz meines Hinweises, dass jetzt doch nicht der Moment sei, sich mit den Deutschen ganz zu überwerfen. Aber wie ich schon erzählt habe, folgte 
+          <orgName key="GemeinderatGraz" ref="https://d-nb.info/gnd/7725681-5" xml:id="Bae_TB_3_4114">Grazer Gemeinderates</orgName> beschlossen trotz meines Hinweises, dass jetzt doch nicht der Moment sei, sich mit den Deutschen ganz zu überwerfen. Aber wie ich schon erzählt habe, folgte 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_3_4116">Thun</persName> in der 
           <placeName key="Graz" ref="https://www.geonames.org/2778058/graz-stadt.html" xml:id="Bae_TB_3_4117">Grazer</placeName> Sache den leider ganz missleiteten Intentionen der 
           <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_TB_3_4118">Krone</persName>. Nach seiner Rückkehr von 
