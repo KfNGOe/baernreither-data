@@ -1754,9 +1754,9 @@
             <abbr xml:id="Bae_TB_9_1151">u.</abbr>
             <expan xml:id="Bae_TB_9_1152">und</expan>
           </choice> nur die specifischen phonetischen cyrillischen Schriftzeichen beibehalten. </p>
-        <p xml:id="Bae_TB_9_1153">Den <placeName key="Agram"
+        <p xml:id="Bae_TB_9_1153">Den  <index><term key="AgramerHochverratsprozess"><placeName key="Agram"
             ref="https://www.geonames.org/3186886/zagreb.html" xml:id="Bae_TB_9_1154"
-            >Agramer</placeName> Prozess verurteilt er natürlich auf das Schärfste. Eine culturelle
+          >Agramer</placeName> Prozess</term></index> verurteilt er natürlich auf das Schärfste. Eine culturelle
           Gemeinsamkeit wird man immer anerkennen müssen, so wie die Deutschösterreicher ihre
           Gemeinsamkeit mit dem Reich aufrechterhalten <choice xml:id="Bae_TB_9_1155">
             <abbr xml:id="Bae_TB_9_1156">u.</abbr>
@@ -1777,10 +1777,11 @@
           einen modernen Staat nicht assimilierbar. Hindernisse der Culturentwicklung in <placeName
             key="Bosnien" ref="https://www.geonames.org/3277605/bosnia-and-herzegovina.html"
             xml:id="Bae_TB_9_1167">Bosnien</placeName>, die nur in der Emancipation der Bauern auf
-          Kosten der Grundherren bestehen kann. <choice xml:id="Bae_TB_9_1168">
+          Kosten der Grundherren bestehen kann. <placeName key="Oesterreich"
+            ref="https://www.geonames.org/2782113/republic-of-austria.html"><choice xml:id="Bae_TB_9_1168">
             <abbr xml:id="Bae_TB_9_1169">Ö.</abbr>
             <expan xml:id="Bae_TB_9_1170">Österreich</expan>
-          </choice> kann die Mohammedaner daher nie zufriedenstellen <choice xml:id="Bae_TB_9_1171">
+          </choice></placeName> kann die Mohammedaner daher nie zufriedenstellen <choice xml:id="Bae_TB_9_1171">
             <abbr xml:id="Bae_TB_9_1172">u.</abbr>
             <expan xml:id="Bae_TB_9_1173">und</expan>
           </choice> muss mit ihnen in Conflikt kommen. In <placeName key="Serbien"
@@ -1824,10 +1825,10 @@
             >Darányi</persName>, der alles vereitelt <choice xml:id="Bae_TB_9_1198">
             <abbr xml:id="Bae_TB_9_1199">u.</abbr>
             <expan xml:id="Bae_TB_9_1200">und</expan>
-          </choice> den Abschluss der <choice xml:id="Bae_TB_9_1201">
+            </choice> den Abschluss der <index><term key="OesterreichUngarn"><choice xml:id="Bae_TB_9_1201">
             <abbr xml:id="Bae_TB_9_1202">H.</abbr>
             <expan xml:id="Bae_TB_9_1203">Handels</expan>
-          </choice>Verträge hindert. <persName key="AehrenthalAloys"
+            </choice>Verträge</term><index><term key="Handelsvertraege"/></index></index> hindert. <persName key="AehrenthalAloys"
             ref="https://d-nb.info/gnd/119182033" xml:id="Bae_TB_9_1204">
             <choice xml:id="Bae_TB_9_1205">
               <abbr xml:id="Bae_TB_9_1206">Athal.</abbr>
@@ -1838,9 +1839,9 @@
             xml:id="Bae_TB_9_1208">Milovanović</persName> wieder nichts Bestimmtes in Aussicht
           gestellt zu haben. Ist mit meiner Reise sehr einverstanden. Will A[...] empfangen. Hält <!-- identity unknown -->
           <persName key="RauchPaul" ref="https://d-nb.info/gnd/1019375310" xml:id="Bae_TB_9_1209"
-            >Rauch</persName> für ganz ungeeignet, den <placeName key="Agram"
+            >Rauch</persName> für ganz ungeeignet, den  <index><term key="AgramerHochverratsprozess"><placeName key="Agram"
             ref="https://www.geonames.org/3186886/zagreb.html" xml:id="Bae_TB_9_1210"
-            >Agramer</placeName> Process für einen Unsinn. Trialismus sei nichts aber <placeName
+              >Agramer</placeName> Process</term></index> für einen Unsinn. Trialismus sei nichts aber <placeName
             key="Bosnien" ref="https://www.geonames.org/3277605/bosnia-and-herzegovina.html"
             xml:id="Bae_TB_9_1211">Bosnien</placeName> ein Gegengewicht im Spiele des Dualismus das
           nützlich sei. Die Südslawen müsse man <choice xml:id="Bae_TB_9_1212">
@@ -1871,7 +1872,7 @@
         <p xml:id="Bae_TB_9_1232">
           <persName key="TiszaIstvan" ref="https://d-nb.info/gnd/118998897" xml:id="Bae_TB_9_1233"
             >Tisza</persName> ist also das Ideal im Hintergrunde. Das heißt <hi rendition="#ul"
-            xml:id="Bae_TB_9_1234">keine</hi> Wahlreform, keine Verwertung der südslawischen Frage.
+              xml:id="Bae_TB_9_1234">keine</hi> <index><term key="UngarischerReichstag">Wahlreform</term><index><term key="Wahlrechtsreform"/></index></index>, keine Verwertung der südslawischen Frage.
           Er gibt den Rat die Deutschen <add place="across" xml:id="Bae_TB_9_1235">in <placeName
               key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html"
               xml:id="Bae_TB_9_1236">Österreich</placeName>
@@ -1882,8 +1883,8 @@
           </choice> Concessionen macht <persName key="KaiserFranzJosef"
             ref="https://d-nb.info/gnd/118535013" xml:id="Bae_TB_9_1241">der Kaiser</persName>
           nicht. Keine Compagniesprache, aber Unterhandlungen auf wirtschaftlichem Gebiet: <hi
-            rendition="#ul" xml:id="Bae_TB_9_1242">Barzahlungen</hi> und <hi rendition="#ul"
-            xml:id="Bae_TB_9_1243">Zwischenzolllinie</hi>. Aber Unterhandlungen die <hi
+            rendition="#ul" xml:id="Bae_TB_9_1242">Barzahlungen</hi> und <index><term key="OesterreichUngarn"><hi rendition="#ul"
+              xml:id="Bae_TB_9_1243">Zwischenzolllinie</hi></term><index><term key="Zwischenzoll"/></index></index>. Aber Unterhandlungen die <hi
             rendition="#ul" xml:id="Bae_TB_9_1244">nicht</hi> binden, mit Hintertüren zum Heraus.
           Offenbar besteht seine Hoffnung darin, dass inzwischen die <persName key="KossuthLajos"
             ref="https://d-nb.info/gnd/118565702" xml:id="Bae_TB_9_1245">Kossuth</persName>blase
@@ -1896,9 +1897,9 @@
           </choice> durchführt. Barzahlungen sollen (nach <persName key="UrbanKarl"
             ref="https://d-nb.info/gnd/1148771107" xml:id="Bae_TB_9_1252">Urban's</persName> Recept)
           durch Enquete vorbereitet <add place="across" xml:id="Bae_TB_9_1253">werden</add> – Frage
-          des Zwischenzolles genauer studirt werden. Ich machte ihn wiederholt aufmerksam, dass
-          dieser Entwirrungsplan von der Industrie bezahlt würde. Er replicirte dass durch die
-          grossen Cartelle dieser Zwischenzoll ohnehin für viele Producte keine Bedeutung hätte. Man
+          des <index><term key="OesterreichUngarn">Zwischenzolles</term><index><term key="Zwischenzoll"/></index></index> genauer studirt werden. Ich machte ihn wiederholt aufmerksam, dass
+          dieser Entwirrungsplan von der <index><term key="Industrie">Industrie</term></index> bezahlt würde. Er replicirte dass durch die
+          grossen Cartelle dieser <index><term key="OesterreichUngarn">Zwischenzoll</term><index><term key="Zwischenzoll"/></index></index> ohnehin für viele Producte keine Bedeutung hätte. Man
           müsste hüben <choice xml:id="Bae_TB_9_1254">
             <abbr xml:id="Bae_TB_9_1255">u.</abbr>
             <expan xml:id="Bae_TB_9_1256">und</expan>
@@ -1907,7 +1908,7 @@
             >Hauptsache</hi>: ich wendete ein, also etwa Barzahlung <choice xml:id="Bae_TB_9_1258">
             <abbr xml:id="Bae_TB_9_1259">u.</abbr>
             <expan xml:id="Bae_TB_9_1260">und</expan>
-          </choice> Zwischenzoll bis <date when="1927" xml:id="Bae_TB_9_1261">1927</date>
+            </choice> <index><term key="OesterreichUngarn">Zwischenzoll</term><index><term key="Zwischenzoll"/></index></index> bis <date when="1927" xml:id="Bae_TB_9_1261">1927</date>
           <choice xml:id="Bae_TB_9_1262">
             <abbr xml:id="Bae_TB_9_1263">u.</abbr>
             <expan xml:id="Bae_TB_9_1264">und</expan>
@@ -1941,7 +1942,7 @@
             xml:id="Bae_TB_9_1285">
             <abbr xml:id="Bae_TB_9_1286">u.</abbr>
             <expan xml:id="Bae_TB_9_1287">und</expan>
-          </choice> diese Frage sowie die Zwischenzolllinie als discutabel erklären wird – ob mit
+          </choice> diese Frage sowie die <index><term key="OesterreichUngarn">Zwischenzolllinie</term><index><term key="Zwischenzoll"/></index></index> als discutabel erklären wird – ob mit
           diesen Requisiten ein <choice xml:id="Bae_TB_9_1288">
             <abbr xml:id="Bae_TB_9_1289">ungar.</abbr>
             <expan xml:id="Bae_TB_9_1290">ungarisches</expan>
@@ -1955,7 +1956,7 @@
             xml:id="Bae_TB_9_1296">
             <abbr xml:id="Bae_TB_9_1297">u.</abbr>
             <expan xml:id="Bae_TB_9_1298">und</expan>
-          </choice> Auslagen verschoben seien, also in das Budget <date when="1910"
+            </choice> Auslagen verschoben seien, also in das <index><term key="OesterreichUngarn">Budget</term><index><term key="Budget"/></index></index> <date when="1910"
             xml:id="Bae_TB_9_1299">1910</date> keine Dreadnoughts sondern nur rund 250 <choice
             xml:id="Bae_TB_9_1300">
             <abbr xml:id="Bae_TB_9_1301">Mill.</abbr>
@@ -1976,10 +1977,10 @@
           fertig sein? Antwort: wir kämen nur um 1/2 Jahr zu spät. Meine Replik: wenn für die
           Dreadnoughts alles in <placeName key="Oesterreich"
             ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_TB_9_1313"
-            >Österreich</placeName>- <choice xml:id="Bae_TB_9_1314">
+            >Österreich</placeName>- <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html"><choice xml:id="Bae_TB_9_1314">
             <abbr xml:id="Bae_TB_9_1315">U.</abbr>
             <expan xml:id="Bae_TB_9_1316">Ungarn</expan>
-          </choice> beschafft werden soll <choice xml:id="Bae_TB_9_1317">
+          </choice></placeName> beschafft werden soll <choice xml:id="Bae_TB_9_1317">
             <abbr xml:id="Bae_TB_9_1318">u.</abbr>
             <expan xml:id="Bae_TB_9_1319">und</expan>
           </choice> der Bau auch können wir 3 solcher Schiffe nicht in 3 1/2 Jahren bauen, besonders
@@ -2052,7 +2053,7 @@
             <abbr xml:id="Bae_TB_9_1376">Cz.</abbr>
             <expan xml:id="Bae_TB_9_1377">Czechen</expan>
           </choice> miteinander in merito verhandeln. Er ist einverstanden ja keine voreilige
-          Anwendung des § 14 in der Sprachenfrage. § 14 aber überhaupt nur um ernste Sachen zu
+          Anwendung des <index><term key="KaiserlichesNotverordnungsrecht">§ 14</term><index><term key="Paragraph14"/></index></index> in der <index><term key="Nationalitaetenkonflikt">Sprachenfrage</term><index><term key="Sprachenfrage"/></index></index>. <index><term key="KaiserlichesNotverordnungsrecht">§ 14</term><index><term key="Paragraph14"/></index></index> aber überhaupt nur um ernste Sachen zu
           entscheiden. Hier versandete die Conversation leider, wiewol ich trachtete so concret zu
           sprechen als möglich. Sehr lebhaft erklärte er sich einverstanden, als ich sagte, dass die
           Deutschen die Aufgabe haben die Slawen in <placeName key="Oesterreich"
@@ -2184,7 +2185,7 @@
             <expan xml:id="Bae_TB_9_1462">militärischen</expan>
           </choice> Kraft der <placeName key="Tuerkei"
             ref="https://www.geonames.org/298795/republic-of-turkey.html" xml:id="Bae_TB_9_1463"
-            >Türkei</placeName> ( <persName key="GoltzColmar" ref="https://d-nb.info/gnd/118696319"
+            >Türkei</placeName> (<persName key="GoltzColmar" ref="https://d-nb.info/gnd/118696319"
             xml:id="Bae_TB_9_1464">Golz</persName>!) zu Gunsten eines Zusammenschlusses der beiden
           Mächte, nur wirksam gegen <placeName key="Russland"
             ref="https://www.geonames.org/2017370/russian-federation.html" xml:id="Bae_TB_9_1465"
@@ -2194,7 +2195,7 @@
             <expan xml:id="Bae_TB_9_1468">oder</expan>
           </choice> fernern Zukunft gilt als unvermeidlich, weil <placeName key="Russland"
             ref="https://www.geonames.org/2017370/russian-federation.html" xml:id="Bae_TB_9_1469"
-            >Russland</placeName> die Annexion von <placeName key="Bosnien"
+            >Russland</placeName> die <index><term key="Bosnien">Annexion</term><index><term key="Annexion"/></index></index> von <placeName key="Bosnien"
             ref="https://www.geonames.org/3277605/bosnia-and-herzegovina.html"
             xml:id="Bae_TB_9_1470">
             <choice xml:id="Bae_TB_9_1471">
@@ -2297,7 +2298,7 @@
           <placeName key="Racconigi" ref="https://www.geonames.org/6542129/racconigi.html"
             xml:id="Bae_TB_9_1537">Racconigi</placeName>
           <note type="editorial" xml:id="Bae_TB_9_1538">Gemeint ist der russisch-italienische
-            Vertrag von Racconigi aus dem Jahr 1909 zum Erhalt des status quo auf dem Balkan und der
+            Vertrag von <placeName key="Racconigi" ref="https://www.geonames.org/6542129/racconigi.html">Racconigi</placeName> aus dem Jahr 1909 zum Erhalt des status quo auf dem Balkan und der
             Anerkennung italienischer Interessen in Nordafrika.</note> war sehr <choice
             xml:id="Bae_TB_9_1539">
             <abbr xml:id="Bae_TB_9_1540">gg.</abbr>
@@ -2443,7 +2444,7 @@
           <persName key="StadlerJosip" ref="https://d-nb.info/gnd/119097478" xml:id="Bae_TB_9_1632"
             >Stadler</persName>. <!-- identity unknown -->
           <persName key="BurianIstvanStephan" ref="https://d-nb.info/gnd/124541755"
-            xml:id="Bae_TB_9_1633">Burián</persName> meint dass der Thronfolger seine ( <!-- identity unknown -->
+            xml:id="Bae_TB_9_1633">Burián</persName> meint dass der <persName key="ErzherzogFranzFerdinand" ref="https://d-nb.info/gnd/118535005">Thronfolger</persName> seine ( <!-- identity unknown -->
           <persName key="BurianIstvanStephan" ref="https://d-nb.info/gnd/124541755"
             xml:id="Bae_TB_9_1634">Burián's</persName>) Stellung untergrabe. Seine Informanden über
             <placeName key="Bosnien"
@@ -2455,7 +2456,7 @@
             xml:id="Bae_TB_9_1637">Hermenegild Wagner</persName> (der Redakteur des <!-- identity unknown -->
           <orgName key="SarajevoerTagblatt" ref="no_ref" xml:id="Bae_TB_9_1638">
             <placeName key="Sarajevo" ref="https://www.geonames.org/3191281/sarajevo.html"
-              xml:id="Bae_TB_9_1639">Sarajewoer</placeName> Tagblattes </orgName>, das
+              xml:id="Bae_TB_9_1639">Sarajewoer</placeName> Tagblattes</orgName>, das
           christlichsocial ist) und – <!-- identity unknown -->
           <persName key="HofrichterAdolf" ref="https://d-nb.info/gnd/126424128"
             xml:id="Bae_TB_9_1640">Hofrichter</persName>, der Giftmischer. Letzteres meinte er
@@ -2472,7 +2473,7 @@
           <persName key="HorowitzEduard" ref="no_ref" xml:id="Bae_TB_9_1645">Horowitz</persName>
           sprach neulich davon dass man in den nächsten 10-20 Jahren mit einer Emigration von im
           Ganzen 150.000 Mohammedanern zu tun haben werde. <!-- identity unknown -->
-          <persName key="Brabec" ref="no_ref" xml:id="Bae_TB_9_1646">Brabec</persName> sagt auch
+          <persName key="Brabec" xml:id="Bae_TB_9_1646">Brabec</persName> sagt auch
           dass man sich auf eine grosse Emigration gefasst machen müsse und an Colonisation denken
           solle. <!-- identity unknown -->
           <persName key="BurianIstvanStephan" ref="https://d-nb.info/gnd/124541755"
@@ -2557,7 +2558,7 @@
             <choice xml:id="Bae_TB_9_1695">
               <abbr xml:id="Bae_TB_9_1696">auswärt.</abbr>
               <expan xml:id="Bae_TB_9_1697">auswärtige</expan>
-            </choice> Amt </orgName> hat sie dem <!-- identity unknown -->
+            </choice> Amt</orgName> hat sie dem <!-- identity unknown -->
           <persName key="FriedjungHeinrich" ref="https://d-nb.info/gnd/119480700"
             xml:id="Bae_TB_9_1698">Friedjung</persName> verschafft. Unsere Diplomatie ist ganz alte
           Schule. Depeschen kaufen, Konfidententratsch sammeln – statt sich über die grossen
@@ -2852,7 +2853,7 @@
             xml:id="Bae_TB_9_1877">Radowitz</persName> besucht, der mir sagte dass <placeName
             key="Konstantinopel" ref="https://www.geonames.org/745044/istanbul.html"
             xml:id="Bae_TB_9_1878">Constantinopel</placeName> im Februar scheusslich sei. </p>
-        <p xml:id="Bae_TB_9_1879">Prager Tage vom <date when="1910-01-06" xml:id="Bae_TB_9_1880"
+        <p xml:id="Bae_TB_9_1879"><placeName key="Prag" ref="https://www.geonames.org/3067696/prague.html">Prager</placeName> Tage vom <date when="1910-01-06" xml:id="Bae_TB_9_1880"
             >6.</date>- <date when="1910-01-10" xml:id="Bae_TB_9_1881">10.</date>
           <placeName key="Aussig" ref="https://www.geonames.org/3063548/usti-nad-labem.html"
             xml:id="Bae_TB_9_1882">Aussig</placeName> ( <!-- identity unknown -->
@@ -3296,13 +3297,13 @@
             <abbr xml:id="Bae_TB_9_2175">offiz.</abbr>
             <expan xml:id="Bae_TB_9_2176">öffiziösen</expan>
           </choice> Blätter ( <!-- identity unknown -->
-          <orgName key="PragerZeitung" ref="no_ref" xml:id="Bae_TB_9_2177">Prager Zeitung</orgName>,
-            <orgName key="PragerAbendblatt" ref="no_ref" xml:id="Bae_TB_9_2178">Prager
+          <orgName key="PragerZeitung" xml:id="Bae_TB_9_2177">Prager Zeitung</orgName>,
+            <orgName key="PragerAbendblatt" xml:id="Bae_TB_9_2178">Prager
             Abendblatt</orgName>, <!-- identity unknown -->
-          <orgName key="PrazskeNoviny" ref="no_ref" xml:id="Bae_TB_9_2179">Pražský
+          <orgName key="PrazskeNoviny" xml:id="Bae_TB_9_2179">Pražský
           novinky</orgName>) ihr Papier von der <!-- identity unknown -->
           <orgName key="Elbemuehle" ref="https://d-nb.info/gnd/1043681051" xml:id="Bae_TB_9_2180"
-            >Elbemühle</orgName> ( <placeName key="Arnau"
+            >Elbemühle</orgName> (<placeName key="Arnau"
             ref="https://www.geonames.org/11924694/hostinne.html" xml:id="Bae_TB_9_2181"
             >Arnau</placeName>), dieselbe Gesellschaft wie das <orgName key="Fremdenblatt"
             ref="https://d-nb.info/gnd/1086227905" xml:id="Bae_TB_9_2182">Fremdenblatt</orgName>
@@ -3311,13 +3312,13 @@
             <expan xml:id="Bae_TB_9_2185">das heißt</expan>
           </choice> circa um 20% teurer als wie sie es sich wo anders verschaffen könnten. Das in
           einer Auflage von 60.000 erscheinende <!-- identity unknown -->
-          <orgName key="PragerAbendblatt" ref="no_ref" xml:id="Bae_TB_9_2186">Prager
+          <orgName key="PragerAbendblatt" xml:id="Bae_TB_9_2186">Prager
             Abendblatt</orgName> ist ein Privatunternehmen der <orgName key="StatthaltereiBoehmen"
             ref="https://d-nb.info/gnd/5057353-6" xml:id="Bae_TB_9_2187">Statthalterei</orgName>,
           während die offizöse <!-- identity unknown -->
-          <orgName key="PragerZeitung" ref="no_ref" xml:id="Bae_TB_9_2188">Prager Zeitung</orgName>
+          <orgName key="PragerZeitung" xml:id="Bae_TB_9_2188">Prager Zeitung</orgName>
           Staatssache ist. Die Druckerei des <!-- identity unknown -->
-          <orgName key="PragerAbendblatt" ref="no_ref" xml:id="Bae_TB_9_2189">Prager
+          <orgName key="PragerAbendblatt" xml:id="Bae_TB_9_2189">Prager
             Abendblattes</orgName> ist aber auch wieder ein Unternehmen für sich, dass man sich
           denken kann wie da durch Verrechnungen, was Drucken <choice xml:id="Bae_TB_9_2190">
             <abbr xml:id="Bae_TB_9_2191">u.</abbr>
@@ -3416,16 +3417,14 @@
             place="across" xml:id="Bae_TB_9_2255">specifisch <choice xml:id="Bae_TB_9_2256">
               <abbr xml:id="Bae_TB_9_2257">d.</abbr>
               <expan xml:id="Bae_TB_9_2258">deutsch</expan>
-            </choice>böhmischen </add> Repräsentanten im <orgName key="Handelsministerium"
-            ref="https://d-nb.info/gnd/7648853-6" xml:id="Bae_TB_9_2259">Ministerium</orgName> übel
+            </choice>böhmischen </add> Repräsentanten im Ministerium übel
           nehmen <choice xml:id="Bae_TB_9_2260">
             <abbr xml:id="Bae_TB_9_2261">u.</abbr>
             <expan xml:id="Bae_TB_9_2262">und</expan>
           </choice> in welchem Grade? Oder wird man es schlucken. Wenn letzteres geschieht, dann
           muss die bestehende geheime Gegnerschaft gegen <persName key="SchreinerGustav"
             ref="https://d-nb.info/gnd/1032808500" xml:id="Bae_TB_9_2263">Schreiner</persName> sehr
-          stark sein. Frau <persName key="SchreinerGustav" ref="https://d-nb.info/gnd/1032808500"
-            xml:id="Bae_TB_9_2264">Schreiner</persName> hatte am Morgen des fatalen Tages eine
+          stark sein. <persName key="SchreinerAmalie">Frau Schreiner</persName> hatte am Morgen des fatalen Tages eine
           Wohnung in <placeName key="Wien" ref="https://www.geonames.org/2761369/vienna.html"
             xml:id="Bae_TB_9_2265">Wien</placeName> aufgenommen – die ehemalige Wohnung <persName
             key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_TB_9_2266">
@@ -3466,7 +3465,7 @@
           Parteifreunde füllen die Zimmer. Wer aus dem Krankenzimmer kommt, wird mit Fragen
           bestürmt. Bestürzung auf allen Gesichtern. Auf einigen <add place="across"
             xml:id="Bae_TB_9_2290">ist</add> auch zu lesen wie die Gedanken weiter schweifen. Was
-          wird geschehen mit der <orgName key="Verfassungspartei" ref="no_ref"
+          wird geschehen mit der <orgName key="ChristlichsozialePartei" ref="https://d-nb.info/gnd/5199156-1"
             xml:id="Bae_TB_9_2291">Partei</orgName>, mit <placeName key="Wien"
             ref="https://www.geonames.org/2761369/vienna.html" xml:id="Bae_TB_9_2292"
             >Wien</placeName> mit dem Amt des Bürgermeisters? Ein bekannter Fiaker fragt mich: wer
@@ -3592,7 +3591,8 @@
           veranlasst auf dieses Thema, das <choice xml:id="Bae_TB_9_2372">
             <abbr xml:id="Bae_TB_9_2373">gg</abbr>
             <expan xml:id="Bae_TB_9_2374">gegen</expan>
-          </choice> einen Minister des Kaisers gerichtet sei, <add place="across"
+          </choice> einen Minister des <persName key="KaiserFranzJosef"
+            ref="https://d-nb.info/gnd/118535013">Kaisers</persName> gerichtet sei, <add place="across"
             xml:id="Bae_TB_9_2375">
             <hi rendition="#ul" xml:id="Bae_TB_9_2376">nicht</hi>
           </add> einzugehen <choice xml:id="Bae_TB_9_2377">
@@ -3612,12 +3612,10 @@
             xml:id="Bae_TB_9_2387">
             <abbr xml:id="Bae_TB_9_2388">u.</abbr>
             <expan xml:id="Bae_TB_9_2389">und</expan>
-          </choice> Stimmungen des <choice xml:id="Bae_TB_9_2390">
+          </choice> Stimmungen des <persName key="KaiserWilhelmII" ref="https://d-nb.info/gnd/118632892"><choice xml:id="Bae_TB_9_2390">
             <abbr xml:id="Bae_TB_9_2391">d.</abbr>
             <expan xml:id="Bae_TB_9_2392">deutschen</expan>
-          </choice>
-          <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013"
-            xml:id="Bae_TB_9_2393">Kaisers</persName> ist, entnahm ich dass die Verstimmung in
+          </choice> Kaisers</persName> ist, entnahm ich dass die Verstimmung in
             <placeName key="Berlin" ref="https://www.geonames.org/6547383/berlin-stadt.html"
             xml:id="Bae_TB_9_2394">Berlin</placeName>
           <choice xml:id="Bae_TB_9_2395">
@@ -3671,7 +3669,7 @@
             >Doczi</persName> der Meinung ist dass um den Preis der von <persName
             key="AndrassyGyula" ref="https://d-nb.info/gnd/118502875" xml:id="Bae_TB_9_2426"
             >Andrassy</persName> geforderten militärischen Concession eine vollständige Reform des
-          Wehrgesetzes, Erhöhung des Recrutencontingents <choice xml:id="Bae_TB_9_2427">
+          Wehrgesetzes, Erhöhung des <index><term key="UngarischerReichstag">Recrutencontingents</term><index><term key="Rekrutenkontingent"/></index></index> <choice xml:id="Bae_TB_9_2427">
             <abbr xml:id="Bae_TB_9_2428">u.</abbr>
             <expan xml:id="Bae_TB_9_2429">und</expan>
           </choice> Herstellung einer imposanten Wehrmacht <placeName key="Oesterreich"
@@ -3717,7 +3715,7 @@
         <p xml:id="Bae_TB_9_2455">
           <placeName key="Wien" ref="https://www.geonames.org/2761369/vienna.html"
             xml:id="Bae_TB_9_2456">Wien</placeName>
-          <date when="1910-03-03" type="diaryEntry" xml:id="Bae_TB_9_2457">3.3.10</date>. Audienz.
+          <date when="1910-03-03" type="diaryEntry" xml:id="Bae_TB_9_2457">3.3.10</date>. <index><term key="KaiserFranzJoseph">Audienz</term><index><term key="Audienzen"/></index></index>.
             <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013"
             xml:id="Bae_TB_9_2458">Kaiser</persName> sehr frisch <choice xml:id="Bae_TB_9_2459">
             <abbr xml:id="Bae_TB_9_2460">u.</abbr>
@@ -3740,12 +3738,11 @@
           Lobt <persName key="PlenerErnst" ref="https://d-nb.info/gnd/116209550"
             xml:id="Bae_TB_9_2472">Plener's</persName> Rede. Gibt alles zu was <!-- identity unknown -->
           <persName key="BailletLatourVinzenz" ref="https://d-nb.info/gnd/130217212"
-            xml:id="Bae_TB_9_2473">Latour</persName> über die <persName key="BoehmBawerkEugen"
-            ref="https://d-nb.info/gnd/118660691" xml:id="Bae_TB_9_2474">Böhm</persName> [?] gesagt.
-          Dann sprach ich von der Eisenbahnreform. <choice xml:id="Bae_TB_9_2475">
+            xml:id="Bae_TB_9_2473">Latour</persName> über die Böhm [?] gesagt.
+          Dann sprach ich von der Eisenbahnreform. <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013"><choice xml:id="Bae_TB_9_2475">
             <abbr xml:id="Bae_TB_9_2476">K.</abbr>
             <expan xml:id="Bae_TB_9_2477">Kaiser</expan>
-          </choice> sagte zu viel Beamte. "Es wird viel zu viel geschrieben" – aber es ist schon
+          </choice></persName> sagte zu viel Beamte. "Es wird viel zu viel geschrieben" – aber es ist schon
           schwer auf einmal zu machen. </p>
       </div>
       <div type="diaryEntry" xml:id="Bae_TB_9_2478">
@@ -3821,7 +3818,7 @@
             <choice xml:id="Bae_TB_9_2523">
               <abbr xml:id="Bae_TB_9_2524">v.</abbr>
               <expan xml:id="Bae_TB_9_2525">von</expan>
-            </choice> Perger </persName> mir neulich über die Entlassung <persName
+            </choice> Perger</persName> mir neulich über die Entlassung <persName
             key="SchreinerGustav" ref="https://d-nb.info/gnd/1032808500" xml:id="Bae_TB_9_2526"
             >Schreiner's</persName> erzählte. Jetzt kann man auch den Schlussakt dieser Episode
           übersehen. Der Anstoss ging von <persName key="CzerninOttokar"
@@ -3837,7 +3834,7 @@
           stattfand <choice xml:id="Bae_TB_9_2533">
             <abbr xml:id="Bae_TB_9_2534">u.</abbr>
             <expan xml:id="Bae_TB_9_2535">und</expan>
-          </choice> in der das Nichtabgehen von der Obstruction beschlossen wurde, hatte <persName
+          </choice> in der das Nichtabgehen von der <index><term key="BoehmischerLandtag">Obstruction</term><index><term key="Obstruktion"/></index></index> beschlossen wurde, hatte <persName
             key="SchreinerGustav" ref="https://d-nb.info/gnd/1032808500" xml:id="Bae_TB_9_2536"
             >Schreiner</persName> namens der Regierung den Wunsch nach Arbeitsfähigkeit des <orgName
             key="LandtagBoehmen" ref="https://d-nb.info/gnd/5005623-2" xml:id="Bae_TB_9_2537"
@@ -3852,7 +3849,7 @@
           gewachsen. <add place="across" xml:id="Bae_TB_9_2544">Anscheinend</add> scherzhaft sagte
             <persName key="CzerninOttokar" ref="https://d-nb.info/gnd/118677659"
             xml:id="Bae_TB_9_2545">Czernin</persName> zu ihm nach der Sitzung: "sie haben heute
-          ausgezeichnet für die Obstruction gesprochen." – <pb facs="#F_K-4_Bae_TB_9_113" n="55v"
+          ausgezeichnet für die <index><term key="BoehmischerLandtag">Obstruction</term><index><term key="Obstruktion"/></index></index> gesprochen." – <pb facs="#F_K-4_Bae_TB_9_113" n="55v"
             xml:id="Bae_TB_9_2546"/>
           <note type="editorial" xml:id="Bae_TB_9_2547">Diese Seite ist leer.</note>
           <pb facs="#F_K-4_Bae_TB_9_114" n="56r" xml:id="Bae_TB_9_2548"/>Es war aber kein Scherz.
@@ -3884,7 +3881,7 @@
             </choice>
           </persName> bestätigte es) dass <persName key="CzerninOttokar"
             ref="https://d-nb.info/gnd/118677659" xml:id="Bae_TB_9_2567">Czernin</persName> auch auf
-          den Tronfolger in demselben Sinne gewirkt hat <choice xml:id="Bae_TB_9_2568">
+          den <persName key="ErzherzogFranzFerdinand" ref="https://d-nb.info/gnd/118535005">Tronfolger</persName> in demselben Sinne gewirkt hat <choice xml:id="Bae_TB_9_2568">
             <abbr xml:id="Bae_TB_9_2569">u.</abbr>
             <expan xml:id="Bae_TB_9_2570">und</expan>
           </choice> dass dieser die Entlassung <persName key="SchreinerGustav"
@@ -3990,7 +3987,7 @@
             <expan xml:id="Bae_TB_9_2637">zum Beispiel</expan>
           </choice>
           <!-- identity unknown -->
-          <persName key="HrouzekJohann" ref="no_ref" xml:id="Bae_TB_9_2638">Hrouzek</persName> im
+          <persName key="HrouzekJohann" xml:id="Bae_TB_9_2638">Hrouzek</persName> im
             <orgName key="Justizministerium" ref="https://d-nb.info/gnd/39547-X"
             xml:id="Bae_TB_9_2639">Justiz <choice xml:id="Bae_TB_9_2640">
               <abbr xml:id="Bae_TB_9_2641">M.</abbr>
@@ -4027,7 +4024,7 @@
             <add place="left" xml:id="Bae_TB_9_2658">Zum "Mückentanz" siehe <orgName
               key="PragerTagblatt" ref="https://d-nb.info/010573135" xml:id="Bae_TB_9_2659">
               <placeName key="Prag" ref="https://www.geonames.org/3067696/prague.html"
-                xml:id="Bae_TB_9_2660">Prager</placeName> Tagblatt </orgName> vom 9. <choice
+                xml:id="Bae_TB_9_2660">Prager</placeName> Tagblatt</orgName> vom 9. <choice
               xml:id="Bae_TB_9_2661">
               <abbr xml:id="Bae_TB_9_2662">Oct.</abbr>
               <expan xml:id="Bae_TB_9_2663">Oktober</expan>
@@ -4071,7 +4068,7 @@
             <choice xml:id="Bae_TB_9_2686">
               <abbr xml:id="Bae_TB_9_2687">St.B.</abbr>
               <expan xml:id="Bae_TB_9_2688">Staatsbahn</expan>
-            </choice>Gesellschaft </orgName> im Zuge war auf der Börse gespielt. Man wollte es bei
+            </choice>Gesellschaft</orgName> im Zuge war auf der Börse gespielt. Man wollte es bei
           der <!-- identity unknown -->
           <orgName key="Creditanstalt" ref="https://d-nb.info/gnd/2007179-6" xml:id="Bae_TB_9_2689"
             >Creditanstalt</orgName> zuerst nicht glauben bis der betreffende die Bücher brachte,
@@ -4081,7 +4078,7 @@
             <choice xml:id="Bae_TB_9_2691">
               <abbr xml:id="Bae_TB_9_2692">M.R.</abbr>
               <expan xml:id="Bae_TB_9_2693">Ministerrats</expan>
-            </choice>Präsidiums </orgName> hatte. Der alte <!-- identity unknown -->
+            </choice>Präsidiums</orgName> hatte. Der alte <!-- identity unknown -->
           <persName key="GomperzMax" ref="https://d-nb.info/gnd/140267344" xml:id="Bae_TB_9_2694"
             >Gomperz</persName> sollte den Freiherrenstand bekommen: 89 Jahre alt, 50 Jahre
           Verwaltungsrat der <!-- identity unknown -->
@@ -4091,7 +4088,7 @@
             <choice xml:id="Bae_TB_9_2697">
               <abbr xml:id="Bae_TB_9_2698">M.</abbr>
               <expan xml:id="Bae_TB_9_2699">Minister</expan>
-            </choice>Rat </orgName>. <persName key="BienerthRichard"
+            </choice>Rat</orgName>. <persName key="BienerthRichard"
             ref="https://d-nb.info/gnd/116165650" xml:id="Bae_TB_9_2700">Bienerth</persName> meinte,
           er werde es sich überlegen. Später war er und <choice xml:id="Bae_TB_9_2701">
             <abbr xml:id="Bae_TB_9_2702">dh</abbr>
@@ -4249,8 +4246,7 @@
             <expan xml:id="Bae_TB_9_2802">und</expan>
           </choice> Ernst, sondern nur mit Neid, Hass, Eifersucht und große Feigheit. Jahrelang,
           jahrzehntelang. </p>
-        <p xml:id="Bae_TB_9_2803">Was hat das neue <orgName key="Abgeordnetenhaus"
-            ref="https://d-nb.info/gnd/41998-9" xml:id="Bae_TB_9_2804">Haus</orgName> für einen
+        <p xml:id="Bae_TB_9_2803">Was hat das neue Haus für einen
           ernstlichen Willen? Zu leben, <choice xml:id="Bae_TB_9_2805">
             <abbr xml:id="Bae_TB_9_2806">d.h.</abbr>
             <expan xml:id="Bae_TB_9_2807">das heißt</expan>
@@ -4282,7 +4278,7 @@
           <note type="editorial" xml:id="Bae_TB_9_2823">Diese Seite ist leer.</note>
           <pb facs="#F_K-4_Bae_TB_9_128" n="62r" xml:id="Bae_TB_9_2824"/> leicht sein, wenn man
           gerecht sein will. Er hatte immer ein bestimmtes Ziel. Unläugbar. Zuerst das
-          <index><term key="Wahlrechtsreform"> allgemeine Stimmrecht</term><index><term key="Allgemeines gleiches direktes und geheimes Männerwahlrecht"/></index></index>, dann den <index><term key="OesterreichUngarn">Ausgleich</term><index><term key="Ausgleich"/></index></index>. Kein Mittel war ihm zu schlecht. <persName
+          <index><term key="Wahlrechtsreform">allgemeine Stimmrecht</term><index><term key="Allgemeines gleiches direktes und geheimes Männerwahlrecht"/></index></index>, dann den <index><term key="OesterreichUngarn">Ausgleich</term><index><term key="Ausgleich"/></index></index>. Kein Mittel war ihm zu schlecht. <persName
             key="SieghartRudolf" ref="https://d-nb.info/gnd/117364452" xml:id="Bae_TB_9_2825"
             >Sieghart</persName> Generalstabschef der Corruption. Aber <persName
             key="BeckMaxWladimir" ref="https://d-nb.info/gnd/118654373" xml:id="Bae_TB_9_2826"
@@ -4337,8 +4333,7 @@
         <p xml:id="Bae_TB_9_2861">"Die Haare würden ihnen zu Berge stehen wenn Sie wüssten was der
           <index><term key="OesterreichUngarn">Ausgleich</term><index><term key="Ausgleich"/></index></index> gekostet hat" – sagte mir einst der ehrliche <persName key="PacakBedrich"
             ref="https://d-nb.info/gnd/1024898318" xml:id="Bae_TB_9_2862">Pacák</persName>. Es war
-          vielleicht ein Unglück für das neue <orgName key="Abgeordnetenhaus"
-            ref="https://d-nb.info/gnd/41998-9" xml:id="Bae_TB_9_2863">Haus</orgName> dass gerade
+          vielleicht ein Unglück für das neue Haus dass gerade
           der 'Ausgleich' ihm als erste Aufgabe zufiel. Keine Aufgabe, die eine ehrliche <hi
             rendition="#ul" xml:id="Bae_TB_9_2864">Arbeit</hi> in sich schloss, sondern die in
           nichts anderm bestand als etwas Fertiges, Unabänderliches zu schlucken. Mund aufmachen –
@@ -4352,17 +4347,14 @@
           geschworen hatte er sei gegen den <index><term key="OesterreichUngarn">Ausgleich</term><index><term key="Ausgleich"/></index></index> musste der Mund gestopft werden, ausgiebig –
           er wurde Minister. Eine Riesenarbeit wurde aufgewendet – eine Riesencorruption. </p>
         <p xml:id="Bae_TB_9_2871">Wäre es aber nicht auf eine andere Weise möglich gewesen? Hätte
-          man nicht den Versuch machen können das neue <orgName key="Abgeordnetenhaus"
-            ref="https://d-nb.info/gnd/41998-9" xml:id="Bae_TB_9_2872">Haus</orgName> durch
+          man nicht den Versuch machen können das neue Haus durch
           politische Ideen zu erziehen? Lagen in dem <index><term key="OesterreichUngarn">Ausgleich</term><index><term key="Ausgleich"/></index></index>, in der Notwendigkeit diese Wunde zu
           schliessen, eine halbwegs solide Basis für ein Zusammenwirken mit <placeName key="Ungarn"
             ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_TB_9_2873"
             >Ungarn</placeName> – nicht Elemente, Argumente, Notwendigkeiten, Motive, um an dieser
             <pb facs="#F_K-4_Bae_TB_9_131" n="63v" xml:id="Bae_TB_9_2874"/>
           <note type="editorial" xml:id="Bae_TB_9_2875">Diese Seite ist leer.</note>
-          <pb facs="#F_K-4_Bae_TB_9_132" n="64r" xml:id="Bae_TB_9_2876"/>Aufgabe das <orgName
-            key="Abgeordnetenhaus" ref="https://d-nb.info/gnd/41998-9" xml:id="Bae_TB_9_2877"
-            >Haus</orgName> zum Bewusstsein seiner Pflichten zu erziehen? Waren die Parteien so
+          <pb facs="#F_K-4_Bae_TB_9_132" n="64r" xml:id="Bae_TB_9_2876"/>Aufgabe das Haus zum Bewusstsein seiner Pflichten zu erziehen? Waren die Parteien so
           herabgekommen, dass sie <add place="across" xml:id="Bae_TB_9_2878">nur</add> durch alle
           die Mittel, die einem anständigen Menschen die Haare zu Berge steigen liessen, zu einer
           vernünftigen Auffassung der Lage zu bewegen waren? Waren die Agrarier nicht durch andere
@@ -4373,7 +4365,7 @@
             key="PacakBedrich" ref="https://d-nb.info/gnd/1024898318" xml:id="Bae_TB_9_2882"
             >Pacák's</persName>? War ihnen nicht begreiflich zu machen dass dieser Weg sie selbst
           herunterbringen muss? Was einmal geschah, geschah dann wieder – beim rumänischen
-          Handelsvertrag. Millionen für Viehverwertung, Politik des Bakschisch, die der "reine"
+          <index><term key="OesterreichUngarn">Handelsvertrag</term><index><term key="Handelsvertraege"/></index></index>. Millionen für Viehverwertung, Politik des Bakschisch, die der "reine"
             <persName key="BienerthRichard" ref="https://d-nb.info/gnd/116165650"
             xml:id="Bae_TB_9_2883">Bienerth</persName> gerade so betreibt, wie der vervehmte
             <persName key="BeckMaxWladimir" ref="https://d-nb.info/gnd/118654373"
@@ -4410,7 +4402,7 @@
             <choice xml:id="Bae_TB_9_2906">
               <abbr xml:id="Bae_TB_9_2907">socialdem.</abbr>
               <expan xml:id="Bae_TB_9_2908">socialdemokratischen</expan>
-            </choice> Partei </orgName> in <placeName key="Oesterreich"
+            </choice> Partei</orgName> in <placeName key="Oesterreich"
             ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_TB_9_2909"
             >Österreich</placeName>
           <choice xml:id="Bae_TB_9_2910">
@@ -4440,9 +4432,9 @@
             xml:id="Bae_TB_9_2924">
             <abbr xml:id="Bae_TB_9_2925">u.</abbr>
             <expan xml:id="Bae_TB_9_2926">und</expan>
-          </choice> hauptsächlich der Erziehung der Arbeitermassen? Zu was erziehen sie sie?
+          </choice> hauptsächlich der Erziehung der  <index><term key="Arbeiter">Arbeitermassen</term></index>? Zu was erziehen sie sie?
           Intellectuelle vorwiegend, fast ausschliesslich. Was machen sie aus dem Charakter der
-          arbeitenden Classen? Was für Begriffe von Staat <choice xml:id="Bae_TB_9_2927">
+          <index><term key="Arbeiter">arbeitenden Classen</term></index>? Was für Begriffe von Staat <choice xml:id="Bae_TB_9_2927">
             <abbr xml:id="Bae_TB_9_2928">u.</abbr>
             <expan xml:id="Bae_TB_9_2929">und</expan>
           </choice> Gesellschaft bringen sie bei? Was für Pflichten predigen sie? Gegenüber Staat
@@ -4462,11 +4454,11 @@
           gibt es gar keine Pflichten gegen den Staat? Also <hi rendition="#ul"
             xml:id="Bae_TB_9_2940">Revolution</hi>? Das läugnen sie, denn Insurrection nach alten
           Meistern ist im Zeitalter der Mannlicher nicht mehr wünschenswert. </p>
-        <p xml:id="Bae_TB_9_2941">Sie sind vernünftig soweit sie das <orgName key="Reichstag"
-            ref="https://d-nb.info/gnd/4194545-1" xml:id="Bae_TB_9_2942">Parlament</orgName> nicht
-          zerschlagen das sie gemacht – sondern im entscheidenden Moment vor dem Untergang und dem §
-          14 retten – aber das ist auch alles, das um und auf ihrer Weisheit. Positives leisten sie
-          nichts, nicht einmal auf ihrem ureigensten Felde der Socialpolitik, Arbeiterversicherung,
+        <p xml:id="Bae_TB_9_2941">Sie sind vernünftig soweit sie das <orgName key="Reichsrat"
+          ref="https://d-nb.info/gnd/35882-4" xml:id="Bae_TB_9_2942">Parlament</orgName> nicht
+          zerschlagen das sie gemacht – sondern im entscheidenden Moment vor dem Untergang und dem <index><term key="KaiserlichesNotverordnungsrecht">§
+            14</term><index><term key="Paragraph14"/></index></index> retten – aber das ist auch alles, das um und auf ihrer Weisheit. Positives leisten sie
+          nichts, nicht einmal auf ihrem ureigensten Felde der Socialpolitik,  <index><term key="Arbeiter">Arbeiterversicherung</term></index>,
           wo sie laviren <choice xml:id="Bae_TB_9_2943">
             <abbr xml:id="Bae_TB_9_2944">u.</abbr>
             <expan xml:id="Bae_TB_9_2945">und</expan>
@@ -4483,18 +4475,17 @@
             <choice xml:id="Bae_TB_9_2952">
               <abbr xml:id="Bae_TB_9_2953">N.fr.</abbr>
               <expan xml:id="Bae_TB_9_2954">Neue Freie</expan>
-            </choice> Presse </orgName> systematisch fälscht. Da immer wieder lancirt wird (
+            </choice> Presse</orgName> systematisch fälscht. Da immer wieder lancirt wird (
             <orgName key="NeueFreiePresse" ref="https://d-nb.info/gnd/7640546-1"
             xml:id="Bae_TB_9_2955">
             <choice xml:id="Bae_TB_9_2956">
               <abbr xml:id="Bae_TB_9_2957">N.fr.</abbr>
               <expan xml:id="Bae_TB_9_2958">Neue Freie</expan>
-            </choice> Presse </orgName>
+            </choice> Presse</orgName>
           <choice xml:id="Bae_TB_9_2959">
             <abbr xml:id="Bae_TB_9_2960">u.</abbr>
             <expan xml:id="Bae_TB_9_2961">und</expan>
-          </choice> andern) dass der <orgName key="VerfassungstreuerGrossgrundbesitz"
-            ref="https://d-nb.info/gnd/2120665-X" xml:id="Bae_TB_9_2962">Grossgrundbesitz</orgName>
+          </choice> andern) dass der <index><term key="Parteien">Grossgrundbesitz</term><index><term key="Großgrundbesitz"/></index></index>
           die Sanirungsaktion in <placeName key="Boehmen"
             ref="https://www.geonames.org/3078198/cechy.html" xml:id="Bae_TB_9_2963"
             >Böhmen</placeName> in die Hand nehmen <del rendition="#s" xml:id="Bae_TB_9_2964"
@@ -4506,7 +4497,7 @@
           </choice> ich lies nachstehendes Dementi in das <orgName key="PragerTagblatt"
             ref="https://d-nb.info/010573135" xml:id="Bae_TB_9_2969">
             <placeName key="Prag" ref="https://www.geonames.org/3067696/prague.html"
-              xml:id="Bae_TB_9_2970">Prager</placeName> Tagblatt </orgName> einrücken (Mittagsblatt
+              xml:id="Bae_TB_9_2970">Prager</placeName> Tagblatt</orgName> einrücken (Mittagsblatt
           vom Montag den <date xml:id="Bae_TB_9_2971">12. April 10</date>). </p>
         <pb facs="#F_K-4_Bae_TB_9_137" n="66v" xml:id="Bae_TB_9_2972"/>
         <note type="editorial" xml:id="Bae_TB_9_2973">Diese Seite ist leer.</note>
@@ -4515,21 +4506,16 @@
         <p xml:id="Bae_TB_9_2976">Politischer Tagesbericht.</p>
         <p xml:id="Bae_TB_9_2977">Die Flottmachung des <orgName key="LandtagBoehmen"
             ref="https://d-nb.info/gnd/5005623-2" xml:id="Bae_TB_9_2978">Landtags</orgName>. </p>
-        <p xml:id="Bae_TB_9_2979">Aus wohlunterrichteten Kreisen des <orgName
-            key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X"
-            xml:id="Bae_TB_9_2980">Großgrundbesitzes</orgName> erwahren wir in Bestätigung unserer
+        <p xml:id="Bae_TB_9_2979">Aus wohlunterrichteten Kreisen des <index><term key="Parteien">Großgrundbesitzes</term><index><term key="Großgrundbesitz"/></index></index> erwahren wir in Bestätigung unserer
           früheren Mitteilungen: die Meldung der <!-- identity unknown -->
-          <orgName key="DeutschnationaleKorrespondenz" ref="no_ref" xml:id="Bae_TB_9_2981"
+          <orgName key="DeutschnationaleKorrespondenz" xml:id="Bae_TB_9_2981"
             >"Deutschnationalen Korrespondenz"</orgName> zur böhmischen Landtagsfrage, wornach der
-            <orgName key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X"
-            xml:id="Bae_TB_9_2982">Großgrundbesitz</orgName> "noch im Laufe der nächsten Woche die
+          <index><term key="Parteien">Großgrundbesitz</term><index><term key="Großgrundbesitz"/></index></index> "noch im Laufe der nächsten Woche die
           Initiative zu einer neuerlichen Vermittlung in der Landtagsfrage ergreifen werde"
           entspricht den Tatsachen nicht. Infolge dessen entbehren auch die von der genannten
           Korrespondenz weiter angeführten Kombinationen, soweit sie an die vermeintliche Aktion des
-            <orgName key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X"
-            xml:id="Bae_TB_9_2983">Großgrundbesitzes</orgName> anknüpfen, der tatsächlichen
-          Unterlage. Von beiden Gruppen des <orgName key="VerfassungstreuerGrossgrundbesitz"
-            ref="https://d-nb.info/gnd/2120665-X" xml:id="Bae_TB_9_2984">Großgrundbesitzes</orgName>
+          <index><term key="Parteien">Großgrundbesitzes</term><index><term key="Großgrundbesitz"/></index></index> anknüpfen, der tatsächlichen
+          Unterlage. Von beiden Gruppen des <index><term key="Parteien">Großgrundbesitzes</term><index><term key="Großgrundbesitz"/></index></index>
           gilt es wohl in gleicher Weise als selbstverständlich, daß sie jederzeit bemüht sein
           werden, zur Schlichtung der böhmischen Streitfragenn ihr Möglichstes und Bestes zu tun und
           immer bereit sind, sich in den Dienst der Sache zu stellen, aber es ist ebenso
@@ -4543,7 +4529,7 @@
             <choice xml:id="Bae_TB_9_2988">
               <abbr xml:id="Bae_TB_9_2989">N.fr.</abbr>
               <expan xml:id="Bae_TB_9_2990">Neue Freie</expan>
-            </choice> Presse </orgName> dieses Dementi ab. Bei ihr lautet es wie folgt: </p>
+            </choice> Presse</orgName> dieses Dementi ab. Bei ihr lautet es wie folgt: </p>
       </div>
       <div type="diaryEntry" xml:id="Bae_TB_9_2991">
         <head xml:id="Bae_TB_9_2992">
@@ -4558,7 +4544,7 @@
           leben, während er bisher mit 4800 K. nicht leben konnte. Ist Hauptagitator in
           Beamtensachen, Mund stopfen. </p>
         <p xml:id="Bae_TB_9_2997">Offizial <!-- identity unknown -->
-          <persName key="StahlichKarl" ref="no_ref" xml:id="Bae_TB_9_2998">Stahlich</persName> im
+          <persName key="StahlichKarl" xml:id="Bae_TB_9_2998">Stahlich</persName> im
             <orgName key="Handelsministerium" ref="https://d-nb.info/gnd/7648853-6"
             xml:id="Bae_TB_9_2999">Handelsministerium</orgName> bekommt 10000 K. Vorschuss, zahlt
           davon seine Wahlkosten <!-- identity unknown -->
@@ -4611,7 +4597,7 @@
             >Nostitz</persName> als Beispiel <hi rendition="#ul" xml:id="Bae_TB_9_3027">wie
             tief</hi> sich der <persName key="KaiserFranzJosef"
             ref="https://d-nb.info/gnd/118535013" xml:id="Bae_TB_9_3028">Kaiser</persName> in der
-          Wahlreform eingelassen hat, dass als es sich wegen des Schlüssels (Verhältnis der <choice
+          <index><term key="Wahlrechtsreform">Wahlreform</term></index> eingelassen hat, dass als es sich wegen des Schlüssels (Verhältnis der <choice
             xml:id="Bae_TB_9_3029">
             <abbr xml:id="Bae_TB_9_3030">d.</abbr>
             <expan xml:id="Bae_TB_9_3031">deutschen</expan>
@@ -4642,7 +4628,7 @@
             Tagebuch oder im Manuskript Fragmente.</note>
           <pb facs="#F_K-4_Bae_TB_9_148" n="70r" xml:id="Bae_TB_9_3049"/>zu wissen welchen Schlüssel
             <hi rendition="#ul" xml:id="Bae_TB_9_3050">er</hi> vorschlage. Dabei sagte er: es ist
-          mein ernster Wille dass die Wahlreform zu Stande kommt, sie muss zu Stande kommen.
+          mein ernster Wille dass die <index><term key="Wahlrechtsreform">Wahlreform</term></index> zu Stande kommt, sie muss zu Stande kommen.
           Unmittelbar nach <persName key="PacakBedrich" ref="https://d-nb.info/gnd/1024898318"
             xml:id="Bae_TB_9_3051">Pacák</persName> war <persName key="MarchetGustav"
             ref="https://d-nb.info/gnd/129095648" xml:id="Bae_TB_9_3052">Marchet</persName> vom
@@ -4658,8 +4644,8 @@
             <expan xml:id="Bae_TB_9_3059">und</expan>
           </choice> eingehend der <persName key="KaiserFranzJosef"
             ref="https://d-nb.info/gnd/118535013" xml:id="Bae_TB_9_3060">Kaiser</persName> für die
-          Wahlreform eintrat. <persName key="PacakBedrich" ref="https://d-nb.info/gnd/1024898318"
-            xml:id="Bae_TB_9_3061">Pacák</persName> von mir gefragt ob er denn für die Wahlreform
+          <index><term key="Wahlrechtsreform">Wahlreform</term></index> eintrat. <persName key="PacakBedrich" ref="https://d-nb.info/gnd/1024898318"
+            xml:id="Bae_TB_9_3061">Pacák</persName> von mir gefragt ob er denn für die <index><term key="Wahlrechtsreform">Wahlreform</term></index>
           war antwortete: ich war dafür sie noch einige Zeit 'aufs Eis zu legen' (was natürlich zur
           Folge gehabt hätte dass sie in der Legislaturperiode gar nicht zu Stande gekommen wäre),
           "aber was wollen Sie, ich war damals Minister <choice xml:id="Bae_TB_9_3062">
@@ -4669,7 +4655,7 @@
             xml:id="Bae_TB_9_3065">
             <abbr xml:id="Bae_TB_9_3066">M.</abbr>
             <expan xml:id="Bae_TB_9_3067">Minister[?]</expan>
-          </choice> hat die Wahlreform ermöglicht. </p>
+          </choice> hat die <index><term key="Wahlrechtsreform">Wahlreform</term></index> ermöglicht. </p>
       </div>
       <div type="diaryEntry" xml:id="Bae_TB_9_3068">
         <head xml:id="Bae_TB_9_3069">
@@ -4703,15 +4689,14 @@
               <expan xml:id="Bae_TB_9_3088">November</expan>
             </choice> 1910 </date>
         </head>
-        <p xml:id="Bae_TB_9_3089">Überblick über die Ausgleichsverhandlungen in <placeName
+        <p xml:id="Bae_TB_9_3089">Überblick über die <index><term key="Nationalitaetenkonflikt">Ausgleichsverhandlungen</term><index><term key="Ausgleichsverhandlungen"/></index></index> in <placeName
             key="Prag" ref="https://www.geonames.org/3067696/prague.html" xml:id="Bae_TB_9_3090"
             >Prag</placeName>. Im Herbst <date when="1909" xml:id="Bae_TB_9_3091">1909</date>
           <choice xml:id="Bae_TB_9_3092">
             <abbr xml:id="Bae_TB_9_3093">u.</abbr>
             <expan xml:id="Bae_TB_9_3094">und</expan>
           </choice> im <date when="1910-01" xml:id="Bae_TB_9_3095">Januar 1910</date> vergebliche
-          Versuche. <orgName key="VerfassungstreuerGrossgrundbesitz"
-            ref="https://d-nb.info/gnd/2120665-X" xml:id="Bae_TB_9_3096">Grossgrundbesitz</orgName>
+          Versuche. <index><term key="Parteien">Grossgrundbesitz</term><index><term key="Großgrundbesitz"/></index></index>
           vermittelte vergeblich. Beide Gruppen kamen sich aber näher <choice xml:id="Bae_TB_9_3097">
             <abbr xml:id="Bae_TB_9_3098">u.</abbr>
             <expan xml:id="Bae_TB_9_3099">und</expan>
@@ -4720,7 +4705,7 @@
           />"/&gt; <note type="editorial" xml:id="Bae_TB_9_3102">Hier finden sich Ergänzungen,
             Korrekturen oder Kommentare Baernreithers. Diese finden sich an der entsprechenden
             Stelle im Tagebuch oder im Manuskript Fragmente.</note>
-          <pb facs="#F_K-4_Bae_TB_9_150" n="71r" xml:id="Bae_TB_9_3103"/>Punkte eines Ausgleiches
+          <pb facs="#F_K-4_Bae_TB_9_150" n="71r" xml:id="Bae_TB_9_3103"/>Punkte eines <index><term key="Nationalitaetenkonflikt">Ausgleiches</term><index><term key="Ausgleich"/></index></index>
           mit einander in Fühlung zu treten. </p>
         <p xml:id="Bae_TB_9_3104">Wir teilten die Materie in Referate <choice xml:id="Bae_TB_9_3105">
             <abbr xml:id="Bae_TB_9_3106">u.</abbr>
@@ -4728,7 +4713,7 @@
           </choice> hielten im Palais <persName key="BuquoyFerdinand"
             ref="https://d-nb.info/gnd/1056847239" xml:id="Bae_TB_9_3108">Buquoi</persName> eine
           Reihe von Sitzungen. Anfangs war ich misstrauisch, merkte aber bald dass bei den
-          Conservativen ein anderer Wind wehe. Einflüsse des Tronfolgers handgreiflich. Immer mehr
+          Conservativen ein anderer Wind wehe. Einflüsse des <persName key="ErzherzogFranzFerdinand" ref="https://d-nb.info/gnd/118535005">Tronfolgers</persName> handgreiflich. Immer mehr
           wurde klar dass die <choice xml:id="Bae_TB_9_3109">
             <abbr xml:id="Bae_TB_9_3110">C.</abbr>
             <expan xml:id="Bae_TB_9_3111">Konservativen</expan>
@@ -4764,9 +4749,7 @@
             <choice xml:id="Bae_TB_9_3129">
             <abbr xml:id="Bae_TB_9_3130">u.</abbr>
             <expan xml:id="Bae_TB_9_3131">und</expan>
-          </choice> es wurde eine Art Punktation aufgesetzt, jedoch von der Zustimmung der <orgName
-            key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X"
-            xml:id="Bae_TB_9_3132">Clubs</orgName> abhängig gemacht. Die Clubsitzung fand noch im
+          </choice> es wurde eine Art Punktation aufgesetzt, jedoch von der Zustimmung der Clubs abhängig gemacht. Die Clubsitzung fand noch im
             <date when="1910-07" xml:id="Bae_TB_9_3133">Juli</date> in <placeName key="Prag"
             ref="https://www.geonames.org/3067696/prague.html" xml:id="Bae_TB_9_3134"
             >Prag</placeName> bei <persName key="NostitzErwein"
@@ -4832,7 +4815,7 @@
             <choice xml:id="Bae_TB_9_3175">
               <abbr xml:id="Bae_TB_9_3176">verf.</abbr>
               <expan xml:id="Bae_TB_9_3177">verfassungstreuen</expan>
-            </choice> Grossgrundbesitzer </orgName> dem deutschen Volk in <placeName key="Boehmen"
+            </choice> Grossgrundbesitzer</orgName> dem deutschen Volk in <placeName key="Boehmen"
             ref="https://www.geonames.org/3078198/cechy.html" xml:id="Bae_TB_9_3178"
             >Böhmen</placeName>, wenn auch von einem führenden Einfluss keine Rede sein kann. Man
           hört uns aufmerksam zu, man schätzt unsere Verbindungen, man spart nicht mit Lobsprüchen
@@ -4865,17 +4848,17 @@
           </choice> bei der Krone <choice xml:id="Bae_TB_9_3195">
             <abbr xml:id="Bae_TB_9_3196">u.</abbr>
             <expan xml:id="Bae_TB_9_3197">und</expan>
-          </choice> dem Tronfolger <choice xml:id="Bae_TB_9_3198">
+          </choice> dem <persName key="ErzherzogFranzFerdinand" ref="https://d-nb.info/gnd/118535005">Tronfolger</persName> <choice xml:id="Bae_TB_9_3198">
             <abbr xml:id="Bae_TB_9_3199">u.s.w.</abbr>
             <expan xml:id="Bae_TB_9_3200">und so weiter</expan>
           </choice>) und wir alle diese Faktoren ausnützen sollten um eine für uns günstige Etappe
           in Sicherheit zu bringen sagte ein <choice xml:id="Bae_TB_9_3201">
             <abbr xml:id="Bae_TB_9_3202">d.</abbr>
             <expan xml:id="Bae_TB_9_3203">deutscher</expan>
-          </choice> Abgeordneter: "Ja, was der <choice xml:id="Bae_TB_9_3204">
+          </choice> Abgeordneter: "Ja, was der <persName key="BaernreitherJosephMaria" ref="https://d-nb.info/gnd/118505858"><choice xml:id="Bae_TB_9_3204">
             <abbr xml:id="Bae_TB_9_3205">B.</abbr>
             <expan xml:id="Bae_TB_9_3206">Baernreither</expan>
-          </choice> heute gesagt hat ist hohe Politik, die können wir unseren Leuten draussen nicht
+          </choice></persName> heute gesagt hat ist hohe Politik, die können wir unseren Leuten draussen nicht
           begreiflich machen." Der demagogische Kampf, der seit den Tagen <persName
             key="BadeniKasimir" ref="https://d-nb.info/gnd/118651625" xml:id="Bae_TB_9_3207"
             >Badeni's</persName> in ganz <choice xml:id="Bae_TB_9_3208">
@@ -4949,12 +4932,12 @@
             <expan xml:id="Bae_TB_9_3254">und</expan>
           </choice> seinen nicht unbedeutenden Anhang gekümmert haben. Das führte jetzt zu den
           Einmischungen dieser Kreise in die Verhandlungen, zu der Unsicherheit der Abgeordneten
-          ihnen gegenüber, worüber der Kaiser wohl unterrichtet war als er dem <!-- identity unknown -->
+          ihnen gegenüber, worüber der <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013">Kaiser</persName> wohl unterrichtet war als er dem <!-- identity unknown -->
           <persName key="PacherRafael" ref="https://d-nb.info/gnd/124749275" xml:id="Bae_TB_9_3255">
             <choice xml:id="Bae_TB_9_3256">
               <abbr xml:id="Bae_TB_9_3257">Abg.</abbr>
               <expan xml:id="Bae_TB_9_3258">Abgeordneten</expan>
-            </choice> Pacher </persName>
+            </choice> Pacher</persName>
           <choice xml:id="Bae_TB_9_3259">
             <abbr xml:id="Bae_TB_9_3260">u.</abbr>
             <expan xml:id="Bae_TB_9_3261">und</expan>
@@ -4992,9 +4975,7 @@
           </choice> nur 36 anwesend. Viele aus Faulheit, gewiss ein grosser Theil weil sie die
           Verantwortung nicht auf sich nehmen wollten. </p>
         <p xml:id="Bae_TB_9_3280">Es wurde gleich im <date when="1910-07" xml:id="Bae_TB_9_3281"
-            >Juli 1910</date> als wir unsere Vereinbarungen den <orgName
-            key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X"
-            xml:id="Bae_TB_9_3282">Clubs</orgName> vorlegten bekannt dass sie bestehen. Unter dem
+            >Juli 1910</date> als wir unsere Vereinbarungen den Clubs vorlegten bekannt dass sie bestehen. Unter dem
           Titel: "die Adelsconferenzen in <placeName key="Prag"
             ref="https://www.geonames.org/3067696/prague.html" xml:id="Bae_TB_9_3283"
             >Prag</placeName>" bemühte sich die <orgName key="NeueFreiePresse"
@@ -5002,7 +4983,7 @@
               xml:id="Bae_TB_9_3285">
               <abbr xml:id="Bae_TB_9_3286">fr.</abbr>
               <expan xml:id="Bae_TB_9_3287">freie</expan>
-            </choice> Presse </orgName> während des ganzen Sommers vergeblich dahinzukommen was
+            </choice> Presse</orgName> während des ganzen Sommers vergeblich dahinzukommen was
           eigentlich vereinbart worden ist, aber unsere Herren hielten durchaus reinen Mund <choice
             xml:id="Bae_TB_9_3288">
             <abbr xml:id="Bae_TB_9_3289">u.</abbr>
@@ -5019,7 +5000,7 @@
           </choice> das sollte bald geschehen – zur Verwendung kam. </p>
         <p xml:id="Bae_TB_9_3298">
           <persName key="BienerthRichard" ref="https://d-nb.info/gnd/116165650"
-            xml:id="Bae_TB_9_3299">Bienerth</persName>, warscheinlich gedrängt vom Tronfolger (denn
+            xml:id="Bae_TB_9_3299">Bienerth</persName>, warscheinlich gedrängt vom <persName key="ErzherzogFranzFerdinand" ref="https://d-nb.info/gnd/118535005">Tronfolger</persName> (denn
           aus eigener Initiative macht er gar nichts), gab im <date when="1910-09"
             xml:id="Bae_TB_9_3300">
             <choice xml:id="Bae_TB_9_3301">
@@ -5036,8 +5017,7 @@
           </choice>
           <persName key="EppingerKarl" ref="https://d-nb.info/gnd/135910390" xml:id="Bae_TB_9_3309"
             >Eppinger</persName> die Einladenden sein. Vom ersten Tage an waren aber wieder wir
-            <orgName key="BoehmischerKonservativerGroßgrundbesitz" ref="no_ref"
-            xml:id="Bae_TB_9_3310">Grossgrundbesitzer</orgName> die Führenden. Unwillkürlich hatten
+            Grossgrundbesitzer die Führenden. Unwillkürlich hatten
           die Zeitungen, <choice xml:id="Bae_TB_9_3311">
             <abbr xml:id="Bae_TB_9_3312">insbes.</abbr>
             <expan xml:id="Bae_TB_9_3313">insbesondere</expan>
@@ -5045,7 +5025,7 @@
             xml:id="Bae_TB_9_3314">Neue <choice xml:id="Bae_TB_9_3315">
               <abbr xml:id="Bae_TB_9_3316">fr.</abbr>
               <expan xml:id="Bae_TB_9_3317">freie</expan>
-            </choice> Presse </orgName> durch ihr unaufhörliches Erzälen von den "Adelsconferenzen"
+            </choice> Presse</orgName> durch ihr unaufhörliches Erzälen von den "Adelsconferenzen"
           die öffentliche Meinung <pb facs="#F_K-4_Bae_TB_9_159" n="75v" xml:id="Bae_TB_9_3318"/>
           <note type="editorial" xml:id="Bae_TB_9_3319">Hier findet sich ein eingeklebter
             Zeitungsartikel (Fortsetzung), der an der sinngemäß richtigen Stelle weiter unten
@@ -5056,7 +5036,7 @@
             <expan xml:id="Bae_TB_9_3323">und</expan>
           </choice> beide nationale Parteien mit der Ueberzeugung erfüllt dass da in <placeName
             key="Prag" ref="https://www.geonames.org/3067696/prague.html" xml:id="Bae_TB_9_3324"
-            >Prag</placeName> unter dem unmittelbaren Einfluss des Tronfolgers wichtige Abmachungen
+            >Prag</placeName> unter dem unmittelbaren Einfluss des <persName key="ErzherzogFranzFerdinand" ref="https://d-nb.info/gnd/118535005">Tronfolgers</persName> wichtige Abmachungen
           zu Stande gekommen seien. Eine bessere Reclame hätten wir uns nicht wünschen können. Das
           tat seine Wirkung. Die Vorconferenz am <date when="1910-09-20" xml:id="Bae_TB_9_3325">20.
             September</date> hatte wider Erwarten die Wirkung dass der <orgName key="LandtagBoehmen"
@@ -5064,14 +5044,13 @@
           einberufen <choice xml:id="Bae_TB_9_3327">
             <abbr xml:id="Bae_TB_9_3328">u.</abbr>
             <expan xml:id="Bae_TB_9_3329">und</expan>
-          </choice> zwei Commissionen – eine für die Steuern, die andere für die
-          national-politischen Angelegenheiten gewählt <choice xml:id="Bae_TB_9_3330">
+          </choice> zwei Commissionen – eine für die <orgName key="Steuerkommission">Steuern</orgName>, die andere für die
+          <orgName key="NationalpolitischeKommission">national-politischen Angelegenheiten</orgName> gewählt <choice xml:id="Bae_TB_9_3330">
             <abbr xml:id="Bae_TB_9_3331">u.</abbr>
             <expan xml:id="Bae_TB_9_3332">und</expan>
           </choice> die Verhandlungen in Gang kamen. Ueber den Gang dieser Verhandlungen gibt das
           hier eingefügte 'Compte rendu', das ich verfasste (zu dessen von mir beabsichtigter
-          Veröffentlichung sich jedoch die <orgName key="BoehmischerKonservativerGroßgrundbesitz"
-            ref="no_ref" xml:id="Bae_TB_9_3333">Grossgrundbesitzer</orgName> aus Scheu <choice
+          Veröffentlichung sich jedoch die <index><term key="Parteien">Grossgrundbesitzer</term><index><term key="Großgrundbesitz"/></index></index> aus Scheu <choice
             xml:id="Bae_TB_9_3334">
             <abbr xml:id="Bae_TB_9_3335">u.</abbr>
             <expan xml:id="Bae_TB_9_3336">und</expan>
@@ -5094,9 +5073,7 @@
               ref="https://www.geonames.org/3067696/prague.html" xml:id="Bae_TB_9_3349"
               >Prag</placeName> stattfanden, machte ich in der Absicht sie zu veröffentlichen, um
             der Welt zu zeigen was geleistet wurde, was wie mir schien ein Ansporn zum Weitermachen
-            zu sein. Ich dachte mir die Sache als Enuntiation beider <orgName
-              key="BoehmischerKonservativerGroßgrundbesitz" ref="no_ref" xml:id="Bae_TB_9_3350"
-              >Grossgrundbesitzer</orgName>. Man war dagegen aus Gründen die teils stichhaltig
+            zu sein. Ich dachte mir die Sache als Enuntiation beider <index><term key="Parteien">Grossgrundbesitzer</term><index><term key="Großgrundbesitz"/></index></index>. Man war dagegen aus Gründen die teils stichhaltig
             waren, teils der Scheu vor der Öffentlichkeit, teils wol dem Missbehagen entsprangen
             dass ich schon wieder mit einer Arbeit vor die Öffentlichkeit treten würde, da ja sofort
             für jedermann erkennbar war, wer das Schriftstück verfasst hat, <choice
@@ -5112,8 +5089,7 @@
               xml:id="Bae_TB_9_3357">
               <abbr xml:id="Bae_TB_9_3358">u.</abbr>
               <expan xml:id="Bae_TB_9_3359">und</expan>
-            </choice> es besser sei, dass der <orgName key="VerfassungstreuerGrossgrundbesitz"
-              ref="https://d-nb.info/gnd/2120665-X" xml:id="Bae_TB_9_3360">Grußgrundbesitz</orgName>
+            </choice> es besser sei, dass der <index><term key="Parteien">Grußgrundbesitz</term><index><term key="Großgrundbesitz"/></index></index>
             <pb facs="#F_K-4_Bae_TB_9_151" n="71v" xml:id="Bae_TB_9_3361"/> nicht wieder in
             eklatanter Weise in den Vordergrund trete. </add>
         </head>
@@ -5152,8 +5128,8 @@
         <p xml:id="Bae_TB_9_3370">Im <orgName key="LandtagBoehmen"
             ref="https://d-nb.info/gnd/5005623-2" xml:id="Bae_TB_9_3371">Landtage</orgName> wurden
           bekanntlich zur Vorberatung des ganzen Stoffes zwei Kommissionen gewählt, eine
-          Steuerkommission und eine nationalpolitische Kommission. </p>
-        <p xml:id="Bae_TB_9_3372">Die Steuerkommission, welcher die Regierungsvorlage betreffend die
+          <orgName key="Steuerkommission">Steuerkommission</orgName> und eine <orgName key="NationalpolitischeKommission">nationalpolitische Kommission</orgName>. </p>
+        <p xml:id="Bae_TB_9_3372">Die <orgName key="Steuerkommission">Steuerkommission</orgName>, welcher die Regierungsvorlage betreffend die
           Befreiung der Personaleinkommenssteuer von Zuschlägen sowie die Vorlage über die
           Bierabgabe zugewiesen wurden, hat beide Vorlagen erledigt, die Befreiung der
           Personaleinkommenssteuer von den Zuschlägen ausgesprochen und die Bierabgabe mit dem bis
@@ -5162,39 +5138,39 @@
             key="LandtagBoehmen" ref="https://d-nb.info/gnd/5005623-2" xml:id="Bae_TB_9_3373"
             >Landtages</orgName> eingetreten werden, sobald der Weg zu diesen Beratungen frei
           gemacht ist. </p>
-        <p xml:id="Bae_TB_9_3374">Der nationalpolitischen Kommmission wurden vom <orgName
+        <p xml:id="Bae_TB_9_3374">Der <orgName key="NationalpolitischeKommission">nationalpolitischen Kommmission</orgName> wurden vom <orgName
             key="LandtagBoehmen" ref="https://d-nb.info/gnd/5005623-2" xml:id="Bae_TB_9_3375"
             >Landtage</orgName> zugewiesen: </p>
         <p xml:id="Bae_TB_9_3376">1. die vier Regierungsvorlagen über die Abänderung der
-          Landesordnung, über die Landtagswahlordnung, über den Gebrauch der beiden Landessprachen
+          <index><term key="BoehmischerLandtag">Landesordnung</term><index><term key="Landesordnung"/></index></index>, über die <index><term key="BoehmischerLandtag">Landtagswahlordnung</term><index><term key="Landtagswahlordnung"/></index></index>, über den Gebrauch der beiden Landessprachen
           bei den autonomen Behörden und über die Kreisvertretungen;</p>
         <pb facs="#F_K-4_Bae_TB_9_153" n="72v" xml:id="Bae_TB_9_3377"/>
         <p xml:id="Bae_TB_9_3378">2. fünf Initiativanträge, von denen sich drei auf die
-          Landesordnung beziehen (Anträge <persName key="EppingerKarl"
+          <index><term key="BoehmischerLandtag">Landesordnung</term><index><term key="Landesordnung"/></index></index> beziehen (Anträge <persName key="EppingerKarl"
             ref="https://d-nb.info/gnd/135910390" xml:id="Bae_TB_9_3379">Eppinger</persName>, <!-- identity unknown -->
           <persName key="KoernerEduard" ref="https://d-nb.info/gnd/1013724968"
             xml:id="Bae_TB_9_3380">Körner</persName>, <!-- identity unknown -->
           <persName key="FortJosef" ref="https://d-nb.info/gnd/143735519" xml:id="Bae_TB_9_3381"
             >Forst</persName>), einer auf die Einführung des allgemeinen, gleichen, direkten
-          Wahlrechtes ( <!-- identity unknown -->
+          <index><term key="BoehmischerLandtag">Wahlrechtes</term><index><term key="Wahlreform "/></index></index> ( <!-- identity unknown -->
           <persName key="BaxaKarel" ref="https://d-nb.info/gnd/1042784795" xml:id="Bae_TB_9_3382"
-            >Baxa</persName>) und einer auf die Landtagswahlordnung und einige Bestimmungen der
-          Landesordnung ( <!-- identity unknown -->
+            >Baxa</persName>) und einer auf die <index><term key="BoehmischerLandtag">Landtagswahlordnung</term><index><term key="Landtagswahlordnung"/></index></index> und einige Bestimmungen der
+          <index><term key="BoehmischerLandtag">Landesordnung</term><index><term key="Landesordnung"/></index></index> ( <!-- identity unknown -->
           <persName key="KoernerEduard" ref="https://d-nb.info/gnd/1013724968"
             xml:id="Bae_TB_9_3383">Körner</persName>). </p>
-        <p xml:id="Bae_TB_9_3384">Die nationalpolitische Kommission, welche aus 33 Mitgliedern
+        <p xml:id="Bae_TB_9_3384">Die <orgName key="NationalpolitischeKommission">nationalpolitische Kommission</orgName>, welche aus 33 Mitgliedern
           besteht, begann ihre Beratungen mit einer allgemeinen Besprechung und einigte sich über
           eine geeignete Arbeitsteilung.</p>
-        <p xml:id="Bae_TB_9_3385">Die nationalpolitische Kommmision teilte sich zum Zwecke der
+        <p xml:id="Bae_TB_9_3385">Die <orgName key="NationalpolitischeKommission">nationalpolitische Kommmision</orgName> teilte sich zum Zwecke der
           Durchberatung der ihr zugewiesenen Angelegenheiten in zwei Unterausschüsse von je 19
           Mitgliedern. Dem Unterausschuß I wurden die Regierungsvorlagen und die Initiativanträge
-          über die Landesordnung und die Landtagswahlordnung zugewiesen, dem Unterausschuß II die
+          über die <index><term key="BoehmischerLandtag">Landesordnung</term><index><term key="Landesordnung"/></index></index> und die <index><term key="BoehmischerLandtag">Landtagswahlordnung</term><index><term key="Landtagswahlordnung"/></index></index> zugewiesen, dem Unterausschuß II die
           Regierungsvorlage über die Kreisvertretungen und das Sprachengesetz. Außerdem wurde sie
           mit der Beratung über die Abgrenzung betraut und sie zog im weiteren Verlaufe der
           Verhandlungen auch die Frage der Minoritätsschulen in den Kreis ihrer Arbeiten.</p>
         <p xml:id="Bae_TB_9_3386">Arbeiten des Unterausschusssen I.</p>
         <p xml:id="Bae_TB_9_3387">Dieser Unterausschuß hat den Gesetzesentwurf über die Abänderung
-          der Landesordnung für das <placeName key="Boehmen"
+          der <index><term key="BoehmischerLandtag">Landesordnung</term><index><term key="Landesordnung"/></index></index> für das <placeName key="Boehmen"
             ref="https://www.geonames.org/3078198/cechy.html" xml:id="Bae_TB_9_3388">Königreich
             Böhmen</placeName> in Verhandlung gezogen, und zwar den § 3 in suspenso gelassen, die §§
           4, 6, 10a, 10b, 11, 12, 12a, 12b, 13 und 13a erledigt, endlich die §§ 32a, 38 und 42 einem
@@ -5202,9 +5178,9 @@
           gezogenen § 1 und § 1a eine Einigung der Parteien erzielt wurde, während die mit diesen
           Paragraphen in Verbindung stehenden Resolutionen nur teilweise erledigt wurden. </p>
         <p xml:id="Bae_TB_9_3389">Was zunächst den § 3 anlangt, der die Zahl der Landtagsmitglieder
-          enthält und daher mit der Frage der Wahlordnung in Verbindung steht, wurde bei dieser
-          Gelegenheit die Frage der Einführung des allgemeinen, gleichen und direkten Wahlrechtes
-          verhandelt. Die Regierung gab die Erklärung ab, sie könne dem allgemeinen Wahlrecht mit
+          enthält und daher mit der Frage der <index><term key="BoehmischerLandtag">Wahlordnung</term><index><term key="Landtagswahlordnung"/></index></index> in Verbindung steht, wurde bei dieser
+          Gelegenheit die Frage der Einführung des allgemeinen, gleichen und direkten <index><term key="BoehmischerLandtag">Wahlrechtes</term><index><term key="Wahlreform"/></index></index>
+          verhandelt. Die Regierung gab die Erklärung ab, sie könne dem allgemeinen <index><term key="BoehmischerLandtag">Wahlrecht</term><index><term key="Wahlreform"/></index></index> mit
           Rücksicht auf die Verschiedenheit zwischen <orgName key="Reichsrat"
             ref="https://d-nb.info/gnd/35882-4" xml:id="Bae_TB_9_3390">Reichsrat</orgName> und
             <orgName key="LandtagBoehmen" ref="https://d-nb.info/gnd/5005623-2"
@@ -5214,12 +5190,10 @@
           daß diejenigen, welche vermöge ihrer Steuerleistung an der Landesverwaltung interessiert
           sind, durch das Wahlsystem der Majorisierung preisgegeben werden; bezüglich des
           projektierten Proportionalwahlrechtes behielt sich die Regierung ihre Stellungnahme bei
-          Aufrechterhaltung des Kuriensystems vor." Beide Gruppen des <orgName
-            key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X"
-            xml:id="Bae_TB_9_3392">Großgrundbesitzes</orgName> gaben ebenfalls die Erklärung ab, daß
-          sie dem allgemeinen Wahlrecht nicht zustimmen werden. Schließlich würde ein dreigliedriges
+          Aufrechterhaltung des Kuriensystems vor." Beide Gruppen des <index><term key="Parteien">Großgrundbesitzes</term><index><term key="Großgrundbesitz"/></index></index> gaben ebenfalls die Erklärung ab, daß
+          sie dem allgemeinen <index><term key="BoehmischerLandtag">Wahlrecht</term><index><term key="Wahlreform"/></index></index> nicht zustimmen werden. Schließlich würde ein dreigliedriges
           Subkomitee eingesetzt, daß sich nicht geeinigt hat und nicht mehr dazu kam, zu referieren,
-          da sein Bericht für den Schluß der Beratung des Unterausschusses über die Landesordnung
+          da sein Bericht für den Schluß der Beratung des Unterausschusses über die <index><term key="BoehmischerLandtag">Landesordnung</term><index><term key="Landesordnung"/></index></index>
           vertagt wurde und es bisher zu diesem Schluß nicht gekommen ist. </p>
         <p xml:id="Bae_TB_9_3393">Die oben zitierten, vom Unterausschuß angenommenen Paragraphe
           enthalten folgende für die zukünftige Gestalt des <orgName key="LandtagBoehmen"
@@ -5234,10 +5208,8 @@
           Abgeordneten deutscher Nationalität (Wahlkurien, § 10 a).</p>
         <p xml:id="Bae_TB_9_3398">3. Der <orgName key="Landesausschuss" xml:id="Bae_TB_9_4249"
             >Landesausschuß</orgName> besteht aus 14 Mitgliedern, und zwar werden sieben aus den
-          böhmischen, vier aus dem deutschen Wahlkörper und drei vom <orgName
-            key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X"
-            xml:id="Bae_TB_9_3399">Großgrundbesitz</orgName> gewählt. Hiebei wurde von den
-          Vertretern des <orgName key="BoehmischerKonservativerGroßgrundbesitz" ref="no_ref"
+          böhmischen, vier aus dem deutschen Wahlkörper und drei vom <index><term key="Parteien">Großgrundbesitz</term><index><term key="Großgrundbesitz"/></index></index> gewählt. Hiebei wurde von den
+          Vertretern des <orgName key="BoehmischerKonservativerGroßgrundbesitz"
             xml:id="Bae_TB_9_3400">konservativen Großgrundbesitzes</orgName> formell und bindend
           erklärt, daß, solange nicht durch eine gesetzliche Bestimmung dem <orgName
             key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X"
@@ -5245,8 +5217,7 @@
           Mandaten zufällt, ihnen dasselbe jedenfalls durch die Wahl eingeräumt werden wird. (§§ 11,
           12.) </p>
         <p xml:id="Bae_TB_9_3402">4. Alle Wahlen in die Kommissionen werden nach einem 13-Schlüssel
-          vollzogen, so daß auf den <orgName key="VerfassungstreuerGrossgrundbesitz"
-            ref="https://d-nb.info/gnd/2120665-X" xml:id="Bae_TB_9_3403">Großgrundbesitz</orgName>
+          vollzogen, so daß auf den <index><term key="Parteien">Großgrundbesitz</term><index><term key="Großgrundbesitz"/></index></index>
           drei, auf die böhmischen Abgeordneten sechs, und auf die deutschen vier Mandate entfallen,
           wobei die Beteilung des <orgName key="VerfassungstreuerGrossgrundbesitz"
             ref="https://d-nb.info/gnd/2120665-X" xml:id="Bae_TB_9_3404">verfassungstreuen
@@ -5286,7 +5257,7 @@
           zugegeben, daß jene Angestellten, die wegen der finanziellen Lage des Landes nur
           provisorisch angestellt worden sind, ihrer Anwartschaften nicht verlustig gehen sollen.
           Doch steht die definitive Stilisierung dieser Bestimmung noch aus. </p>
-        <p xml:id="Bae_TB_9_3411">8. Aenderungen der Landesordnung, der Gesetze über den
+        <p xml:id="Bae_TB_9_3411">8. Aenderungen der <index><term key="BoehmischerLandtag">Landesordnung</term><index><term key="Landesordnung"/></index></index>, der Gesetze über den
           Landesschulrat und Landeskulturrat sowie alle Beschlüsse, die sich auf die Auflassung oder
           den nationalen Charakter von Landesanstalten beziehen, die ausschließlich <pb
             facs="#F_K-4_Bae_TB_9_157" n="74v" xml:id="Bae_TB_9_3412"/>einer Nationalität gewidmet
@@ -5294,16 +5265,14 @@
           für eine solche Aenderung stimmen müssen. Der bisherige Schutz der Geschäftsordnung bleibt
           aufrecht. Diese Bestimmung soll jedoch nur eine provisorische sein und die böhmischen
           Abgeordneten haben eingewilligt, zu erklären, daß bei der definitiven Formulierung der
-          Landesordnung, die erst möglich sein wird, wenn die Wahlordnung erledigt ist, an Stelle
+          <index><term key="BoehmischerLandtag">Landesordnung</term><index><term key="Landesordnung"/></index></index>, die erst möglich sein wird, wenn die <index><term key="BoehmischerLandtag">Wahlordnung</term><index><term key="Landtagswahlordnung"/></index></index> erledigt ist, an Stelle
           dieses ziffernmäßigen Vetos das Kuriatsvotum bezüglich dieser sowie bezüglich aller jener
           Gesetze festzusetzen sein wird, welche die grundlegenden Bestimmungen über die neue
           nationale und staatsrechtliche Ordnung in <placeName key="Boehmen"
             ref="https://www.geonames.org/3078198/cechy.html" xml:id="Bae_TB_9_3413"
-            >Böhmen</placeName> enthalten werden. Der <orgName
-            key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X"
-            xml:id="Bae_TB_9_3414">Großgrundbesitz</orgName> hat sich hieser Erklärung ausdrücklich
+            >Böhmen</placeName> enthalten werden. Der <index><term key="Parteien">Großgrundbesitz</term><index><term key="Großgrundbesitz"/></index></index> hat sich hieser Erklärung ausdrücklich
           angeschlossen und seiner Meinung dahin Ausdruck gegeben, daß das Kuriatsvotum bei der
-          definitiven Verabschiedung der Landesordnung aufzunehmen und auch die Gemeinde-, Bezirks-
+          definitiven Verabschiedung der <index><term key="BoehmischerLandtag">Landesordnung</term><index><term key="Landesordnung"/></index></index> aufzunehmen und auch die Gemeinde-, Bezirks-
           und Kreisvertretungsgesetze unter seinen Schutz zu stellen seien. </p>
         <p xml:id="Bae_TB_9_3415">9. Über den vielumstrittenen § 42, welcher dem Wunsche der
           deutschen Abgeordneten entgegenkommt, innerhalb des <orgName key="Landesausschuss"
@@ -5334,7 +5303,7 @@
           Tragweite sind, soll in einer Resolution Ausdruck finden, die auf eine mögliche Lösung
           hinweist. Der Wortlaut dieser Resolution ist noch nicht angenommen worden. </p>
         <p xml:id="Bae_TB_9_3417">10. Endlich ist in dem erwähnten Komitee eine neue Fassung des § 1
-          mit Hinzufügung bes § 1a der Landesordnung vereinbart worden. Diese Bestimmungen sind
+          mit Hinzufügung bes § 1a der <index><term key="BoehmischerLandtag">Landesordnung</term><index><term key="Landesordnung"/></index></index> vereinbart worden. Diese Bestimmungen sind
           deklaratorischer Notur, enthalten dem geltenden Reichs- und Landesrecht gegenüber nichts
           Neues, indem sie sagen, baß <placeName key="Boehmen"
             ref="https://www.geonames.org/3078198/cechy.html" xml:id="Bae_TB_9_3418"
@@ -5349,7 +5318,7 @@
         <pb xml:id="Bae_TB_9_3421"/>
         <pb facs="#F_K-4_Bae_TB_9_159" n="75v" xml:id="Bae_TB_9_3422"/>
         <p xml:id="Bae_TB_9_3423">Eine Reihe von Resolutionen, die im Zusammenhange mit diesen neuen
-          Bestimmungen der Landesordnung vorgeschlagen wurden, blieben unerledigt. Es ist
+          Bestimmungen der <index><term key="BoehmischerLandtag">Landesordnung</term><index><term key="Landesordnung"/></index></index> vorgeschlagen wurden, blieben unerledigt. Es ist
           insbesondere noch die Einigung über eine Resolution ausständig, welche bezweckt, mit
           Rücksicht auf die Dezemberverfassung, das Gesetz vom 26. Jänner 1907 und jene Gesetze, die
           seit dem Jahre 1861 den Wirkungskreis des <orgName key="LandtagBoehmen"
@@ -5360,9 +5329,7 @@
           beruhende Wirkungskreis des <orgName key="LandtagBoehmen"
             ref="https://d-nb.info/gnd/5005623-2" xml:id="Bae_TB_9_3426">Landtages</orgName> durch
           positive Bestimmungen festgelegt werde. </p>
-        <p xml:id="Bae_TB_9_3427">Ebenfalls unerledigt blieb eine vom <orgName
-            key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X"
-            xml:id="Bae_TB_9_3428">Großgrundbesitz</orgName> vorgeschlagene Resolution, welche den
+        <p xml:id="Bae_TB_9_3427">Ebenfalls unerledigt blieb eine vom <index><term key="Parteien">Großgrundbesitz</term><index><term key="Großgrundbesitz"/></index></index> vorgeschlagene Resolution, welche den
             <orgName key="Landesausschuss" xml:id="Bae_TB_9_4257">Landesausschuß</orgName>
           auffordert, bezüglich der Ermittlung eines Schlüssels für die Teilung des Landesaufwandes
           zwischen den beiden Volksstämmen zu untersuchen und festzustellen, in welchen Belangen
@@ -5391,7 +5358,7 @@
           <placeName key="Zetten" ref="https://www.geonames.org/11925034/cetenov.html"
             xml:id="Bae_TB_9_3436">Zetten</placeName> aus dem Bezirke <placeName key="Niemes"
             ref="https://www.geonames.org/3070622/mimon.html" xml:id="Bae_TB_9_3437"
-            >Nimes</placeName> in den Bezirk Böhmisch-Aicha kommen, die böhmische Gemeinde <!-- identity unknown -->
+              >Nimes</placeName> in den Bezirk <placeName key="BoehmischAicha" ref="https://www.geonames.org/3077895/cesky-dub.html">Böhmisch-Aicha</placeName> kommen, die böhmische Gemeinde <!-- identity unknown -->
           <placeName key="Imling" ref="https://www.geonames.org/11921630/jimlin.html"
             xml:id="Bae_TB_9_3438">Imling</placeName> aus <!-- identity unknown -->
           <placeName key="Postelberg" ref="https://www.geonames.org/11922030/postoloprty.html"
@@ -5506,10 +5473,10 @@
           <placeName key="Turnau" ref="https://www.geonames.org/11925721/turnov.html"
             xml:id="Bae_TB_9_3480">Turnau</placeName>. Dieser Bericht ist im Referentenausschuß zur
           Gänze und im Unterausschusse zum größten Teil bereits angenommen worden. </p>
-        <p xml:id="Bae_TB_9_3481">Durch die Unterbrechung der Ausgleichsarbeiten ist die
+        <p xml:id="Bae_TB_9_3481">Durch die Unterbrechung der <index><term key="Nationalitaetenkonflikt">Ausgleichsarbeiten</term><index><term key="Ausgleich"/></index></index> ist die
           Durchführung dieses Planes gehemmt.</p>
         <p xml:id="Bae_TB_9_3482">
-          <hi rendition="#b" xml:id="Bae_TB_9_3483">Sprachengesetz</hi>
+          <hi rendition="#b" xml:id="Bae_TB_9_3483"><index><term key="BoehmischerLandtag">Sprachengesetz</term><index><term key="Sprachengesetz"/></index></index></hi>
         </p>
         <p xml:id="Bae_TB_9_3484">Das Gesetz, mit welchem der Gebrauch der beiden Landessprachen bei
           den autonomen Behörden und Organen geregelt wird, galt als ein verhältnismäßig leichter
@@ -5525,9 +5492,7 @@
           offiziellen Besprechung die aufgetauchten Schwierigkeiten zu beseitigen, nicht gelang,
           mußte der Sprachengesetzentwurf vorläufig zurückgestellt werden, was aber die Folge hatte,
           daß damit das beabsichtigte Gesamtprogramm der diesmaligen Landtagsverhandlungen verrückt
-          wurde und trotz der größten Anstrengung des <orgName
-            key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X"
-            xml:id="Bae_TB_9_3486">Großgrundbesitzes</orgName>, trotz Eingreifens des Statthalters
+          wurde und trotz der größten Anstrengung des <index><term key="Parteien">Großgrundbesitzes</term><index><term key="Großgrundbesitz"/></index></index>, trotz Eingreifens des Statthalters
           und trotzdem der gute Wille bei beiden nationalen Parteien, etwas zustande zu bringen,
           keineswegs erloschen war, nicht mehr ins Gleichgewicht gebracht werden konnte. <pb
             facs="#F_K-4_Bae_TB_9_163" n="77v" xml:id="Bae_TB_9_3487"/>Es ist wohl kein Zweifel, daß
@@ -5576,8 +5541,7 @@
           <persName key="CelakovskyJaromir" ref="https://d-nb.info/gnd/130579122"
             xml:id="Bae_TB_9_3500">Celakovsky</persName> ausgearbeiteten Gesetzentwurfes eine
           allgemeine Erörterung der Grundsätze eines Minoritätsschulgesetzes statt. Hiebei wurde von
-          seiten des <orgName key="VerfassungstreuerGrossgrundbesitz"
-            ref="https://d-nb.info/gnd/2120665-X" xml:id="Bae_TB_9_3501">Großgrundbesitzes</orgName>
+          seiten des <index><term key="Parteien">Großgrundbesitzes</term><index><term key="Großgrundbesitz"/></index></index>
           unter anderm ausgeführt, daß der Landesaufwand für das Volksschulwesen nach einem
           festzusetzenden Schlüssel von dem national geteilten Landesschulrate als besondere
           Schulfonds bestritten werden könnte, daß die beiden Landesschulräte infolgedessen zu
@@ -5658,21 +5622,19 @@
           beschließende Landtagswahlordnung möglicherweise von präjudizieller Bedeutung sein
           wird.</p>
         <p xml:id="Bae_TB_9_3512">
-          <hi rendition="#b" xml:id="Bae_TB_9_3513">Die Wahlorbnung.</hi>
+          <hi rendition="#b" xml:id="Bae_TB_9_3513">Die <index><term key="BoehmischerLandtag">Wahlorbnung</term><index><term key="Landtagswahlordnung"/></index></index>.</hi>
         </p>
-        <p xml:id="Bae_TB_9_3514">Wie oben angebeutet, wurde das allgemeine Wahlrecht in Verhandlung
+        <p xml:id="Bae_TB_9_3514">Wie oben angebeutet, wurde das allgemeine <index><term key="BoehmischerLandtag">Wahlrecht</term><index><term key="Wahlreform"/></index></index> in Verhandlung
           gezogen, von entscheidenden Faktoren abgelehnt, die Frage im Unterausschuß I aber nicht
           zum Abschluß gebracht. In positiver Weise wurde jedoch die Regierungsvorlage noch nicht
-          erörtert. Die Wahlordnung ist aber der wichtigste Schlußstein des Ganzen und erst nach
-          Vereinigung derselben wird die Landesordnung in definitiver Gestalt erledigt werden
+          erörtert. Die <index><term key="BoehmischerLandtag">Wahlordnung</term><index><term key="Landtagswahlordnung"/></index></index> ist aber der wichtigste Schlußstein des Ganzen und erst nach
+          Vereinigung derselben wird die <index><term key="BoehmischerLandtag">Landesordnung</term><index><term key="Landesordnung"/></index></index> in definitiver Gestalt erledigt werden
           können.</p>
         <p xml:id="Bae_TB_9_3515">
-          <hi rendition="#b" xml:id="Bae_TB_9_3516">Gesetz über die Permanenzkommission.</hi>
+          <hi rendition="#b" xml:id="Bae_TB_9_3516">Gesetz über die <orgName key="Permanenzkommission">Permanenzkommission</orgName>.</hi>
         </p>
         <p xml:id="Bae_TB_9_3517">In dem Unterausschuß II wurde auch ein Landesgesetz vorbereitet,
-          das die Einsetzung und die Befugnisse der <orgName key="Permanenzausschuss"
-            ref="https://d-nb.info/gnd/5153882-9" xml:id="Bae_TB_9_3518"
-            >Permanenzkommission</orgName> zum Inhalt hat, die bestellt werden soll, um die
+          das die Einsetzung und die Befugnisse der <orgName key="Permanenzkommission">Permanenzkommission</orgName> zum Inhalt hat, die bestellt werden soll, um die
           Ausgleichsarbeiten ohne Unterbrechung weiterführen zu können. Ueber diesen Gesetzentwurf
           wurde jedoch im Ausschuß ein Beschluß noch nicht gefaßt. </p>
         <p xml:id="Bae_TB_9_3519">Ueberblickt man das ganze in Angriff genommmene Werk, so ist
@@ -5682,15 +5644,11 @@
           legislativ zu verabschieden. Der Wille dazu besteht auf allen Seiten, die Erkenntnis, daß
           die Fragen nicht unlösbar seien, hat sich vertieft und die Arbeit wird fortgesetzt
           werden.</p>
-        <p xml:id="Bae_TB_9_3520">Die beiden Gruppen des <orgName
-            key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X"
-            xml:id="Bae_TB_9_3521">Großgrundbesitzes</orgName> haben sich in den Besprechungen, die
+        <p xml:id="Bae_TB_9_3520">Die beiden Gruppen des <index><term key="Parteien">Großgrundbesitzes</term><index><term key="Großgrundbesitz"/></index></index> haben sich in den Besprechungen, die
           sie miteinander im Frühjahr in eingehender Weise gepflogen haben, in einem großen Umfange
           über die schwebenden böhmischen Fragen verständigt und konnten daher in den Verhandlungen
           der letzten Wochen ihre guten Dienste einsetzen, um die notwendige Uebereinstimmung
-          zwischen den beiden nationalen Parteien zu erleichtern. Der <orgName
-            key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X"
-            xml:id="Bae_TB_9_3522">Großgrundbesitz</orgName> wird auch in Zukunft durch Vorarbeit
+          zwischen den beiden nationalen Parteien zu erleichtern. Der <index><term key="Parteien">Großgrundbesitz</term><index><term key="Großgrundbesitz"/></index></index> wird auch in Zukunft durch Vorarbeit
           und Vermittlung die ihm obliegende Aufgabe zu erfüllen trachten. </p>
       </div>
       <div type="diaryEntry" xml:id="Bae_TB_9_3523">
@@ -5754,9 +5712,7 @@
           </choice> nacheinander, <choice xml:id="Bae_TB_9_3565">
             <abbr xml:id="Bae_TB_9_3566">u.z.</abbr>
             <expan xml:id="Bae_TB_9_3567">und zwar</expan>
-          </choice> parallell im <placeName key="Wien"
-            ref="https://www.geonames.org/2761369/vienna.html" xml:id="Bae_TB_9_3568"
-            >Wiener</placeName>
+          </choice> parallell im <orgName key="NeuesWienerTagblatt" ref="https://d-nb.info/01450345X">Wiener</orgName>
           <choice xml:id="Bae_TB_9_3569">
             <abbr xml:id="Bae_TB_9_3570">u.</abbr>
             <expan xml:id="Bae_TB_9_3571">und</expan>
@@ -5767,7 +5723,7 @@
             <abbr xml:id="Bae_TB_9_3574">u.</abbr>
             <expan xml:id="Bae_TB_9_3575">und</expan>
           </choice> machten sofort das grösste Aufsehen. Von čechischer Seite wurde der conciliante
-          Ton anerkannt, ja sogar anfangs von den <orgName key="NarodniListy" ref="no_ref"
+          Ton anerkannt, ja sogar anfangs von den <orgName key="NarodniListy"
             xml:id="Bae_TB_9_3576">Národni listy</orgName>
           <!-- identity unknown --> der Versuch gemacht meine Aufsätze gegen die bekannten Ansichten
           der Deutschen auszuspielen. Auch auf deutscher Seite wurden sie sehr beachtet, mit
@@ -5857,9 +5813,8 @@
             <abbr xml:id="Bae_TB_9_3624">böhm.</abbr>
             <expan xml:id="Bae_TB_9_3625">böhmischen</expan>
           </choice> Sachen herrscht, das punctum saliens herauszufinden. Nur das mir so teure
-            <placeName key="Prag" ref="https://www.geonames.org/3067696/prague.html"
-            xml:id="Bae_TB_9_3626">Prager</placeName>
-          <del rendition="#s" xml:id="Bae_TB_9_3627">Tagblatt</del> Abendblatt" verkündete nach
+          <orgName key="PragerAbendblatt">Prager
+          <del rendition="#s" xml:id="Bae_TB_9_3627">Tagblatt</del> Abendblatt</orgName>" verkündete nach
           jedem Artikel seinen Inhalt den Lesern, wobei ich meinem Freunde <!-- identity unknown -->
           <persName key="SteinbergJulius" ref="https://d-nb.info/gnd/117246158"
             xml:id="Bae_TB_9_3628">Steinberg</persName> nicht übel nehme dass er meine gegen die
@@ -5868,7 +5823,7 @@
           Verhandlungen.</p>
         <p xml:id="Bae_TB_9_3630">Offenbar war <persName key="BienerthRichard"
             ref="https://d-nb.info/gnd/116165650" xml:id="Bae_TB_9_3631">Bienerth</persName> vom
-          Tronfolger gedrängt worden, wieder etwas in den böhmischen Sachen zu machen. Wir hatten
+          <persName key="ErzherzogFranzFerdinand" ref="https://d-nb.info/gnd/118535005">Tronfolger</persName> gedrängt worden, wieder etwas in den böhmischen Sachen zu machen. Wir hatten
           uns ihm gegenüber mehr als zurückhaltend benommen, weil wir nicht wollten, dass er unser
           Material durch eine verkehrte Benützung entwerthe. Auch hatten wir allerorts erzält, dass
           wir uns zu einer Vermittlung nicht mehr hergeben würden, wenn die Regierung sich nicht
@@ -5923,10 +5878,10 @@
           </choice> Entschließung festzusetzenden, die Einmischung in die Verwaltungssachen
           ausschliessenden Wirkungskreises. <persName key="AehrenthalAloys"
             ref="https://d-nb.info/gnd/119182033" xml:id="Bae_TB_9_3661">Aehrenthal</persName>
-          schien diese Ansicht zu billigen – <choice xml:id="Bae_TB_9_3662">
+          schien diese Ansicht zu billigen – <persName key="BienerthRichard" ref="https://d-nb.info/gnd/116165650"><choice xml:id="Bae_TB_9_3662">
             <abbr xml:id="Bae_TB_9_3663">B.</abbr>
             <expan xml:id="Bae_TB_9_3664">Bienerth</expan>
-          </choice> rührte sich nicht; er wurde sichtlich nervös, wenn man von einer Heranziehung
+          </choice></persName> rührte sich nicht; er wurde sichtlich nervös, wenn man von einer Heranziehung
           von Parlamentariern zur Regierung sprach. Zu <persName key="UrbanKarl"
             ref="https://d-nb.info/gnd/1148771107" xml:id="Bae_TB_9_3665">Urban</persName> sagte er
           einmal es sei immer noch Zeit in diesen sauren Apfel zu beissen. </p>
@@ -5951,7 +5906,7 @@
             <abbr xml:id="Bae_TB_9_3675">u.</abbr>
             <expan xml:id="Bae_TB_9_3676">und</expan>
           </choice> legte es darauf an, dass er mir irgend etwas über die Notwendigkeit des
-          Ausgleichs sagen würde – er beschränkte sich aber darauf immer wieder zu wiederholen: sie
+          <index><term key="Nationalitaetenkonflikt">Ausgleichs</term><index><term key="Ausgleich"/></index></index> sagen würde – er beschränkte sich aber darauf immer wieder zu wiederholen: sie
           haben recht. Als ich dies <persName key="AehrenthalAloys"
             ref="https://d-nb.info/gnd/119182033" xml:id="Bae_TB_9_3677">Aehrenthal</persName>
           erzählte, meinte er: der alte Herr ist gewitzigt. Die Zurückhaltung war also Absicht. </p>
@@ -5985,9 +5940,7 @@
             <expan xml:id="Bae_TB_9_3697">und</expan>
           </choice> Čechen einer Verständigung geneigt, wenn sie auch nicht wissen wie sie
           zusammenkommen sollen – die Verhandlungen auf beiden Seiten unter Teilnahme der Radicalen,
-          die keine besonderen Schwierigkeiten machen – die beiden Gruppen des <orgName
-            key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X"
-            xml:id="Bae_TB_9_3698">Grossgrundbesitzes</orgName> geeinigt <choice
+          die keine besonderen Schwierigkeiten machen – die beiden Gruppen des <index><term key="Parteien">Grossgrundbesitzes</term><index><term key="Großgrundbesitz"/></index></index> geeinigt <choice
             xml:id="Bae_TB_9_3699">
             <abbr xml:id="Bae_TB_9_3700">u.</abbr>
             <expan xml:id="Bae_TB_9_3701">und</expan>
@@ -6014,7 +5967,7 @@
             xml:id="Bae_TB_9_3716">
             <abbr xml:id="Bae_TB_9_3717">u.</abbr>
             <expan xml:id="Bae_TB_9_3718">und</expan>
-          </choice> dem Tronfolger gedeckt, lässt andere für sich arbeiten, wird wenn es gelingt die
+          </choice> dem <persName key="ErzherzogFranzFerdinand" ref="https://d-nb.info/gnd/118535005">Tronfolger</persName> gedeckt, lässt andere für sich arbeiten, wird wenn es gelingt die
           Lorbeeren für sich in Anspruch nehmen – wenn es misslingt sagen, dass ihn die ganze Sache
           nichts angeht. Das heisst, das ist sein Calcül, aber ich glaube nicht, dass dies so
           einfach sein wird. Er rechnet aber damit <choice xml:id="Bae_TB_9_3719">
@@ -6038,21 +5991,18 @@
             <abbr xml:id="Bae_TB_9_3730">u.</abbr>
             <expan xml:id="Bae_TB_9_3731">und</expan>
           </choice> umfangreicher. In der böhmischen Sache waren sie stark fühlbar. Die Schwankung
-          der <orgName key="BoehmischerKonservativerGroßgrundbesitz" ref="no_ref"
-            xml:id="Bae_TB_9_3732">Conservativen</orgName>
+          der Conservativen
           <!-- identity unknown -->
           <del rendition="#s" xml:id="Bae_TB_9_3733">war</del> ist auf ihn zurückzufüren. <persName
             key="WolfKarl" ref="https://d-nb.info/gnd/1013678079" xml:id="Bae_TB_9_3734"
-            >Wolf</persName> sagte neulich einmal: die Haltung der <orgName
-            key="BoehmischerKonservativerGroßgrundbesitz" ref="no_ref" xml:id="Bae_TB_9_3735"
-            >Conservativen</orgName>
+            >Wolf</persName> sagte neulich einmal: die Haltung der Conservativen
           <!-- identity unknown --> riecht nach <!-- identity unknown -->
           <placeName key="Konopischt" ref="https://www.geonames.org/3073286/konopiste.html"
-            xml:id="Bae_TB_9_3736">Konopischt</placeName>. Des Thronfolger's Geschäftsträger im
+            xml:id="Bae_TB_9_3736">Konopischt</placeName>. Des <persName key="ErzherzogFranzFerdinand" ref="https://d-nb.info/gnd/118535005">Thronfolger</persName>'s Geschäftsträger im
             <orgName key="LandtagBoehmen" ref="https://d-nb.info/gnd/5005623-2"
             xml:id="Bae_TB_9_3737">Landtag</orgName> ist <persName key="CzerninOttokar"
             ref="https://d-nb.info/gnd/118677659" xml:id="Bae_TB_9_3738">Ottokar Czernin</persName>.
-          Man will aber wissen, dass der Tronfolger mehr unter dem Einfluss von <persName
+          Man will aber wissen, dass der <persName key="ErzherzogFranzFerdinand" ref="https://d-nb.info/gnd/118535005">Tronfolger</persName> mehr unter dem Einfluss von <persName
             key="CzerninOttokar" ref="https://d-nb.info/gnd/118677659" xml:id="Bae_TB_9_3739"
             >Czernin</persName> steht als umgekehrt. Ich kann das nicht beurteilen, nur ist die
           fanatische Energie, der Tatendrang <choice xml:id="Bae_TB_9_3740">
@@ -6091,7 +6041,7 @@
           </choice> glaubt dass man mit dem <hi rendition="#ul" xml:id="Bae_TB_9_3761">Willen</hi>
           allein regiren kann. Trotzdem verteidigt er <persName key="BienerthRichard"
             ref="https://d-nb.info/gnd/116165650" xml:id="Bae_TB_9_3762">Bienerth</persName>,
-          offenbar weil dieser vom Tronfolger gehalten wird. </p>
+          offenbar weil dieser vom <persName key="ErzherzogFranzFerdinand" ref="https://d-nb.info/gnd/118535005">Tronfolger</persName> gehalten wird. </p>
         <pb facs="#F_K-4_Bae_TB_9_173" n="82v" xml:id="Bae_TB_9_3763"/>
         <note type="editorial" xml:id="Bae_TB_9_3764">Diese Seite ist leer.</note>
         <pb facs="#F_K-4_Bae_TB_9_174" n="83r" xml:id="Bae_TB_9_3765"/>
@@ -6113,7 +6063,7 @@
             <expan xml:id="Bae_TB_9_3774">und</expan>
           </choice> meine Frage hin wieso <persName key="KoerberErnest"
             ref="https://d-nb.info/gnd/118713434" xml:id="Bae_TB_9_3775">Körber</persName> mit dem
-          Volksrat in Verbindung stehe, sagte <!-- identity unknown -->
+          <orgName key="Volksrat" ref="https://d-nb.info/gnd/1701546-7">Volksrat</orgName> in Verbindung stehe, sagte <!-- identity unknown -->
           <persName key="EhrlichRobert" ref="no_ref" xml:id="Bae_TB_9_3776">Ehrlich</persName> etwas
           verlegen, dass er <persName key="KoerberErnest" ref="https://d-nb.info/gnd/118713434"
             xml:id="Bae_TB_9_3777">Körber</persName> neulich in <placeName key="Wien"
@@ -6123,8 +6073,7 @@
             ref="https://www.geonames.org/2761369/vienna.html" xml:id="Bae_TB_9_3779"
             >Wien</placeName> der bekannte Polenfürer Hofrat <!-- identity unknown -->
           <persName key="GermanLudomil" ref="https://d-nb.info/gnd/1023774267"
-            xml:id="Bae_TB_9_3780">German</persName> zu verstehen, dass die <orgName key="Polenklub"
-            ref="https://d-nb.info/gnd/1050830423" xml:id="Bae_TB_9_3781">Polen</orgName> die
+            xml:id="Bae_TB_9_3780">German</persName> zu verstehen, dass die Polen die
           böhmische Annäherung doch nicht mit freundlichen Augen ansehen können! Als die
           Verhandlungen gut gingen und es schien es werde bald etwas Entscheidendes zu Stande
           kommen, wurden auch die ungarischen Blätter unruhig – die verschiedenen politischen Vögel
@@ -6154,11 +6103,11 @@
           <!-- identity unknown --> von den Čechen losgelöst – Krone <choice xml:id="Bae_TB_9_3797">
             <abbr xml:id="Bae_TB_9_3798">u.</abbr>
             <expan xml:id="Bae_TB_9_3799">und</expan>
-          </choice> Tronfolger entschlossen nichts gegen die Deutschen zu tun. Diese Constellation
-          müsse man für einen Ausgleich mit den Čechen benützen, weil wir <add place="across"
+          </choice> <persName key="ErzherzogFranzFerdinand" ref="https://d-nb.info/gnd/118535005">Tronfolger</persName> entschlossen nichts gegen die Deutschen zu tun. Diese Constellation
+          müsse man für einen <index><term key="Nationalitaetenkonflikt">Ausgleich</term><index><term key="Ausgleich"/></index></index> mit den Čechen benützen, weil wir <add place="across"
             xml:id="Bae_TB_9_3800">heute</add> die stärkeren Karten in der Hand haben. Durch einen
-          Ausgleich werden wir nicht schwächer sondern stärker, können uns den grossen
-          wirtschaftlichen Aufgaben widmen, die Vermittler im Parlamente sein, die Träger der
+          <index><term key="Nationalitaetenkonflikt">Ausgleich</term><index><term key="Ausgleich"/></index></index> werden wir nicht schwächer sondern stärker, können uns den grossen
+          wirtschaftlichen Aufgaben widmen, die Vermittler im <orgName key="Reichsrat" ref="https://d-nb.info/gnd/35882-4">Parlamente</orgName> sein, die Träger der
           äussern Politik. Man hörte mich sehr aufmerksam an, sichtlich – aber so wie man einen
           interessanten Vortrag in der Urania anhört, angeregt mit Beifall am Schluss nicht geizend.
           Aber den politischen Willen zu beeinflussen, gelang mir deswegen noch lange nicht immer.
@@ -6179,7 +6128,7 @@
             <abbr xml:id="Bae_TB_9_3809">u.</abbr>
             <expan xml:id="Bae_TB_9_3810">und</expan>
           </choice> kenntnisreicher Mann sich entschliessen wird, über <del rendition="#s"
-            xml:id="Bae_TB_9_3811">die</del> 'la Democratie en Autriche' zu schreiben. Die grössten
+            xml:id="Bae_TB_9_3811">die</del> 'la Democratie en <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html">Autriche</placeName>' zu schreiben. Die grössten
           Dinge müssen angestrebt <pb facs="#F_K-4_Bae_TB_9_177" n="84v" xml:id="Bae_TB_9_3812"/>
           <note type="editorial" xml:id="Bae_TB_9_3813">Hier finden sich Ergänzungen, Korrekturen
             oder Kommentare Baernreithers. Diese finden sich an der entsprechenden Stelle im
@@ -6256,14 +6205,14 @@
             <persName key="BienerthRichard" ref="https://d-nb.info/gnd/116165650"
             xml:id="Bae_TB_9_3855">Bienerth</persName>, der dem entgegen die Methode des Zuwartens
           hat, das Spiel gewinnt ist sehr fraglich. Jedenfalls gefärdet seine Untätigkeit das
-          Zustandekommen des Ausgleiches. </p>
+          Zustandekommen des <index><term key="Nationalitaetenkonflikt">Ausgleiches</term><index><term key="Ausgleich"/></index></index>. </p>
         <p xml:id="Bae_TB_9_3856">Es bleibt mir nur noch übrig einige Äusserlichkeiten der
           Verhandlungen festzuhalten.</p>
         <p xml:id="Bae_TB_9_3857">Wir haben buchstäblich von früh bis in die Nacht gearbeitet. Eine
           Conferenz schloss sich an die andere an, Besprechungen im "engsten Kreis" unterbrachen
           sie, die itio in partes trat in jedem Augenblick ein – aber alles war, das muss
           festgehalten werden, vom besten Willen beider Theile getragen. Zunächst mussten die beiden
-          Gruppen der Grossgrundbesitzer immer enge Fühlung miteinander behalten: <persName
+          Gruppen der <index><term key="Parteien">Grossgrundbesitzer</term><index><term key="Großgrundbesitz"/></index></index> immer enge Fühlung miteinander behalten: <persName
             key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_TB_9_3858"
             >Thun</persName>, <persName key="Clam-MartinicHeinrich"
             ref="https://d-nb.info/gnd/118676245" xml:id="Bae_TB_9_3859">Clam</persName>, <!-- identity unknown -->
@@ -6284,9 +6233,7 @@
           Kommentare Baernreithers. Diese finden sich an der entsprechenden Stelle im Tagebuch oder
           im Manuskript Fragmente.</note>
         <pb facs="#F_K-4_Bae_TB_9_182" n="87r" xml:id="Bae_TB_9_3870"/>
-        <p xml:id="Bae_TB_9_3871">Ich kann den <orgName
-            key="BoehmischerKonservativerGroßgrundbesitz" ref="no_ref" xml:id="Bae_TB_9_3872"
-            >Conservativen</orgName>
+        <p xml:id="Bae_TB_9_3871">Ich kann den Conservativen
           <!-- identity unknown --> das Zeugnis ausstellen, dass sie die getroffenen Vereinbarungen
           gehalten haben. <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651"
             xml:id="Bae_TB_9_3873">Thun</persName> war wol geneigt unsere vereinbarte Basis leicht
@@ -6295,8 +6242,7 @@
             <abbr xml:id="Bae_TB_9_3875">u.</abbr>
             <expan xml:id="Bae_TB_9_3876">und</expan>
           </choice> verwarte unsern Standpunkt, indem er seine "persönliche Meinung" sagte. Unser
-          Einvernehmen mit den <orgName key="BoehmischerKonservativerGroßgrundbesitz" ref="no_ref"
-            xml:id="Bae_TB_9_3877">Conservativen</orgName>
+          Einvernehmen mit den Conservativen
           <!-- identity unknown --> war daher ein ungetrübtes. </p>
         <p xml:id="Bae_TB_9_3878">Von čechischer Seite fürte in erster Reihe <!-- identity unknown -->
           <persName key="FortJosef" ref="https://d-nb.info/gnd/143735519" xml:id="Bae_TB_9_3879"
@@ -6308,8 +6254,7 @@
           </choice> vernünftig wirkte. <!-- identity unknown -->
           <persName key="FortJosef" ref="https://d-nb.info/gnd/143735519" xml:id="Bae_TB_9_3884"
             >Fořt</persName> war in politischen Schlagworten und Redensarten gross, in der Sache
-          aber zugänglich. Die čechischen <orgName key="DeutscheAgrarier"
-            ref="https://d-nb.info/gnd/1041439059" xml:id="Bae_TB_9_3885">Agrarier</orgName> waren
+          aber zugänglich. Die čechischen Agrarier waren
           durch <!-- identity unknown -->
           <persName key="DvorakWenzel" ref="no_ref" xml:id="Bae_TB_9_3886">Dvorak</persName>
           <choice xml:id="Bae_TB_9_3887">
@@ -6323,8 +6268,7 @@
             <abbr xml:id="Bae_TB_9_3892">čech.</abbr>
             <expan xml:id="Bae_TB_9_3893">čechischen</expan>
           </choice>
-          <orgName key="DeutschradikalePartei" ref="https://d-nb.info/gnd/104140834X"
-            xml:id="Bae_TB_9_3894">Radicalen</orgName>, <!-- identity unknown -->
+          Radicalen, <!-- identity unknown -->
           <persName key="SokolKarel" ref="https://d-nb.info/gnd/1035197847" xml:id="Bae_TB_9_3895"
             >Sokol</persName> an der Spitze, machten keine Schwierigkeiten, wenn sie auch hie
             <choice xml:id="Bae_TB_9_3896">
@@ -6375,7 +6319,7 @@
           wurden, trafen wir uns, wir Deutsche allein, mit den Čechen <choice xml:id="Bae_TB_9_3923">
             <abbr xml:id="Bae_TB_9_3924">u.</abbr>
             <expan xml:id="Bae_TB_9_3925">und</expan>
-          </choice> dem Statthalter, je nachdem es die Situation erforderte. Ich kann aber ein
+          </choice> dem <persName key="CoudenhoveKarl" ref="https://d-nb.info/gnd/143806920">Statthalter</persName>, je nachdem es die Situation erforderte. Ich kann aber ein
           drittes Mitglied der <orgName key="Fortschrittspartei"
             ref="https://d-nb.info/gnd/1041415753" xml:id="Bae_TB_9_3926"
             >Fortschrittspartei</orgName> nicht übergehen, das auch dem engern Kreis angehörte:
@@ -6399,7 +6343,7 @@
             ref="https://d-nb.info/gnd/104140834X" xml:id="Bae_TB_9_3938">Radicalen</orgName>
           dominirte <persName key="WolfKarl" ref="https://d-nb.info/gnd/1013678079"
             xml:id="Bae_TB_9_3939">Wolf</persName>, trotzdem der Generalstabschef der <orgName
-            key="Verfassungspartei" ref="no_ref" xml:id="Bae_TB_9_3940">Partei</orgName>
+              key="DeutschradikalePartei" ref="https://d-nb.info/gnd/104140834X" xml:id="Bae_TB_9_3940">Partei</orgName>
           <!-- identity unknown -->
           <persName key="PacherRafael" ref="https://d-nb.info/gnd/124749275" xml:id="Bae_TB_9_3941"
             >Pacher</persName> ist. Letzterer im Grunde sehr conciliant, zu jedem vernünftigen
@@ -6448,12 +6392,12 @@
           <persName key="KruetznerPeter" ref="no_ref" xml:id="Bae_TB_9_3963">Krützner</persName> ist
           eine aufgeblasene Null. Der gute <persName key="DammHans"
             ref="https://d-nb.info/gnd/1056935251" xml:id="Bae_TB_9_3964">Damm</persName> ist im
-            <choice xml:id="Bae_TB_9_3965">
+          <orgName key="Reichsrat" ref="https://d-nb.info/gnd/35882-4"><choice xml:id="Bae_TB_9_3965">
             <abbr xml:id="Bae_TB_9_3966">R.</abbr>
             <expan xml:id="Bae_TB_9_3967">Reichs</expan>
-          </choice>Rat ihr Führer, im <orgName key="LandtagBoehmen"
+          </choice>Rat</orgName> ihr Führer, im <orgName key="LandtagBoehmen"
             ref="https://d-nb.info/gnd/5005623-2" xml:id="Bae_TB_9_3968">Landtag</orgName> ist er
-          vom Grossgrundbesitz gewält <choice xml:id="Bae_TB_9_3969">
+          vom <index><term key="Parteien">Grossgrundbesitz</term><index><term key="Großgrundbesitz"/></index></index> gewält <choice xml:id="Bae_TB_9_3969">
             <abbr xml:id="Bae_TB_9_3970">u.</abbr>
             <expan xml:id="Bae_TB_9_3971">und</expan>
           </choice> spielt keine Rolle. <!-- identity unknown -->
@@ -6494,9 +6438,7 @@
             <expan xml:id="Bae_TB_9_3991">und</expan>
           </choice> čechischen Persönlichkeiten hatten wir es zu tun. Sie verkehrten auch
           untereinander in einer Weise wie dies schon lange nicht mehr der Fall gewesen ist – sobald
-          aber eine wirkliche Schwierigkeit auftauchte appellirten sie an den <orgName
-            key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X"
-            xml:id="Bae_TB_9_3992">Grossgrundbesitz</orgName>
+          aber eine wirkliche Schwierigkeit auftauchte appellirten sie an den <index><term key="Parteien">Grossgrundbesitz</term><index><term key="Großgrundbesitz"/></index></index>
           <choice xml:id="Bae_TB_9_3993">
             <abbr xml:id="Bae_TB_9_3994">u.</abbr>
             <expan xml:id="Bae_TB_9_3995">und</expan>
@@ -6579,8 +6521,7 @@
             >Prag</placeName> brachte ich es doch noch fertig einmal zur Eröffnung der <orgName
             key="Delegationen" ref="https://d-nb.info/gnd/35883-6" xml:id="Bae_TB_9_4047"
             >Delegation</orgName>, dann zum <!-- identity unknown -->
-          <orgName key="MinisteriumdesAeussern" ref="https://d-nb.info/gnd/119828-2"
-            xml:id="Bae_TB_9_4048">Ausschuss des Äussern</orgName>
+          Ausschuss des Äussern
           <choice xml:id="Bae_TB_9_4049">
             <abbr xml:id="Bae_TB_9_4050">u.</abbr>
             <expan xml:id="Bae_TB_9_4051">und</expan>
@@ -6590,8 +6531,7 @@
             key="Delegationen" ref="https://d-nb.info/gnd/35883-6" xml:id="Bae_TB_9_4053"
             >Delegation</orgName> gewählt, musste aber dann diese Stelle niederlegen wegen der
           Verhandlungen in <placeName key="Prag" ref="https://www.geonames.org/3067696/prague.html"
-            xml:id="Bae_TB_9_4054">Prag</placeName>. Sprach dann einmal im <orgName
-            key="Zollausschuss" ref="no_ref" xml:id="Bae_TB_9_4055">Ausschuss</orgName> über äussere
+            xml:id="Bae_TB_9_4054">Prag</placeName>. Sprach dann einmal im Ausschuss über äussere
           Politik, insbesondere Balkanbeziehungen <choice xml:id="Bae_TB_9_4056">
             <abbr xml:id="Bae_TB_9_4057">u.</abbr>
             <expan xml:id="Bae_TB_9_4058">und</expan>
@@ -6673,8 +6613,7 @@
             xml:id="Bae_TB_9_4103">
             <abbr xml:id="Bae_TB_9_4104">u.</abbr>
             <expan xml:id="Bae_TB_9_4105">und</expan>
-          </choice> das <orgName key="Handelsministerium" ref="https://d-nb.info/gnd/7648853-6"
-            xml:id="Bae_TB_9_4106">Ministerium</orgName> mit ihm. Aber das ist unwiderleglich
+          </choice> das Ministerium mit ihm. Aber das ist unwiderleglich
             <choice xml:id="Bae_TB_9_4107">
             <abbr xml:id="Bae_TB_9_4108">u.</abbr>
             <expan xml:id="Bae_TB_9_4109">und</expan>
@@ -6810,7 +6749,7 @@
             <choice xml:id="Bae_TB_9_4187">
               <abbr xml:id="Bae_TB_9_4188">d.</abbr>
               <expan xml:id="Bae_TB_9_4189">deutsche</expan>
-            </choice> Kaiser </persName> sich so entgegenkommend zum Katholizismus stellt? <!-- identity unknown -->
+            </choice> Kaiser</persName> sich so entgegenkommend zum Katholizismus stellt? <!-- identity unknown -->
           <placeName key="Jerusalem" ref="https://www.geonames.org/293198/jerusalem.html"
             xml:id="Bae_TB_9_4190">Jerusalem</placeName>, <!-- identity unknown -->
           <placeName key="Beirut" ref="https://www.geonames.org/276780/beyrouth.html"
@@ -6840,11 +6779,11 @@
             <choice xml:id="Bae_TB_9_4204">
               <abbr xml:id="Bae_TB_9_4205">kath.</abbr>
               <expan xml:id="Bae_TB_9_4206">katholischen</expan>
-            </choice> Kirche </orgName> hinarbeite, dass er einen kleinen, unbedingt streng
+            </choice> Kirche</orgName> hinarbeite, dass er einen kleinen, unbedingt streng
           katholischen Kreis vorziehe <choice xml:id="Bae_TB_9_4207">
             <abbr xml:id="Bae_TB_9_4208">u.</abbr>
             <expan xml:id="Bae_TB_9_4209">und</expan>
-          </choice> auf die extensive Ausbreitung der Kirche verzichte. Er wolle lieber eine kleine,
+          </choice> auf die extensive Ausbreitung der <orgName key="KatholischeKirche" ref="https://d-nb.info/gnd/2009545-4">Kirche</orgName> verzichte. Er wolle lieber eine kleine,
           streng gläubige <choice xml:id="Bae_TB_9_4210">
             <abbr xml:id="Bae_TB_9_4211">u.</abbr>
             <expan xml:id="Bae_TB_9_4212">und</expan>
@@ -6853,7 +6792,7 @@
             xml:id="Bae_TB_9_4213">
             <abbr xml:id="Bae_TB_9_4214">u.</abbr>
             <expan xml:id="Bae_TB_9_4215">und</expan>
-          </choice> hochgebildeten Kreise entweder der Kirche ganz entfremde oder zum nackten
+          </choice> hochgebildeten Kreise entweder der <orgName key="KatholischeKirche" ref="https://d-nb.info/gnd/2009545-4">Kirche</orgName> ganz entfremde oder zum nackten
           Indifferentismus treibe – musste <persName key="AehrenthalAloys"
             ref="https://d-nb.info/gnd/119182033" xml:id="Bae_TB_9_4216">
             <choice xml:id="Bae_TB_9_4217">
