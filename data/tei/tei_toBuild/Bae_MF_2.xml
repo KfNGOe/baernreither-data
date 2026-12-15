@@ -4303,9 +4303,7 @@
         <p xml:id="Bae_MF_2_3123">Aus den mir zugänglich gewesenen Schriften, Enunziationen und Noten geht hervor, daß das Ministerium 
           <persName key="GautschPaul" ref="https://d-nb.info/gnd/137078080" xml:id="Bae_MF_2_3124">Gautsch</persName> immerhin eine gewisse Festigkeit gegen 
           <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_MF_2_3125">Ungarn</placeName> bewahrte, was mir auch sehr emphatisch von 
-          <persName key="BylandtRheidtArthur" ref="https://d-nb.info/gnd/1049718305" xml:id="Bae_MF_2_3126">Bylan
-            <add place="across" xml:id="Bae_MF_2_3127">d</add>t
-          </persName> bestätigt wurde, mit dem ich über die Sache 
+          <persName key="BylandtRheidtArthur" ref="https://d-nb.info/gnd/1049718305" xml:id="Bae_MF_2_3126">Bylan<add place="across" xml:id="Bae_MF_2_3127">d</add>t</persName> bestätigt wurde, mit dem ich über die Sache 
           <app from="#Bae_TB_3_3440" type="equal" xml:id="Bae_MF_2_3128">
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3129">enthielt, war bezüglich des junctim's correct, der a.u. Vortrag, womit im März 1897 die Vorsanction zur Einbringung der Ausgleichsvorlagen eingeholt wurde, sogar sehr entschieden. Aus den mir zugänglich gewesenen Schriften, Enunciationen u. Noten geht hervor, dass das Ministerium Gautsch immerhin eine gewisse Festigkeit gegen Ungarn bewahrte, was mir auch sehr emphatisch von Bylandt bestättigt wurde, mit dem ich über die Sache</rdg>
           </app>
@@ -4315,7 +4313,7 @@
           </app>
           <anchor xml:id="Bae_MF_2_3133"/>sprach. 
           <app from="#Bae_TB_3_3461" type="equal" xml:id="Bae_MF_2_3134">
-            <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3135">sprach. </rdg>
+            <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3135">sprach.</rdg>
           </app>
           <anchor xml:id="Bae_MF_2_3136"/>Eine 
           <app from="#Bae_TB_3_3464" type="notEqual" xml:id="Bae_MF_2_3137">
@@ -4388,8 +4386,7 @@
           </app>
           <anchor xml:id="Bae_MF_2_3185"/>(Spätherbst 1896) zwischen 
           <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_3186">Banffy</persName> und 
-          <persName key="KallayBeni" ref="https://d-nb.info/gnd/119001993" xml:id="Bae_MF_2_3187">Kallay</persName>
-          <app from="#Bae_TB_3_3538" type="notEqual" xml:id="Bae_MF_2_3188">
+          <persName key="KallayBeni" ref="https://d-nb.info/gnd/119001993" xml:id="Bae_MF_2_3187">Kallay</persName> <app from="#Bae_TB_3_3538" type="notEqual" xml:id="Bae_MF_2_3188">
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3189">zwischen Banffy u. Kallay aus dem Jahre 1896</rdg>
           </app>
           <anchor xml:id="Bae_MF_2_3190"/>in Betreff der dalmatinisch-bosnischen Eisenbahnanschlüsse. 
@@ -4432,8 +4429,7 @@
           </app>
           <anchor xml:id="Bae_MF_2_3220"/>und eine 
           <hi rendition="#ul" xml:id="Bae_MF_2_3221">wirtschaftliche</hi> Großmachtspolitik 
-          <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_MF_2_3222">Oesterreich</placeName>- 
-          <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_MF_2_3223">Ungarns</placeName> ist bei solchen Anschauungen 
+          <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_MF_2_3222">Oesterreich</placeName>-<placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_MF_2_3223">Ungarns</placeName> ist bei solchen Anschauungen 
           <app from="#Bae_TB_3_3569" type="equal" xml:id="Bae_MF_2_3224">
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3225">und eine wirtschaftliche Grossmachtspolitik Österreich-Ungarns ist bei solchen Anschauungen</rdg>
           </app>
@@ -4453,8 +4449,7 @@
             <placeName key="Budapest" ref="https://www.geonames.org/3054638/budapest.html" xml:id="Bae_MF_2_3236">Budapest</placeName>. 
           </hi> Es war Sache der Courtoisie, daß 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_MF_2_3237">Thun</persName> mit den beiden Ressortministern bald nach seinem Amtsantritte nach 
-          <placeName key="Budapest" ref="https://www.geonames.org/3054638/budapest.html" xml:id="Bae_MF_2_3238">Budapest</placeName> ging 
-          <add place="across" xml:id="Bae_MF_2_3239">,</add> um Fühlung mit der ungarischen Regierung zu nehmen. Es geschah dies am 
+          <placeName key="Budapest" ref="https://www.geonames.org/3054638/budapest.html" xml:id="Bae_MF_2_3238">Budapest</placeName> ging<add place="across" xml:id="Bae_MF_2_3239">,</add> um Fühlung mit der ungarischen Regierung zu nehmen. Es geschah dies am 
           <date when="1898-03-20" xml:id="Bae_MF_2_3240">20. März</date>. 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_MF_2_3241">Thun</persName> erklärte sich bereit den 
           <index xml:id="Bae_MF_2_3242">
@@ -4464,7 +4459,7 @@
             </index>
           </index> bis zum 
           <date when="1898-05-01" xml:id="Bae_MF_2_3246">1. Mai</date> vorzulegen und ihn zu vertreten. Zugleich betonte er aber damals, daß er keine Garantie dafür übernehmen könne, daß das 
-          <orgName key="Reichsrat" ref="https://d-nb.info/gnd/35882-4" xml:id="Bae_MF_2_3247">Parlament</orgName>, wenn wieder arbeitsfähig, Aenderungen beschliessen könnte. Doch 
+          <orgName key="Reichsrat" ref="https://d-nb.info/gnd/35882-4" xml:id="Bae_MF_2_3247">Parlament</orgName>, wenn wieder arbeitsfähig, Aenderungen beschließen könnte. Doch 
           <app from="#Bae_TB_3_3593" type="equal" xml:id="Bae_MF_2_3248">
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3249">2. Unser erster Besuch in Budapest. Es war Sache der Courtoisie dass Thun mit den beiden Ressortministern bald nach seinem Amtsantritte nach Budapest ging um Fühlung mit der ungar. Regierung zu nehmen. Es geschah dies am 20. März. Thun erklärte sich bereit den Ausgleich bis zum 1. Mai vorzulegen u. ihn zu vertreten. Zugleich betonte er aber damals, dass er keine Garantie dafür übernehmen könne, dass das Parlament wenn wieder arbeitsfähig Aenderungen beschliessen könnte. Doch</rdg>
           </app>
@@ -4503,8 +4498,7 @@
           <note type="editorial" xml:id="Bae_MF_2_4359">Diese Seite ist leer.</note>
           <pb facs="#F_K-11_Bae_MF_2_166" n="182r" xml:id="Bae_MF_2_3274"/>innere. Nach den allgemeinen Erörterungen kamen einige Ressortfragen an die Reihe. 
           <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_MF_2_3275">Kaizl</persName> bereinigte einige Details mit 
-          <persName key="LukacsLaszlo" ref="https://d-nb.info/gnd/101976869X" xml:id="Bae_MF_2_3276">Lukacs</persName>
-          <choice xml:id="Bae_MF_2_3277">
+          <persName key="LukacsLaszlo" ref="https://d-nb.info/gnd/101976869X" xml:id="Bae_MF_2_3276">Lukacs</persName> <choice xml:id="Bae_MF_2_3277">
             <abbr xml:id="Bae_MF_2_3278">u.a.</abbr>
             <expan xml:id="Bae_MF_2_3279">unter anderem</expan>
           </choice> auch das Material betreffend, welches der 
@@ -4535,15 +4529,13 @@
           <anchor xml:id="Bae_MF_2_3294"/>Erfüllung zu dringen, ausdrücklich ausgeschlossen werde und daß keine Regierung es wagen könne, mit so einer Bestimmung vor ein Parlament zu treten. 
           <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_3295">Banffy</persName> lächelte bei diesen Ausführungen und meinte dann, er könne mir in diesem Punkte nicht widersprechen, er fände es allerdings natürlich, daß man so einen Standpunkt vor einem Parlamente nicht vertreten könne. Die Formulierungen aber, die ich nun vorlegte erklärte sowohl er als 
           <persName key="DanielErno" xml:id="Bae_MF_2_3296">Daniel</persName> als unannehmbar und als ich nochmals replizierte, griff auch 
-          <persName key="DaranyiIgnac" ref="https://d-nb.info/gnd/143948474" xml:id="Bae_MF_2_3297">Darany 
-            <del rendition="#s" xml:id="Bae_MF_2_3298">e</del>
-            <add place="across" xml:id="Bae_MF_2_3299">i</add>
-          </persName> in die Debatte ein und negierte ebenfalls. Die Herren waren nur so höflich, zu erklären, sie würden die Sache ihrem 
+          <persName key="DaranyiIgnac" ref="https://d-nb.info/gnd/143948474" xml:id="Bae_MF_2_3297">Darany<del rendition="#s" xml:id="Bae_MF_2_3298">e</del>
+            <add place="across" xml:id="Bae_MF_2_3299">i</add></persName> in die Debatte ein und negierte ebenfalls. Die Herren waren nur so höflich, zu erklären, sie würden die Sache ihrem 
           <orgName key="Ministerrat" ref="https://d-nb.info/gnd/4236755-4" xml:id="Bae_MF_2_3300">Ministerrate</orgName> vorlegen und ich erbat mir daher eine definitive schriftliche Antwort. Dieselbe erhielt ich wenige Tage darauf; sie lautete ablehnend und mir blieb nichts anderes 
           <pb facs="#F_K-11_Bae_MF_2_167" n="182v" xml:id="Bae_MF_2_4360"/>
           <note type="editorial" xml:id="Bae_MF_2_4361">Diese Seite ist leer.</note>
           <pb facs="#F_K-11_Bae_MF_2_168" n="183r" xml:id="Bae_MF_2_3301"/>übrig als die andere mögliche Eventualität zu ergreifen, nämlich den Lieferungspassus ganz wegzulassen, da ich die 
-          <persName key="GlanzHugo" ref="https://d-nb.info/gnd/1011357844" xml:id="Bae_MF_2_3302">Glanzische</persName> Formulirung selbstredend nicht annehmen konnte. So hatten wir, speziell ich, die erste Erfahrung in den 
+          <persName key="GlanzHugo" ref="https://d-nb.info/gnd/1011357844" xml:id="Bae_MF_2_3302">Glanzische</persName> Formulierung selbstredend nicht annehmen konnte. So hatten wir, speziell ich, die erste Erfahrung in den 
           <index xml:id="Bae_MF_2_3303">
             <term key="OesterreichUngarn" xml:id="Bae_MF_2_3304">Verhandlungen</term>
             <index xml:id="Bae_MF_2_3305">
@@ -4555,7 +4547,7 @@
           <app from="#Bae_TB_3_3682" type="equal" xml:id="Bae_MF_2_3309">
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3310">Erfüllung zu dringen, ausdrücklich ausgeschlossen werde u. dass keine Regierung es wagen könne mit so einer Bestimmung vor ein Parlament zu treten. Banffy lächelte bei diesen Ausführungen u. meinte dann, er könne mir in diesem Punkte nicht widersprechen, er fände es allerdings natürlich, dass man so einen Standpunkt vor einem Parlamente nicht vertreten könne. Die Formulierungen aber, die ich nun vorlegte () erklärte sowol er als Daniel als unannehmbar u. als ich nochmals replicirte, griff auch Daranyi in die Debatte ein u. negirte ebenfalls. Die Herren waren nur so höflich, zu erklären, sie würden die Sache ihrem Ministerrate vorlegen u. ich erbat mir daher eine definitive schriftliche Antwort. Dieselbe erhielt ich wenige Tage darauf; sie lautete ablehnend u. mir blieb nichts anderes übrig als die andere mögliche Eventualität zu ergreifen, nämlich den Lieferungspassus ganz wegzulassen, da ich die Glanzische Formulirung selbstredend nicht annehmen konnte. So hatten wir, speciel ich, die erste Erfahrung in den Verhandlungen mit Ungarn gemacht. Wir begegneten einer ruhigen, geradezu überlegenen Ablehnung. Der Ton war ja verbindlich, aber im Ganzen sehr zurückhaltend. Offenbar sondirten sie zunächst die Richtung unseres Cabinets sowie die Fähigkeiten u. die Methode jedes Einzelnen von uns. Thun trat nicht ungeschickt auf, kehrte aber zu viel den grossen Herren hervor, der die Politik spielend in der Hand habe. Schon damals</rdg>
           </app>
-          <anchor xml:id="Bae_MF_2_3311"/>wusste 
+          <anchor xml:id="Bae_MF_2_3311"/>wußte 
           <app from="#Bae_TB_3_3718" type="notEqual" xml:id="Bae_MF_2_3312">
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3313">merkte</rdg>
           </app>
@@ -4574,19 +4566,14 @@
           <persName key="AndrassyGyula1823" ref="https://d-nb.info/gnd/118502875" xml:id="Bae_MF_2_3323">Andrássy</persName>, 
           <persName key="TiszaKalman" ref="https://d-nb.info/gnd/117628093" xml:id="Bae_MF_2_3324">Tisza</persName>, 
           <persName key="WenckheimBela" ref="https://d-nb.info/gnd/1050528492" xml:id="Bae_MF_2_3325">Wenkheim</persName>, 
-          <persName key="SzlavyJozsef" ref="https://d-nb.info/gnd/105135367X" xml:id="Bae_MF_2_3326">
-            <del rendition="#s" xml:id="Bae_MF_2_3327">S</del>
-            <add place="across" xml:id="Bae_MF_2_3328">Sz</add>lávy 
-          </persName>, 
+          <persName key="SzlavyJozsef" ref="https://d-nb.info/gnd/105135367X" xml:id="Bae_MF_2_3326"><del rendition="#s" xml:id="Bae_MF_2_3327">S</del><add place="across" xml:id="Bae_MF_2_3328">Sz</add>lavy</persName>, 
           <persName key="BittoIstvan" ref="https://d-nb.info/gnd/1232507849" xml:id="Bae_MF_2_3329">Bittó</persName>, 
           <persName key="WekerleSandor" ref="https://d-nb.info/gnd/119128691" xml:id="Bae_MF_2_3330">Wekerle</persName>, 
-          <persName key="SzaparyGyula" ref="https://d-nb.info/gnd/1050990978" xml:id="Bae_MF_2_3331">Szápáry</persName> – das Entscheidende ist aber, daß 
+          <persName key="SzaparyGyula" ref="https://d-nb.info/gnd/1050990978" xml:id="Bae_MF_2_3331">Szapary</persName> – das Entscheidende ist aber, daß 
           <pb facs="#F_K-11_Bae_MF_2_169" n="183v" xml:id="Bae_MF_2_4362"/>
           <note type="editorial" xml:id="Bae_MF_2_4363">Diese Seite ist leer.</note>
           <pb facs="#F_K-11_Bae_MF_2_170" n="184r" xml:id="Bae_MF_2_3332"/> in dieser Reihe auch das Bild des 
-          <persName key="BatthyanyLajos" ref="https://d-nb.info/gnd/118850385" xml:id="Bae_MF_2_3333">Ministerpräsidenten Ba 
-            <add place="across" xml:id="Bae_MF_2_3334">t</add>thyány 
-          </persName>
+          <persName key="BatthyanyLajos" ref="https://d-nb.info/gnd/118850385" xml:id="Bae_MF_2_3333">Ministerpräsidenten Ba<add place="across" xml:id="Bae_MF_2_3334">t</add>thyany</persName>
           <app from="#Bae_TB_3_3721" type="equal" xml:id="Bae_MF_2_3335">
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3336">ich, dass dies bei den Ungarn nicht verfing. Sie setzten alle dem die geschlossene Macht einer Parteiregierung entgegen, sie beriefen sich stets auf die Verpflichtungen gegenüber ihrem Land u. ihrer Majorität und wenn nötig umgekehrt darauf, dass niemand anderer als sie die Majorität hinter sich habe. Mir machte es den Eindruck Männer vor mir zu haben, die gewohnt waren in den Verhandlungen mit Österreich Sieger zu bleiben; sie traten als beati possidentes mit Sicherheit auf. Die Ursachen ihres sicheren Auftretens liegen allerdings noch viel tiefer. Unsere Berathungen, jetzt u. in der Folge, fanden in den Räumen des Ministerpräsidiums statt in Ofen gegenüber der Burg. Aus den Zimmern ist eine herrliche Aussicht über die beiden Städte, den Lauf der Donau – ein grossartiges belebtes Bild des Wachstums, der Verschönerung, des Verkehrs der Hauptstadt. Das pulsirende Leben derselben blickt hier so zu sagen in die Fenster herein, die Minister zu steter Kraftanstrengung im Interesse des Vaterlandes aneifernd. In den Zimmern hängen die Portraits der gewesenen Ministerpräsidenten, Andrássy, Tisza, Wenckheim, Szlávy, Bittó, Wekerle, Szápáry – das Entscheidende ist aber, dass in dieser Reihe auch das Bild des Ministerpräsidenten Batthyány</rdg>
           </app>
@@ -4600,13 +4587,10 @@
             <add place="across" xml:id="Bae_MF_2_3343">1849</add>
           </date> für die ungarische Idee erschossen, Blutzeuge der Rechtskontinuität, welche das ungarische Volk, wenn es nötig war, auch 
           <hi rendition="#ul" xml:id="Bae_MF_2_3344">gegen</hi> den Willen der Dynastie und gegen ihre Heere behauptet hat. Dieses Bild spricht Geschichte. In dieser Kontinuität liegt die Kraft 
-          <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_MF_2_3345">Ungarns</placeName>, vor allem gegenüber der Krone. Mit Schreien, Majestätsbeleidigungen und radikalen Zeitungsartikeln erobert sich ein Volk seine Stellung nicht. Die Ueberzeugungen, die Tat 
-          <add place="across" xml:id="Bae_MF_2_3346">h</add>en und der Tod der Edelsten sind der ideale Kitt für die Erhaltung eines Volkes. Heute sind die Ungarn dynastisch, nur haben sie sich nicht der Dynastie unterworfen, sondern diese hat den spezifisch ungarischen Standpunkt anerkannt. Das ist das ganze Geheimniss der Stellung 
+          <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_MF_2_3345">Ungarns</placeName>, vor allem gegenüber der Krone. Mit Schreien, Majestätsbeleidigungen und radikalen Zeitungsartikeln erobert sich ein Volk seine Stellung nicht. Die Ueberzeugungen, die Tat<add place="across" xml:id="Bae_MF_2_3346">h</add>en und der Tod der Edelsten sind der ideale Kitt für die Erhaltung eines Volkes. Heute sind die Ungarn dynastisch, nur haben sie sich nicht der Dynastie unterworfen, sondern diese hat den spezifisch ungarischen Standpunkt anerkannt. Das ist das ganze Geheimnis der Stellung 
           <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_MF_2_3347">Ungarns</placeName>. So oft ich in 
           <placeName key="Budapest" ref="https://www.geonames.org/3054638/budapest.html" xml:id="Bae_MF_2_3348">Budapest</placeName> war, konnte ich mich beim Anblick des Bildes von 
-          <persName key="BatthyanyLajos" ref="https://d-nb.info/gnd/118850385" xml:id="Bae_MF_2_3349">Ba 
-            <add place="across" xml:id="Bae_MF_2_3350">t</add>thyány 
-          </persName> dieser Gedanken nicht erwehren. Die Haltung des 
+          <persName key="BatthyanyLajos" ref="https://d-nb.info/gnd/118850385" xml:id="Bae_MF_2_3349">Ba<add place="across" xml:id="Bae_MF_2_3350">t</add>thyany</persName> dieser Gedanken nicht erwehren. Die Haltung des 
           <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_MF_2_3351">Kaisers</persName> in der 
           <index xml:id="Bae_MF_2_3352">
             <term key="OesterreichUngarn" xml:id="Bae_MF_2_3353">Ausgleichsfrage</term>
@@ -4614,10 +4598,7 @@
               <term key="Ausgleich" xml:id="Bae_MF_2_3355"/>
             </index>
           </index>, die Haltung 
-          <persName key="GoluchowskiAgenor" ref="https://d-nb.info/gnd/1011172178" xml:id="Bae_MF_2_3356">Goluchowsk 
-            <del rendition="#s" xml:id="Bae_MF_2_3357">y</del>
-            <add place="across" xml:id="Bae_MF_2_3358">i</add>s 
-          </persName>, 
+          <persName key="GoluchowskiAgenor" ref="https://d-nb.info/gnd/1011172178" xml:id="Bae_MF_2_3356">Goluchowsk<del rendition="#s" xml:id="Bae_MF_2_3357">y</del><add place="across" xml:id="Bae_MF_2_3358">i</add>s</persName>, 
           <persName key="KallayBeni" ref="https://d-nb.info/gnd/119001993" xml:id="Bae_MF_2_3359">Kallays</persName> – alles erklärt sich 
           <app from="#Bae_TB_3_3754" type="equal" xml:id="Bae_MF_2_3360">
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3361">hängt, im Jahre 1849 für die ungarische Idee erschossen, Blutzeuge der Rechtscontinuität, welche das ungar. Volk, wenn es nötig war auch gegen den Willen der Dynastie u. gegen ihre Heere behauptet hat. Dieses Bild spricht Geschichte. In dieser Continuität liegt die Kraft Ungarns, vor Allem gegenüber der Krone. Mit Schreien, Majestätsbeleidigungen u. radicalen Zeitungsartikeln erobert sich ein Volk seine Stellung nicht. Die Ueberzeugung, die Thaten u. der Tod der Edelsten sind der ideale Kitt für die Erhaltung eines Volkes. Heute sind die Ungarn dynastisch, nur haben sie sich nicht der Dynastie unterworfen, sondern diese hat den spezifisch ungarischen Standpunkt anerkannt. Das ist das ganze Geheimniss der Stellung Ungarns. So oft ich in Budapest war, konnte ich mich beim Anblick des Bildes von Batthyány dieser Gedanken nicht erwehren. Die Haltung des Kaisers in der Ausgleichsfrage, die Haltung Goluchowski's, Kállay's – alles erklärt sich</rdg>
@@ -4646,7 +4627,7 @@
           </app>
           <anchor xml:id="Bae_MF_2_6491"/>wie dieselbe politisch zur Geltung zu bringen 
           <app from="#Bae_TB_3_5680" type="equal" xml:id="Bae_MF_2_3376">
-            <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3377">wie dieselbe politisch zur Geltung zu bringen </rdg>
+            <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3377">wie dieselbe politisch zur Geltung zu bringen</rdg>
           </app>
           <anchor xml:id="Bae_MF_2_3379"/>wäre. 
           <app from="#Bae_TB_3_3804" type="notEqual" xml:id="Bae_MF_2_3380">
@@ -4671,7 +4652,7 @@
             <index xml:id="Bae_MF_2_3393">
               <term key="Zollbuendnis" xml:id="Bae_MF_2_3394"/>
             </index>
-          </index> mit allen Adnexen, sondern vor Allem auf die Entstehungsgeschichte, den Hergang bei den Verhandlungen, die markanten Aeusserungen der Ungarn, um aus den in der Vergangenheit liegenden Daten Schlüsse für die Zukunft zu gewinnen. 
+          </index> mit allen Adnexen, sondern vor allem auf die Entstehungsgeschichte, den Hergang bei den Verhandlungen, die markanten Aeusserungen der Ungarn, um aus den in der Vergangenheit liegenden Daten Schlüsse für die Zukunft zu gewinnen. 
           <persName key="StibralFranz" ref="https://d-nb.info/gnd/1036573850" xml:id="Bae_MF_2_3395">Stibral</persName> war mir sehr behilflich. Auch 
           <persName key="KoerberErnest" ref="https://d-nb.info/gnd/118713434" xml:id="Bae_MF_2_3396">Körber</persName> ließ ich einmal zu mir bitten und er gab mir ausserordentlich wertvolle Winke. Ich studierte alle Vorakten und ließ mir insbesondere den zwischen den österreichischen und ungarischen Ministerpräsidenten gewechselten Noten 
           <app from="#Bae_TB_3_3808" type="equal" xml:id="Bae_MF_2_3397">
@@ -4697,7 +4678,7 @@
           </app>
           <anchor xml:id="Bae_MF_2_3413"/>bezüglich der Erneuerung des Zoll- und Handelsbündnisses fordert die ungarische Regierung in Oesterreich "vollkräftige Gesetze", widrigenfalls das Selbstbestimmungsrecht Ungarns Platz greift; ein in 
           <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_MF_2_3414">Oesterreich</placeName> auf Grund des Notparagraphen beruhendes Zoll- und Handelsbündnis könne Ungarn nicht eingehen; ebenso wenig könnte es einem Provisorium zustimmen, ausser in dem einzigen Fall als das Zoll- und Handelbündnis in aussichtsreicher parlamentarischer Verhandlung in 
-          <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_MF_2_3415">Oesterreich</placeName> stände und nur ein weiterer Zeitaufwand noch nötig wäre. Damit war der österreichischen Regierung die Schling um den Hals gelegt. 
+          <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_MF_2_3415">Oesterreich</placeName> stände und nur ein weiterer Zeitaufwand noch nötig wäre. Damit war der österreichischen Regierung die Schlinge um den Hals gelegt. 
           <app from="#Bae_TB_3_3862" type="notEqual" xml:id="Bae_MF_2_3416">
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3417">eine Vereinbarung mit Österreich, d.h. ein förmliches Bündniss kann nur stattfinden, wenn der Ausgleich in Österreich parlamentarisch "durch vollkräftige Gesetze" zu Stande kommt – die Anwendung des §14 auf den Ausgleich als Vereinbarung ist ungarischerseits ausgeschlossen – ein Provisorium in der Weise wie es am 1.1.98 verfügt wurde ist ausgeschlossen, nur von einem parlamentarischen Provisorium kann die Rede sein, wenn der Ausgleich in Verhandlung steht.</rdg>
           </app>
@@ -4726,7 +4707,7 @@
             <index xml:id="Bae_MF_2_3433">
               <term key="Obstruktion" xml:id="Bae_MF_2_3434"/>
             </index>
-          </index> zu beseitigen, das heißt eine Wendung in der inneren Politik herbeizuführen. Ich hatte demnach eine doppelte Aufgabe und zwar zunächst dem Ministerium diese Konstellation vollkommen klar zu machen und andererseits, mich zu vergewissern, daß die Ungarn ihren Standpunkt nicht verlassen. Nicht ein Ausweg aus der Krise, wohl aber eine Vertagung der Entscheidung wäre es gewesen, wenn die Ungarn abweichend von ihrer Note ein 
+          </index> zu beseitigen, das heißt eine Wendung in der inneren Politik herbeizuführen. Ich hatte demnach eine doppelte Aufgabe und zwar zunächst dem Ministerium diese Konstellation vollkommen klar zu machen und anderseits, mich zu vergewissern, daß die Ungarn ihren Standpunkt nicht verlassen. Nicht ein Ausweg aus der Krise, wohl aber eine Vertagung der Entscheidung wäre es gewesen, wenn die Ungarn abweichend von ihrer Note ein 
           <hi rendition="#ul" xml:id="Bae_MF_2_3435">nicht</hi>parlamentarisches Provisorium in irgend einer Form bewilligt hätten. Mit dieser Möglichkeit mußte ich damals auch noch stark rechnen, da die Jubiläumspolitik noch in voller Blüte stand, 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_MF_2_3436">Thun</persName> mit beiden Händen nach dem Provisorium gegriffen hätte, um das Jubiläumsjahr zu retten und schließlich durch die Vertagung der Lösung die Sache zwar gewiß nicht besser würde, ein glücklicher Ausgang aber immer noch denkbar war. Mir lag also daran, das Ministerium zu bewegen nochmals und zwar viel eingehender alle Modalitäten, besonders auch jene, daß bei uns parlamentarisch nichts zustande kommen würde, erwägend, mit 
           <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_MF_2_3437">Ungarn</placeName> in einen Meinungsaustausch zu treten. Mehrmals urgierte ich im 
@@ -4765,11 +4746,11 @@
           <app from="#Bae_TB_3_3957" type="notEqual" xml:id="Bae_MF_2_3462">
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3463">darauf</rdg>
           </app>
-          <anchor xml:id="Bae_MF_2_3464"/>vorbereitet. Ich versuchte meinen Kollegen ein vollständiges Bild der Situation zu entwerfen. Zum ersten Mal warscheinlich in dem 
+          <anchor xml:id="Bae_MF_2_3464"/>vorbereitet. Ich versuchte, meinen Kollegen ein vollständiges Bild der Situation zu entwerfen. Zum ersten Mal wahrscheinlich in dem 
           <pb facs="#F_K-11_Bae_MF_2_175" n="186v" xml:id="Bae_MF_2_4368"/>
           <note type="editorial" xml:id="Bae_MF_2_4369">Diese Seite ist leer.</note>
           <pb facs="#F_K-11_Bae_MF_2_176" n="187r" xml:id="Bae_MF_2_3465"/>
-          <orgName key="Ministerrat" ref="https://d-nb.info/gnd/4236755-4" xml:id="Bae_MF_2_3466">österreichischen Ministerrate</orgName> dürfte die wirtschaftliche Trennung der beiden Reichshälften mit allen ihren Folgerungen im Detail erörtert worden sein. Ich erörterte die Trennung in ihrer Wirkung auf die Handelsverträge, auf die Unmöglichkeit gemeinsame Verträge zu schliessen, auf die große Gefahr von Separatverträgen. Durch Beispiele machte ich es meinen verehrten Kollegen anschaulich, daß wir naturgemäß immer auf ungarische Naturprodukte angewiesen sein werden, während fremde 
+          <orgName key="Ministerrat" ref="https://d-nb.info/gnd/4236755-4" xml:id="Bae_MF_2_3466">österreichischen Ministerrate</orgName> dürfte wohl die wirtschaftliche Trennung der beiden Reichshälften mit allen ihren Folgerungen im Detail erörtert worden sein. Ich erörterte die Trennung in ihrer Wirkung auf die Handelsverträge, auf die Unmöglichkeit gemeinsame Verträge zu schließen, auf die große Gefahr von Separatverträgen. Durch Beispiele machte ich es meinen verehrten Kollegen anschaulich, daß wir naturgemäß immer auf ungarische Naturprodukte angewiesen sein werden, während fremde 
           <index xml:id="Bae_MF_2_3467">
             <term key="Industrie" xml:id="Bae_MF_2_3468">Industrieprodukte</term>
           </index> uns auf dem ungarischen Markte leicht Konkurrenz machen können. Daß nach einer Trennung die Großmachtstellung der Monarchie verloren sei wurde ebenso rasch begriffen als später öfter wiederholt, daß zwei Mittelstaaten zusammen keinen Großstaat ausmachen. Ich bezeichnete die geographische Konfiguration 
@@ -4789,13 +4770,12 @@
             </index>
           </index> eingeklemmt zu werden. Es sei daher vor allem notwendig durch sofortige nochmalige Fühlungsnahme mit 
           <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_MF_2_3480">Ungarn</placeName> festzustellen, ob dieses auf seinen Standpunkt verharre und nicht doch vielleicht die nochmalige Verlängerung des am 
-          <date when="1898-01-01" xml:id="Bae_MF_2_3481">1.1.1898</date> etablierten Zustandes zu erreichen wäre. Wenn nicht, lenkte ich natürlich die Aufmerksamkeit meiner Kollegen auf die innere Krise, plaidierte damals – um den Eindruck meiner wirtschaftlichen Auseinandersetzungen nicht zu schwächen – nicht direkt für die Aufhebung der 
+          <date when="1898-01-01" xml:id="Bae_MF_2_3481">1.I.1898</date> etablierten Zustandes zu erreichen wäre. Wenn nicht, lenkte ich natürlich die Aufmerksamkeit meiner Kollegen auf die innere Krise, plaidierte damals – um den Eindruck meiner wirtschaftlichen Auseinandersetzungen nicht zu schwächen – nicht direkt für die Aufhebung der 
           <index xml:id="Bae_MF_2_3482">
             <term key="Reichsrat" xml:id="Bae_MF_2_3483">Sprachenver- 
               <pb facs="#F_K-11_Bae_MF_2_177" n="187v" xml:id="Bae_MF_2_4370"/>
               <note type="editorial" xml:id="Bae_MF_2_4371">Diese Seite ist leer.</note>
-              <pb facs="#F_K-11_Bae_MF_2_178" n="188r" xml:id="Bae_MF_2_3484"/>ordnungen 
-            </term>
+              <pb facs="#F_K-11_Bae_MF_2_178" n="188r" xml:id="Bae_MF_2_3484"/>ordnungen</term>
             <index xml:id="Bae_MF_2_3485">
               <term key="SprachenverordnungenBadeni" xml:id="Bae_MF_2_3486"/>
             </index>
@@ -4808,9 +4788,7 @@
           </index> beseitigt und mit allen Mitteln ein parlamentarisches Provisorium anzustreben sei. 
         </p>
         <p xml:id="Bae_MF_2_3491">In der Diskussion glaubte 
-          <persName key="BylandtRheidtArthur" ref="https://d-nb.info/gnd/1049718305" xml:id="Bae_MF_2_3492">Bylan 
-            <add place="across" xml:id="Bae_MF_2_3493">d</add>t 
-          </persName> nicht, daß 
+          <persName key="BylandtRheidtArthur" ref="https://d-nb.info/gnd/1049718305" xml:id="Bae_MF_2_3492">Bylan<add place="across" xml:id="Bae_MF_2_3493">d</add>t</persName> nicht, daß 
           <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_MF_2_3494">Ungarn</placeName> von dem in der Note eingenommenen Standpunkt abweichen werde und war überzeugt, daß 
           <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_3495">Banffy</persName> nur ein parlamentarisches Provisorium bewilligen werde. 
           <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_MF_2_3496">Kaizl</persName> erklärte sich mit mir ganz einverstanden, daß die Trennung eine Katastrophe wäre. Er bemerkte mit Recht, daß wir faktisch gegen 
@@ -4862,7 +4840,7 @@
           </app>
           <anchor xml:id="Bae_MF_2_3534"/>in Aussicht gestellt, alles andere abgelehnt, insbesondere jede Anwendung des 
           <index xml:id="Bae_MF_2_3535">
-            <term key="KaiserlichesNotverordnungsrecht" xml:id="Bae_MF_2_3536">§14</term>
+            <term key="KaiserlichesNotverordnungsrecht" xml:id="Bae_MF_2_3536">§ 14</term>
             <index xml:id="Bae_MF_2_3537">
               <term key="Paragraph14" xml:id="Bae_MF_2_3538"/>
             </index>
@@ -4872,7 +4850,7 @@
             <index xml:id="Bae_MF_2_3541">
               <term key="Ausgleich" xml:id="Bae_MF_2_3542"/>
             </index>
-          </index>. Damit hatte ich einerseits den gewünschten festen Boden für meine weitern Pläne. Andrerseits war aber gerade in diesen Tagen die Regierungspolitik so unglücklich, daß mein Ziel: Entgegenkommen gegen die Deutschen aus den ungarischen Verlegenheiten zu schöpfen - ganz in den Hintergrund trat. In demselben 
+          </index>. Damit hatte ich einerseits den gewünschten festen Boden für meine weitern Pläne. Anderseits war aber gerade in diesen Tagen die Regierungspolitik so unglücklich, daß mein Ziel: Entgegenkommen gegen die Deutschen aus den ungarischen Verlegenheiten zu schöpfen – ganz in den Hintergrund trat. In demselben 
           <orgName key="Ministerrat" ref="https://d-nb.info/gnd/4236755-4" xml:id="Bae_MF_2_3543">Ministerrat</orgName>, am 
           <date when="1898-05-27" xml:id="Bae_MF_2_3544">27. Mai</date>, in welchem über unsere 
           <placeName key="Budapest" ref="https://www.geonames.org/3054638/budapest.html" xml:id="Bae_MF_2_3545">Budapester</placeName> Mission referiert wurde, wurde die Auflösung des 
@@ -4891,13 +4869,11 @@
           <note type="editorial" xml:id="Bae_MF_2_4375">Diese Seite ist leer.</note>
           <pb facs="#F_K-11_Bae_MF_2_182" n="190r" xml:id="Bae_MF_2_3556"/> es in Abrede stellt, aber es vielleicht doch nur nicht im Bewußtsein hat, es aus ungarischer Quelle geschöpft zu haben. 
         </p>
-        <p xml:id="Bae_MF_2_3557">In diesen Tagen hatte ich eine längere Besprechung mit 
-          <app from="#Bae_TB_3_4096" type="equal" xml:id="Bae_MF_2_3558">
+        <p xml:id="Bae_MF_2_3557">In diesen Tagen hatte ich eine längere Besprechung mit <app from="#Bae_TB_3_4096" type="equal" xml:id="Bae_MF_2_3558">
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3559">in Aussicht gestellt, alles andere abgelehnt, insbesondere jede Anwendung des §14 auf den definitiven o. provisorischen Abschluss des Ausgleiches. Damit hatte ich einerseits den gewünschten festen Boden für meine weitern Pläne. Andrerseits war aber gerade in diesen Tagen die Regierungspolitik so unglücklich, dass mein Ziel: Entgegenkommen gegen die Deutschen aus den ungarischen Verlegenheiten zu schöpfen - ganz in den Hintergrund trat. In demselben MinisterRath, am 27. Mai, in welchem über unsere Budapester Mission referiert wurde, wurde die Auflösung des Grazer Gemeinderates beschlossen trotz meines Hinweises, dass jetzt doch nicht der Moment sei, sich mit den Deutschen ganz zu überwerfen. Aber wie ich schon erzählt habe, folgte Thun in der Grazer Sache den leider ganz missleiteten Intentionen der Krone. Nach seiner Rückkehr von Budapest in jenen Maitagen musste er mehr als je aus der Situation die Überzeugung schöpfen, es sei mit den Deutschen um jeden Preis, der die Slaven nicht ganz wild machen würde, Frieden zu schließen. Dazu hätte es positiver Taten bedurft, stattdessen erweiterte er aber die zwischen ihm u. den Deutschen bestehende Kluft durch eine Haltung in der Grazer Frage, die ich bereits in ihren Details u. Motiven gekennzeichnet habe. Aber es sollte nicht lange dauern, so würde auch die eine bisher sichere Voraussetzung meiner politischen Aktion wankend. Ich habe hier eine merkwürdige Coincidenz der Gedanken zu verzeichnen, welche vielleicht auf die Beziehungen Chlumetzky's zu den ungarischen Staatsmännern zurückzuführen ist, obwohl Chlumetzky es in Abrede stellt, aber es vielleicht doch nur nicht im Bewusstsein hat, es aus ungar. Quelle geschöpft zu haben. In diesen Tagen hatte ich eine längere Besprechung mit</rdg>
           </app>
           <anchor xml:id="Bae_MF_2_3560"/>
-          <persName key="ChlumeckyJohann" ref="https://d-nb.info/gnd/116505907" xml:id="Bae_MF_2_3561">Chlumetzky</persName>
-          <app from="#Bae_TB_3_4137" type="notEqual" xml:id="Bae_MF_2_3562">
+          <persName key="ChlumeckyJohann" ref="https://d-nb.info/gnd/116505907" xml:id="Bae_MF_2_3561">Chlumetzky</persName> <app from="#Bae_TB_3_4137" type="notEqual" xml:id="Bae_MF_2_3562">
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3563">dem ehemaligen Präsidenten des Abgeordnetenhauses</rdg>
           </app>
           <anchor xml:id="Bae_MF_2_3564"/>über die ungarischen Verhältnisse. Als wir das Dilemma besprachen, in welches die Regierung durch 
@@ -4915,17 +4891,15 @@
             <index xml:id="Bae_MF_2_3574">
               <term key="Obstruktion" xml:id="Bae_MF_2_3575"/>
             </index>
-          </index> geraten sei, sagte er: es gibt einen einzigen Ausweg und entwickelte dann folgende Idee 
-          <app from="#Bae_TB_3_4147" type="equal" xml:id="Bae_MF_2_3576">
+          </index> geraten sei, sagte er: es gibt einen einzigen Ausweg und entwickelte dann folgende Idee<app from="#Bae_TB_3_4147" type="equal" xml:id="Bae_MF_2_3576">
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3577">Ungarns und der Obstruktion gerathen sei, sagte er: es gibt einen einzigen Ausweg und entwickelte dann folgende Idee</rdg>
           </app>
           <anchor xml:id="Bae_MF_2_3578"/>, die er offenbar mit 
-          <persName key="SzellKalman" ref="https://d-nb.info/gnd/1084341417" xml:id="Bae_MF_2_3579">Szell</persName> ausgekocht hatte 
-          <app from="#Bae_TB_3_4162" type="missing" xml:id="Bae_MF_2_3580">
+          <persName key="SzellKalman" ref="https://d-nb.info/gnd/1084341417" xml:id="Bae_MF_2_3579">Szell</persName> ausgekocht hatte<app from="#Bae_TB_3_4162" type="missing" xml:id="Bae_MF_2_3580">
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3581"/>
           </app>
           <anchor xml:id="Bae_MF_2_3582"/>. Die Ungarn legen einen Gesetzentwurf vor des Inhalts, daß mit 
-          <date when="1899-01-01" xml:id="Bae_MF_2_3583">1.1.1899</date> das 
+          <date when="1899-01-01" xml:id="Bae_MF_2_3583">1.I.1899</date> das 
           <index xml:id="Bae_MF_2_3584">
             <term key="OesterreichUngarn" xml:id="Bae_MF_2_3585">Zoll- und Handelsbündnis</term>
             <index xml:id="Bae_MF_2_3586">
@@ -4954,15 +4928,14 @@
             <index xml:id="Bae_MF_2_3603">
               <term key="Zollbuendnis" xml:id="Bae_MF_2_3604"/>
             </index>
-          </index>
-          <choice xml:id="Bae_MF_2_3605">
+          </index> <choice xml:id="Bae_MF_2_3605">
             <abbr xml:id="Bae_MF_2_3606">u.zw.</abbr>
             <expan xml:id="Bae_MF_2_3607">und zwar</expan>
           </choice> unter der Voraussetzung der vollen Reziprozität geordnet werden! In 
           <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_MF_2_3608">Oesterreich</placeName> kann dann, da es sich nicht mehr um den Abschluß eines Bündnisses mit 
           <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_MF_2_3609">Ungarn</placeName> handelt, sondern ebenfalls nur um selbständige Gesetze, welche nur die Reziprozitätsclausel haben müssen, nötigenfalls auch der 
           <index xml:id="Bae_MF_2_3610">
-            <term key="KaiserlichesNotverordnungsrecht" xml:id="Bae_MF_2_3611">§14</term>
+            <term key="KaiserlichesNotverordnungsrecht" xml:id="Bae_MF_2_3611">§ 14</term>
             <index xml:id="Bae_MF_2_3612">
               <term key="Paragraph14" xml:id="Bae_MF_2_3613"/>
             </index>
@@ -4970,29 +4943,22 @@
         </p>
         <p xml:id="Bae_MF_2_3614">Kurze Zeit darauf am 
           <date when="1898-06-17" xml:id="Bae_MF_2_3615">17. Juni</date> hielt 
-          <persName key="LukacsLaszlo" ref="https://d-nb.info/gnd/101976869X" xml:id="Bae_MF_2_3616">Lukac 
-            <del rendition="#s" xml:id="Bae_MF_2_3617">z</del>
-            <add place="across" xml:id="Bae_MF_2_3618">s</add>
-          </persName> bei der Verhandlung über das Spirituskontingent und die Zuckerprämien eine bemerkenswerte Rede, die in 
+          <persName key="LukacsLaszlo" ref="https://d-nb.info/gnd/101976869X" xml:id="Bae_MF_2_3616">Lukac<del rendition="#s" xml:id="Bae_MF_2_3617">z</del><add place="across" xml:id="Bae_MF_2_3618">s</add></persName> bei der Verhandlung über das Spirituskontingent und die Zuckerprämien eine bemerkenswerte Rede, die in 
           <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_MF_2_3619">Oesterreich</placeName> vielfach mißverstanden wurde, im Kern aber nicht nur denselben Gedanken enthielt wie die 
-          <persName key="ChlumeckyJohann" ref="https://d-nb.info/gnd/116505907" xml:id="Bae_MF_2_3620">Chlumecky'sche</persName> Idee, sondern den Schatten vorauswerfend, nichts anderes enthielt als 
+          <persName key="ChlumeckyJohann" ref="https://d-nb.info/gnd/116505907" xml:id="Bae_MF_2_3620">Chlumetzky'sche</persName> Idee, sondern den Schatten vorauswerfend, nichts anderes enthielt als 
           <pb facs="#F_K-11_Bae_MF_2_183" n="190v" xml:id="Bae_MF_2_4376"/>
           <note type="editorial" xml:id="Bae_MF_2_4377">Diese Seite ist leer.</note>
-          <pb facs="#F_K-11_Bae_MF_2_184" n="191r" xml:id="Bae_MF_2_3621"/>den Ausweg 
-          <add place="across" xml:id="Bae_MF_2_3622">,</add> den 
+          <pb facs="#F_K-11_Bae_MF_2_184" n="191r" xml:id="Bae_MF_2_3621"/>den Ausweg<add place="across" xml:id="Bae_MF_2_3622">,</add> den 
           <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_3623">Banffy</persName> dem Kabinett 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_MF_2_3624">Thun</persName> in den 
           <placeName key="BadIschl" ref="https://www.geonames.org/2782052/bad-ischl.html" xml:id="Bae_MF_2_3625">Ischl</placeName>- 
           <placeName key="Budapest" ref="https://www.geonames.org/3054638/budapest.html" xml:id="Bae_MF_2_3626">Budapest</placeName>- 
           <placeName key="Wien" ref="https://www.geonames.org/2761369/vienna.html" xml:id="Bae_MF_2_3627">Wiener</placeName>-Konferenzen im August aufnötigte. In 
           <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_MF_2_3628">Oesterreich</placeName> wurde die Rede 
-          <persName key="LukacsLaszlo" ref="https://d-nb.info/gnd/101976869X" xml:id="Bae_MF_2_3629">Lukac 
-            <del rendition="#s" xml:id="Bae_MF_2_3630">z</del>
-            <add place="across" xml:id="Bae_MF_2_3631">s</add>
-          </persName> vielfach so gedeutet, als habe sich 
+          <persName key="LukacsLaszlo" ref="https://d-nb.info/gnd/101976869X" xml:id="Bae_MF_2_3629">Lukac<del rendition="#s" xml:id="Bae_MF_2_3630">z</del><add place="across" xml:id="Bae_MF_2_3631">s</add></persName> vielfach so gedeutet, als habe sich 
           <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_MF_2_3632">Ungarn</placeName> bereit erklärt, den 
           <index xml:id="Bae_MF_2_3633">
-            <term key="KaiserlichesNotverordnungsrecht" xml:id="Bae_MF_2_3634">§14</term>
+            <term key="KaiserlichesNotverordnungsrecht" xml:id="Bae_MF_2_3634">§ 14</term>
             <index xml:id="Bae_MF_2_3635">
               <term key="Paragraph14" xml:id="Bae_MF_2_3636"/>
             </index>
@@ -5001,15 +4967,12 @@
           <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_MF_2_3638">Ungarn</placeName> zu erringen oder die "freie Hand" bezüglich der Trennung vorzubereiten. 
         </p>
         <p xml:id="Bae_MF_2_3639">
-          <persName key="LukacsLaszlo" ref="https://d-nb.info/gnd/101976869X" xml:id="Bae_MF_2_3640">Lukac 
-            <del rendition="#s" xml:id="Bae_MF_2_3641">z</del>
-            <add place="across" xml:id="Bae_MF_2_3642">s</add>
-          </persName> sagte mit Beziehung auf das in Verhandlung stehende Gesetz: "einen vertragsmäßigen Charakter hat diese Vorlage ebensowenig, wie der G.A.I: 1898. Da also dieses Gesetz 
+          <persName key="LukacsLaszlo" ref="https://d-nb.info/gnd/101976869X" xml:id="Bae_MF_2_3640">Lukac<del rendition="#s" xml:id="Bae_MF_2_3641">z</del><add place="across" xml:id="Bae_MF_2_3642">s</add></persName> sagte mit Beziehung auf das in Verhandlung stehende Gesetz: "einen vertragsmäßigen Charakter hat diese Vorlage ebensowenig, wie der G.A.I: 1898. Da also dieses Gesetz 
           <hi rendition="#ul" xml:id="Bae_MF_2_3643">nicht</hi> auf vertragsmäßiger Basis zustande kommt, ist es für 
           <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_MF_2_3644">Ungarn</placeName> gleichgültig, ob in 
           <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_MF_2_3645">Oesterreich</placeName> das entsprechende Gesetz auf parlamentarischem Wege oder auf Grund des 
           <index xml:id="Bae_MF_2_3646">
-            <term key="KaiserlichesNotverordnungsrecht" xml:id="Bae_MF_2_3647">§14</term>
+            <term key="KaiserlichesNotverordnungsrecht" xml:id="Bae_MF_2_3647">§ 14</term>
             <index xml:id="Bae_MF_2_3648">
               <term key="Paragraph14" xml:id="Bae_MF_2_3649"/>
             </index>
@@ -5075,14 +5038,12 @@
               <term key="Zolltarif" xml:id="Bae_MF_2_3696"/>
             </index>
           </index> in 
-          <placeName key="Budapest" ref="https://www.geonames.org/3054638/budapest.html" xml:id="Bae_MF_2_3697">Budapest</placeName> und die Enquète darüber. Diesen Entwur 
-          <del rendition="#s" xml:id="Bae_MF_2_3698">d</del>
-          <add place="across" xml:id="Bae_MF_2_3699">f</add> hatte ich im 
+          <placeName key="Budapest" ref="https://www.geonames.org/3054638/budapest.html" xml:id="Bae_MF_2_3697">Budapest</placeName> und die Enquète darüber. Diesen Entwur<del rendition="#s" xml:id="Bae_MF_2_3698">d</del><add place="across" xml:id="Bae_MF_2_3699">f</add> hatte ich im 
           <orgName key="Handelsministerium" ref="https://d-nb.info/gnd/7648853-6" xml:id="Bae_MF_2_3700">Handelsministerium</orgName> auf eine seltsame Weise zu Gesicht bekommen. Die 
           <orgName key="NeueFreiePresse" ref="https://d-nb.info/gnd/7640546-1" xml:id="Bae_MF_2_3701">Neue Freie Presse</orgName> brachte bekanntlich Auszüge, die großes Aufsehen erregten, ich fahndete sofort nach dem Original, um es studieren zu lassen – da bot die Redaktion des genannten 
           <orgName key="NeueFreiePresse" ref="https://d-nb.info/gnd/7640546-1" xml:id="Bae_MF_2_3702">Blattes</orgName> meinem Referenten 
           <persName key="RoesslerMauriz" ref="https://d-nb.info/gnd/1028553323" xml:id="Bae_MF_2_3703">Rössler</persName> ein Exemplar an, "da es ihn vielleicht interessieren würde, Einsicht zu nehmen" –! Auf offiziellem Wege war von den Ungarn nichts zu erhalten; sie erklärten die Publikation als Indiskretion! Das Resultat der Studien meines Departements in dem Exemplar, das wir der Güte der 
-          <orgName key="NeueFreiePresse" ref="https://d-nb.info/gnd/7640546-1" xml:id="Bae_MF_2_3704">Neuen freien Presse"</orgName> verdankten, teilte ich nun im 
+          <orgName key="NeueFreiePresse" ref="https://d-nb.info/gnd/7640546-1" xml:id="Bae_MF_2_3704">Neuen freien Presse</orgName> verdankten, teilte ich nun im 
           <orgName key="Ministerrat" ref="https://d-nb.info/gnd/4236755-4" xml:id="Bae_MF_2_3705">Ministerrate</orgName> mit, ohne jedoch 
           <pb facs="#F_K-11_Bae_MF_2_189" n="193v" xml:id="Bae_MF_2_4382"/>
           <note type="editorial" xml:id="Bae_MF_2_4383">Diese Seite ist leer.</note>
@@ -5120,8 +5081,7 @@
                 <term key="Schließung" xml:id="Bae_MF_2_3729"/>
               </index>
             </index> am 
-            <date when="1898-07-24" xml:id="Bae_MF_2_3730">24. Juli</date> und ihre Folgen. 
-          </hi> Man könnte ein Kapitel schreiben über "das Unnütze in der Politik". Es ist immer auch das Schädliche. Was unmotiviert ist, was in seinen Folgen nicht übersehen werden kann, soll in der Politik nicht gemacht werden, der Satz "superflua non nocent" ist in der Politik grundfalsch. Die 
+            <date when="1898-07-24" xml:id="Bae_MF_2_3730">24. Juli</date> und ihre Folgen.</hi> Man könnte ein Kapitel schreiben über "das Unnütze in der Politik". Es ist immer auch das Schädliche. Was unmotiviert ist, was in seinen Folgen nicht übersehen werden kann, soll in der Politik nicht gemacht werden, der Satz "superflua non nocent" ist in der Politik grundfalsch. Die 
           <index xml:id="Bae_MF_2_3731">
             <term key="Reichsrat" xml:id="Bae_MF_2_3732">Schließung des 
               <orgName key="Reichsrat" ref="https://d-nb.info/gnd/35882-4" xml:id="Bae_MF_2_3733">Reichsrates</orgName>
@@ -5180,7 +5140,7 @@
           <app from="#Bae_TB_3_4528" type="notEqual" xml:id="Bae_MF_2_3769">
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3770">trug in seinem</rdg>
           </app>
-          <anchor xml:id="Bae_MF_2_3771"/>Kopf nichts als unklare Staatsstreichpläne, zurückgehalten durch die Rücksicht auf das Jubiläumsjahr - aber keine Spur eines Planes aus der Situation herauszukommen, unzugänglich der Idee durch eine wirkliche schwunghafte wohlvorbereitete Initiative einen 
+          <anchor xml:id="Bae_MF_2_3771"/>Kopf nichts als unklare Staatsstreichpläne, zurückgehalten durch die Rücksicht auf das Jubiläumsjahr – aber keine Spur eines Planes aus der Situation herauszukommen, unzugänglich der Idee durch eine wirkliche schwunghafte wohlvorbereitete Initiative einen 
           <app from="#Bae_TB_3_4531" type="equal" xml:id="Bae_MF_2_3772">
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3773">Kopf nichts als unklare Staatsstreichpläne, zurückgehalten durch die Rücksicht auf das Jubiläumsjahr - aber keine Spur eines Planes aus der Situation herauszukommen, unzugänglich der Idee durch eine wirkliche schwunghafte wohlvorbereitete Initiative einen</rdg>
           </app>
@@ -5244,7 +5204,7 @@
           <date when="1898-08-05" xml:id="Bae_MF_2_3816">5. August</date> erhielt ich in 
           <placeName key="Goerz" ref="https://www.geonames.org/3175986/gorizia.html" xml:id="Bae_MF_2_3817">Görz</placeName> Nachricht von neuen Verhandlungen mit den Ungarn und fuhr sofort nach 
           <placeName key="Wien" ref="https://www.geonames.org/2761369/vienna.html" xml:id="Bae_MF_2_3818">Wien</placeName>, wo ich am 
-          <date when="1898-08-06" xml:id="Bae_MF_2_3819">6.</date> früh ankam. Ich ging sofort zu 
+          <date when="1898-08-06" xml:id="Bae_MF_2_3819">6.</date> Früh ankam. Ich ging sofort zu 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_MF_2_3820">Thun</persName> und fand dort bereits ausser 
           <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_MF_2_3821">Kaizl</persName>, 
           <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_3822">Banffy</persName> und 
@@ -5265,10 +5225,7 @@
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3834"/>
           </app>
           <anchor xml:id="Bae_MF_2_3835"/>auf das hinausliefen was 
-          <persName key="LukacsLaszlo" ref="https://d-nb.info/gnd/101976869X" xml:id="Bae_MF_2_3836">Lukac 
-            <del rendition="#s" xml:id="Bae_MF_2_3837">s</del>
-            <add place="across" xml:id="Bae_MF_2_3838">z</add>
-          </persName> in seiner oben erwähnten Rede bereits signalisirt hatte. 
+          <persName key="LukacsLaszlo" ref="https://d-nb.info/gnd/101976869X" xml:id="Bae_MF_2_3836">Lukac<del rendition="#s" xml:id="Bae_MF_2_3837">s</del><add place="across" xml:id="Bae_MF_2_3838">z</add></persName> in seiner oben erwähnten Rede bereits signalisiert hatte. 
           <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_3839">Banffy</persName> meinte, es sei nötig die Gemeinsamkeit "auf einem Umwege" zu erhalten, und schlug vor, die Materie des bisherigen 
           <index xml:id="Bae_MF_2_3840">
             <term key="OesterreichUngarn" xml:id="Bae_MF_2_3841">Zoll- und Handelsbündnisses</term>
@@ -5280,12 +5237,11 @@
           <date when="1903" xml:id="Bae_MF_2_3845">1903</date> währenden Uebereinkommens zu machen. Ich bemerkte, daß weder 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_MF_2_3846">Thun</persName> noch 
           <persName key="GoluchowskiAgenor" ref="https://d-nb.info/gnd/1011172178" xml:id="Bae_MF_2_3847">Goluchowski</persName> die Tragweite dieser Propositionen überblickten und bemühte mich sofort sehr energisch dieselben zu bekämpfen. Als dann 
-          <persName key="GoluchowskiAgenor" ref="https://d-nb.info/gnd/1011172178" xml:id="Bae_MF_2_3848">Goluchowski</persName> abermals das Wort ergriff und das punctum saliens noch immer nicht begriff 
-          <add place="across" xml:id="Bae_MF_2_3849">,</add> sagte 
+          <persName key="GoluchowskiAgenor" ref="https://d-nb.info/gnd/1011172178" xml:id="Bae_MF_2_3848">Goluchowski</persName> abermals das Wort ergriff und das punctum saliens noch immer nicht begriff<add place="across" xml:id="Bae_MF_2_3849">,</add> sagte 
           <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_3850">Banffy</persName> in seiner schlau lächelnden Weise: "o der 
           <persName key="BaernreitherJosephMaria" ref="https://d-nb.info/gnd/118505858" xml:id="Bae_MF_2_3851">Handelsminister</persName> hat mich schon verstanden!" 
           <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_3852">Banffy</persName> gebrauchte im Verlaufe der Konversation Ausdrücke, wie sie gewiß vorher nie in einer Konferenz gemeinsamer Minister gebraucht worden waren. Teilweise kommen die Wendungen, die er gebrauchte, in seiner Note vom 
-          <date when="1898-08-10" xml:id="Bae_MF_2_3853">10.VIII.1898</date> wieder vor, wenn auch gemildert. Roh sprach er aber damals von dem österreichischen Cadaver und kehrte den egoistischen undgarischen Standpunkt derartig unverblümt heraus, daß selbst 
+          <date when="1898-08-10" xml:id="Bae_MF_2_3853">10.VIII.1898</date> wieder vor, wenn auch gemildert. Roh sprach er aber damals von dem österreichischen Cadaver und kehrte den egoistischen ungarischen Standpunkt derartig unverblümt heraus, daß selbst 
           <persName key="GoluchowskiAgenor" ref="https://d-nb.info/gnd/1011172178" xml:id="Bae_MF_2_3854">Goluchowski</persName> mit einer Verteidigung der Gesamtstaatsinteressen herausrückte und 
           <persName key="KallayBeni" ref="https://d-nb.info/gnd/119001993" xml:id="Bae_MF_2_3855">Kallay</persName>, der im Übrigen den toten Fuchs spielte, auch deprezierte. Die Konferenz hatte kein Resultat, 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_MF_2_3856">Thun</persName> erbat sich eine Note von 
@@ -5299,7 +5255,7 @@
           <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_3862">Banffy</persName> eingenommenen Standpunkt. Alle die bezeichnenden Schachzüge und Vorschläge, die der 
           <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_3863">ungarische Ministerpräsident</persName> in den folgenden Wochen machte, finden sich in diesem Schriftstück bereits niedergelegt. Der Ton desselben ist geradezu unverschämt und kaum hat je ein österreichischer Ministerpräsident ein ihn so sehr beschämendes Schriftstück erhalten, gelesen und eingesteckt. 
         </p>
-        <p xml:id="Bae_MF_2_3864">Die Note enthielt die oben angedeuteten Vorschläge, stützt sich aber darauf, daß "angesichts der österreichischen Misère (sic!) die ungarische Regierung die doppelte Pflicht habe, über die Integrität unserer politischen und parlamentarischen Zustände zu wachen" – damit "der eine Staat der Monarchie doch gesund, widerstands- und aktionsfähig bleibe, wenn der andere Staat an chronischer Lähmung leidet". Unverblümt wird zugegeben, daß die vorgeschlagene Lösung der österreichischen Reichshälfte nicht günstig sei, aber "das Vaterlandinteresse erfordere manchmal Curtiusse" – und zu dieser Rolle wird 
+        <p xml:id="Bae_MF_2_3864">Die Note enthielt die oben angedeuteten Vorschläge, stützt sich aber darauf, daß "angesichts der österreichischen Misère (sic!) die ungarische Regierung die doppelte Pflicht habe, über die Integrität unserer politischen und parlamentarischen Zustände zu wachen" – damit "der eine Staat der Monarchie doch gesund, widerstands- und aktionsfähig bleibe, wenn der andere Staat an chronischer Lähmung leidet". Unverblümt wird zugegeben, daß die vorgeschlagene Lösung der österreichischen Reichshälfte nicht günstig sei, aber "das Vaterlandsinteresse erfordere manchmal Curtiusse" – und zu dieser Rolle wird 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_MF_2_3865">Thun</persName> mit dürren Worten aufgefordert. Auf der andern Seite wird aber die Karte ausgespielt, daß 
           <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_3866">Banffy</persName> bereit sei seine 
           <index xml:id="Bae_MF_2_3867">
@@ -5309,22 +5265,18 @@
           <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_MF_2_3870">Krone</persName> einzuschüchtern, wie sich sehr bald in 
           <placeName key="BadIschl" ref="https://www.geonames.org/2782052/bad-ischl.html" xml:id="Bae_MF_2_3871">Ischl</placeName> zeigen sollte. 
         </p>
-        <p xml:id="Bae_MF_2_3872">Am Tage des Einlangens der Note ( 
-          <date when="1898-08-11" xml:id="Bae_MF_2_3873">11. August</date>) war 
+        <p xml:id="Bae_MF_2_3872">Am Tage des Einlangens der Note (<date when="1898-08-11" xml:id="Bae_MF_2_3873">11. August</date>) war 
           <orgName key="Ministerrat" ref="https://d-nb.info/gnd/4236755-4" xml:id="Bae_MF_2_3874">Ministerrat</orgName>. Im allgemeinen große Ratlosigkeit, besonders die Ministersektionschefs waren mit ihrem Latein ganz fertig. 
           <persName key="RuberIgnaz" ref="https://d-nb.info/gnd/1028692110" xml:id="Bae_MF_2_3875">Ruber</persName> meinte, die Note sei unerhört, 
           <persName key="WittekHeinrich" ref="https://d-nb.info/gnd/117582808" xml:id="Bae_MF_2_3876">Wittek</persName> beschränkte sich ebenfalls auf Ausrufe des Erstaunens und der Entrüstung, 
-          <persName key="BylandtRheidtArthur" ref="https://d-nb.info/gnd/1049718305" xml:id="Bae_MF_2_3877">Bylan 
-            <add place="across" xml:id="Bae_MF_2_3878">d</add>t 
-          </persName> kniff sein Monocle ins Aug 
-          <add place="across" xml:id="Bae_MF_2_3879">e</add> und schwieg, 
+          <persName key="BylandtRheidtArthur" ref="https://d-nb.info/gnd/1049718305" xml:id="Bae_MF_2_3877">Bylan<add place="across" xml:id="Bae_MF_2_3878">d</add>t</persName> kniff sein Monocle ins Aug<add place="across" xml:id="Bae_MF_2_3879">e</add> und schwieg, 
           <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_MF_2_3880">Kaizl</persName> debutierte mit einer Denkschrift, die auf einen sonderbaren Vorschlag hinauslief. 
           <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_MF_2_3881">Oesterreich</placeName> sollte einseitig auf Grund 
           <pb facs="#F_K-11_Bae_MF_2_197" n="197v" xml:id="Bae_MF_2_4390"/>
           <note type="editorial" xml:id="Bae_MF_2_4391">Diese Seite ist leer.</note>
           <pb facs="#F_K-11_Bae_MF_2_198" n="198r" xml:id="Bae_MF_2_3882"/> des 
           <index xml:id="Bae_MF_2_3883">
-            <term key="KaiserlichesNotverordnungsrecht" xml:id="Bae_MF_2_3884">§14</term>
+            <term key="KaiserlichesNotverordnungsrecht" xml:id="Bae_MF_2_3884">§ 14</term>
             <index xml:id="Bae_MF_2_3885">
               <term key="Paragraph14" xml:id="Bae_MF_2_3886"/>
             </index>
@@ -5354,11 +5306,9 @@
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3904">nun</rdg>
           </app>
           <anchor xml:id="Bae_MF_2_3905"/>ein Leichtes diesen sinnlosen, politisch ganz unreifen Vorschlag zu bekämpfen. Er wurde kaum ernstlich diskutiert, wiewohl 
-          <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_MF_2_3906">Kaizl</persName> wiederholt das Wort zu seiner Verteitigung ergriff. Es zeigt aber 
-          <add place="across" xml:id="Bae_MF_2_3907">,</add> wessen 
+          <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_MF_2_3906">Kaizl</persName> wiederholt das Wort zu seiner Verteidigung ergriff. Es zeigt aber<add place="across" xml:id="Bae_MF_2_3907">,</add> wessen 
           <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_MF_2_3908">Kaizl</persName> fähig ist und wirft grelles Licht auf seinen politischen Charakter. Was hätte derselbe 
-          <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_MF_2_3909">Kaizl</persName> als Oppositionsmann alles Emphatische gegen einen solchen Vorgang vorgebracht? Viel wichtiger war mir die Bekämpfung des ungarischen Vorschlages 
-          <app from="#Bae_TB_3_4786" type="equal" xml:id="Bae_MF_2_3910">
+          <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_MF_2_3909">Kaizl</persName> als Oppositionsmann alles Emphatische gegen einen solchen Vorgang vorgebracht? Viel wichtiger war mir die Bekämpfung des ungarischen Vorschlages<app from="#Bae_TB_3_4786" type="equal" xml:id="Bae_MF_2_3910">
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3911">ein Leichtes, diesen sinnlosen, politisch ganz unreifen Vorschlag zu bekämpfen. Er wurde kaum ernstlich diskutiert, wiewol Kaizl wiederholt das Wort zu seiner Verteidigung ergriff. Es zeigt aber, wessen Kaizl fähig ist u. wirft grelles Licht auf seinen politischen Charakter. Was hätte derselbe Kaizl als Oppositionsmann alles Emphatische gegen einen solchen Vorgang vorgebracht? Viel wichtiger war mir die Bekämpfung des ungarischen Vorschlages.</rdg>
           </app>
           <anchor xml:id="Bae_MF_2_3912"/>
@@ -5366,7 +5316,7 @@
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3914">(Croquis meiner Rede)</rdg>
           </app>
           <anchor xml:id="Bae_MF_2_3915"/>. Ich wies auf die Gefahr hin, an Stelle eines Bündnisses nur ein Reziprozitätsverhältniss zu setzen, auf die flagrante Ungerechtigkeit, daß das 
-          <hi rendition="#ul" xml:id="Bae_MF_2_3916">alte</hi> den 
+          <hi rendition="#ul" xml:id="Bae_MF_2_3916">alte</hi>, den 
           <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_MF_2_3917">Ungarn</placeName> in manchem vorteilhaftere 
           <index xml:id="Bae_MF_2_3918">
             <term key="OesterreichUngarn" xml:id="Bae_MF_2_3919">Zoll- und Handelsbündnis</term>
@@ -5387,7 +5337,7 @@
             <index xml:id="Bae_MF_2_3930">
               <term key="Ausgleich" xml:id="Bae_MF_2_3931"/>
             </index>
-          </index> übernommenen Lasten. Zum Schluss kam ich in ausfürlicher Weise auf die innern Verhältnisse zu sprechen und plaidierte so warm, ausführlich und eindringlich als ich konnte für die Wiedergewinnung der Deutschen für die Staatsarbeit und für die Aufhebung der 
+          </index> übernommenen Lasten. Zum Schlusse kam ich in ausführlicher Weise auf die innern Verhältnisse zu sprechen und plaidierte so warm, ausführlich und eindringlich als ich konnte für die Wiedergewinnung der Deutschen für die Staatsarbeit und für die Aufhebung der 
           <index xml:id="Bae_MF_2_3932">
             <term key="Reichsrat" xml:id="Bae_MF_2_3933">Sprachenverordnungen</term>
             <index xml:id="Bae_MF_2_3934">
@@ -5395,7 +5345,7 @@
             </index>
           </index>. Ich formulierte schließlich mein Votum 
           <app from="#Bae_TB_3_4799" type="equal" xml:id="Bae_MF_2_3936">
-            <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3937">Ich wies auf die Gefahr hin, an Stelle eines Bündnisses nur ein Reciprocitätsverhältniss zu setzen, auf die flagrante Ungerechtigkeit dass das alte den Ungarn in Manchem vorteilhaftere Zoll u. H. Bündniss sonst aber die neuen Vereinbarungen zu Grunde gelegt werden sollen, ich bewies, dass der Termin 1903 nichts anderes bedeute als die Vorbereitung der Trennung u. dass die Quote in der Luft sein werde, ohne Garantie irgend einer zukünftigen Compensation für die von Österreich im neuen Ausgleich übernommenen Lasten. Zum Schlusss kam ich in ausfürlicher Weise auf die innern Verhältnisse zu sprechen u. plaidirte so warm, ausfürlich u. eindringlich als ich konnte für die Wiedergewinnung der Deutschen für die Staatsarbeit u. für die Aufhebung der Sprachen Verordnungen. Ich formulirte schliesslich mein Votum</rdg>
+            <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_3937">Ich wies auf die Gefahr hin, an Stelle eines Bündnisses nur ein Reciprocitätsverhältniss zu setzen, auf die flagrante Ungerechtigkeit dass das alte den Ungarn in Manchem vorteilhaftere Zoll u. H. Bündniss sonst aber die neuen Vereinbarungen zu Grunde gelegt werden sollen, ich bewies, dass der Termin 1903 nichts anderes bedeute als die Vorbereitung der Trennung u. dass die Quote in der Luft sein werde, ohne Garantie irgend einer zukünftigen Compensation für die von Österreich im neuen Ausgleich übernommenen Lasten. Zum Schluss kam ich in ausfürlicher Weise auf die innern Verhältnisse zu sprechen u. plaidirte so warm, ausfürlich u. eindringlich als ich konnte für die Wiedergewinnung der Deutschen für die Staatsarbeit u. für die Aufhebung der Sprachen Verordnungen. Ich formulirte schliesslich mein Votum</rdg>
           </app>
           <anchor xml:id="Bae_MF_2_3938"/>
           <app from="#Bae_TB_3_4845" type="missing" xml:id="Bae_MF_2_3939">
@@ -5425,7 +5375,7 @@
           </index> im ganzen auf 10 Jahre 
           <pb facs="#F_K-11_Bae_MF_2_199" n="198v" xml:id="Bae_MF_2_4392"/>
           <note type="editorial" xml:id="Bae_MF_2_4393">Diese Seite ist leer.</note>
-          <pb facs="#F_K-11_Bae_MF_2_200" n="199r" xml:id="Bae_MF_2_3957"/>durch beiderseitige selbständige Gesetze, beziehungsweise Anordnungen, wenn auch nicht als Bündniss oder Vertrag, so doch faktisch herstellen. Er will ferner nach vorläufiger Vereinbarung mit 
+          <pb facs="#F_K-11_Bae_MF_2_200" n="199r" xml:id="Bae_MF_2_3957"/>durch beiderseitige selbständige Gesetze, beziehungsweise Anordnungen, wenn auch nicht als Bündnis oder Vertrag, so doch faktisch herstellen. Er will ferner nach vorläufiger Vereinbarung mit 
           <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_MF_2_3958">Ungarn</placeName> einseitig nach der Publizierung des 
           <index xml:id="Bae_MF_2_3959">
             <term key="OesterreichUngarn" xml:id="Bae_MF_2_3960">Ausgleiches</term>
@@ -5476,7 +5426,7 @@
             </index>
           </index> kann heute noch dazu führen, wenn auch nicht geläugnet werden soll, daß diese Aufhebung vor einem Jahre bei den Deutschen eine viel günstigere, größere Wirkung, bei den Čechen eine kleinere, weniger aufregendere gehabt hätte. Aber wenn dieser Schritt nicht unternommen wird, wird die Situation in einem Jahre noch ärger sein. Inzwischen leiden wir an einer allgemeinen Stagnation unserer wirtschaftlichen Verhältnisse, die nur behoben werden kann, wenn die Regierung des innern Konfliktes entledigt, ihre Aufgaben aufnehmen könnte." 
         </p>
-        <p xml:id="Bae_MF_2_3995">Es gelang mir nicht die innere Situation zur Diskussion zu bringen. 
+        <p xml:id="Bae_MF_2_3995">Es gelang mir nicht, die innere Situation zur Diskussion zu bringen. 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_MF_2_3996">Thun</persName> antwortete ausweichend, 
           <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_MF_2_3997">Kaizl</persName> trat nur für sein Projekt ein und die andern hatten nur ein paar Bemerkungen für die ungarische 
           <index xml:id="Bae_MF_2_3998">
@@ -5486,7 +5436,7 @@
             </index>
           </index>, kein Wort für die Auffassung, die ich vertreten hatte. Innerlich hatte 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_MF_2_4002">Thun</persName> damals jeden Gedanken an ein Paktieren mit den Deutschen und eine Maßregel zu ihren Gunsten aufgegeben. Bezüglich der Beurteilung des 
-          <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_4003">Banffy'schen</persName> Antrags jedoch behielt ich in diesem 
+          <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_4003">Banffy'schen</persName> Antrages jedoch behielt ich in diesem 
           <orgName key="Ministerrat" ref="https://d-nb.info/gnd/4236755-4" xml:id="Bae_MF_2_4004">Ministerrat</orgName> Recht. Es wurde beschlossen, alles zu versuchen um eine Verlängerung des Status quo zu erreichen und die gemachten Propositionen wurden als unannehmbar bezeichnet. Aber die Verlegenheit war groß und noch am selben Abend reiste 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_MF_2_4005">Thun</persName> nach 
           <placeName key="BadIschl" ref="https://www.geonames.org/2782052/bad-ischl.html" xml:id="Bae_MF_2_4006">Ischl</placeName>. 
@@ -5495,7 +5445,7 @@
           <hi rendition="#ul" xml:id="Bae_MF_2_4008">5. Die 
             <placeName key="BadIschl" ref="https://www.geonames.org/2782052/bad-ischl.html" xml:id="Bae_MF_2_4009">Ischler</placeName> Konferenzen. 
           </hi> Am 
-          <date when="1898-08-13" xml:id="Bae_MF_2_4010">13. August</date> erhielten 
+          <date when="1898-08-13" xml:id="Bae_MF_2_4010">13. August</date> erhielt 
           <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_MF_2_4011">Kaizl</persName> und ich Nachricht, daß wir auch nach 
           <placeName key="BadIschl" ref="https://www.geonames.org/2782052/bad-ischl.html" xml:id="Bae_MF_2_4012">Ischl</placeName> zu kommen hätten. Wir reisten Abends dahin ab. Denselben Abend begaben sich auch 
           <persName key="GoluchowskiAgenor" ref="https://d-nb.info/gnd/1011172178" xml:id="Bae_MF_2_4013">Goluchowski</persName> und 
@@ -5552,9 +5502,7 @@
           <add place="across" xml:id="Bae_MF_2_4055">Kaffee</add> und Zigarren gereicht und in der Einfahrt der Villa noch etwa 20 Minuten Konversation gemacht. Der 
           <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_MF_2_4056">Kaiser</persName> sprach abseits sehr eingehend mit 
           <persName key="GoluchowskiAgenor" ref="https://d-nb.info/gnd/1011172178" xml:id="Bae_MF_2_4057">Goluchowski</persName>. Hierauf verabschiedete sich der 
-          <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_MF_2_4058">Kaiser</persName> mit einer Verbeugung von seinen Gästen und ging mit den beiden Erzherzoginnen in den Garten, wo wir ihn 
-          <add place="across" xml:id="Bae_MF_2_4059">,</add> während wir abfuhren 
-          <add place="across" xml:id="Bae_MF_2_4060">,</add> mit den Kindern der 
+          <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_MF_2_4058">Kaiser</persName> mit einer Verbeugung von seinen Gästen und ging mit den beiden Erzherzoginnen in den Garten, wo wir ihn<add place="across" xml:id="Bae_MF_2_4059">,</add> während wir abfuhren<add place="across" xml:id="Bae_MF_2_4060">,</add> mit den Kindern der 
           <persName key="ErzherzoginMarieValerie" ref="https://d-nb.info/gnd/118919830" xml:id="Bae_MF_2_4061">Valerie</persName> großväterlich gemütlich beschäftigt sahen. 
         </p>
         <p xml:id="Bae_MF_2_4062">Tags darauf, am 
@@ -5566,9 +5514,8 @@
             </index>
           </index>. Ich wiederholte ausführlich den Gedankengang meines Votums im Ministerratsprotokoll, das er schon gelesen hatte. Ich bemühte mich insbesondere, ihm klar zu machen, was für Gefahren ein bloßes Reziprozitätsverhältnis in sich schließe. Schon jetzt tauchen zahlreiche Differenzen zwischen 
           <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_MF_2_4068">Oesterreich</placeName> und 
-          <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_MF_2_4069">Ungarn</placeName> auf, die durch Ministerialkonferenzen, Notenwechsel und, wenn nötig, Ministerbesprechungen beigelegt werden, immer unter dem moralischen Druck des Bewußtseins, daß bei Bestand des Bündnissverhältnisses man sich eben vereinigen müsse. Das werde jetzt anders werden. Ich plaidierte für die vorläufige Aufrechterhaltung des status quo als einzig möglichen Ausweg. Bald merkte ich jedoch, daß der 
-          <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_MF_2_4070">Kaiser</persName> für die ungarische Auffassung bereits gewonnen sei. Er meinte 
-          <add place="across" xml:id="Bae_MF_2_4071">,</add>
+          <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_MF_2_4069">Ungarn</placeName> auf, die durch Ministerialkonferenzen, Notenwechsel und, wenn nötig, Ministerbesprechungen beigelegt werden, immer unter dem moralischen Druck des Bewußtseins, daß bei Bestand des Bündnisverhältnisses man sich eben vereinigen müsse. Das werde jetzt anders werden. Ich plaidierte für die vorläufige Aufrechterhaltung des status quo als einzig möglichen Ausweg. Bald merkte ich jedoch, daß der 
+          <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_MF_2_4070">Kaiser</persName> für die ungarische Auffassung bereits gewonnen sei. Er meinte<add place="across" xml:id="Bae_MF_2_4071">,</add>
           <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_4072">Banffy</persName> habe 
           <pb facs="#F_K-11_Bae_MF_2_207" n="202v" xml:id="Bae_MF_2_4400"/>
           <note type="editorial" xml:id="Bae_MF_2_4401">Diese Seite ist leer.</note>
@@ -5581,17 +5528,15 @@
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_4078">könne</rdg>
           </app>
           <anchor xml:id="Bae_MF_2_4079"/>ihn jetzt ersetzen. Er habe eine starke Majorität hinter sich, weil sie in den Wahlen durch Geld gemacht sei und wenn auch in der Partei Aspiranten seien, so werde doch niemand nach einem Rücktritt 
-          <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_4080">Banffys</persName> im Stande sein etwas anderes zu machen als er. Der 
+          <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_4080">Banffys</persName> imstande sein, etwas anderes zu machen als er. Der 
           <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_MF_2_4081">Kaiser</persName> wiederholte Vieles von dem, was uns 
           <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_4082">Banffy</persName> auch schon gesagt hatte. Dieser hatte ihm offenbar den Kampf mit der 
           <orgName key="Unabhaengigkeitspartei" xml:id="Bae_MF_2_4083">Unabhängigkeitspartei</orgName> recht schwarz gemalt und ihm eingeredet, daß, wenn 
-          <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_4084">Banffy</persName> nicht mit seinen Propositionen durchdring 
-          <del rendition="#s" xml:id="Bae_MF_2_4085">e</del>
-          <add place="across" xml:id="Bae_MF_2_4086">t</add>, schwere staatsrechtliche Kämpfe in 
+          <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_4084">Banffy</persName> nicht mit seinen Propositionen durchdring<del rendition="#s" xml:id="Bae_MF_2_4085">e</del><add place="across" xml:id="Bae_MF_2_4086">t</add>, schwere staatsrechtliche Kämpfe in 
           <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_MF_2_4087">Ungarn</placeName> bevorstehen. Vor solchen schien aber der 
           <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_MF_2_4088">Kaiser</persName> eine gewisse Scheu zu haben. 
         </p>
-        <p xml:id="Bae_MF_2_4089">Dann kam ich auf die innere Situation zu sprechen und zwar so ausfürlich wie nie zuvor. Schon mehrmals hatte ich die Ansicht ausgesprochen und zu beweisen gesucht, daß eine Wendung im Innern nur durch die Aufhebung der 
+        <p xml:id="Bae_MF_2_4089">Dann kam ich auf die innere Situation zu sprechen und zwar so ausführlich wie nie zuvor. Schon mehrmals hatte ich die Ansicht ausgesprochen und zu beweisen gesucht, daß eine Wendung im Innern nur durch die Aufhebung der 
           <index xml:id="Bae_MF_2_4090">
             <term key="Reichsrat" xml:id="Bae_MF_2_4091">Sprachenverordnungen</term>
             <index xml:id="Bae_MF_2_4092">
@@ -5605,8 +5550,7 @@
               <term key="Ausgleich" xml:id="Bae_MF_2_4098"/>
             </index>
           </index> des Jahres 
-          <date when="1890" xml:id="Bae_MF_2_4099">1890</date> zurück, schilderte die Enttäuschung, die sich seit dieser Zeit der Deutschböhmen bemächtigt; ich erzählte 
-          <add place="across" xml:id="Bae_MF_2_4100">,</add> wie ich selbst im 
+          <date when="1890" xml:id="Bae_MF_2_4099">1890</date> zurück, schilderte die Enttäuschung, die sich seit dieser Zeit der Deutschböhmen bemächtigt; ich erzählte<add place="across" xml:id="Bae_MF_2_4100">,</add> wie ich selbst im 
           <orgName key="Budgetausschuss" ref="https://d-nb.info/gnd/1701874-2" xml:id="Bae_MF_2_4101">Budgetausschuß</orgName> im 
           <date when="1896-11" xml:id="Bae_MF_2_4102">November 1896</date> gehört habe, wie 
           <persName key="BadeniKasimir" ref="https://d-nb.info/gnd/118651625" xml:id="Bae_MF_2_4103">Badeni</persName> die Regelung der 
@@ -5624,8 +5568,7 @@
             <index xml:id="Bae_MF_2_4113">
               <term key="SprachenverordnungenBadeni" xml:id="Bae_MF_2_4114"/>
             </index>
-          </index> nicht nur ohne Zustimmung der Deutschen, sondern gegen ihre Remonstrationen erlassen habe. Ich schilderte 
-          <add place="across" xml:id="Bae_MF_2_4115">,</add> wie auf diese Weise die Radikalen immer mehr Oberwasser bekommen haben und wie die ruhigen 
+          </index> nicht nur ohne Zustimmung der Deutschen, sondern gegen ihre Remonstrationen erlassen habe. Ich schilderte<add place="across" xml:id="Bae_MF_2_4115">,</add> wie auf diese Weise die Radikalen immer mehr Oberwasser bekommen haben und wie die ruhigen 
           <pb facs="#F_K-11_Bae_MF_2_209" n="203v" xml:id="Bae_MF_2_4402"/>
           <note type="editorial" xml:id="Bae_MF_2_4403">Diese Seite ist leer.</note>
           <pb facs="#F_K-11_Bae_MF_2_210" n="204r" xml:id="Bae_MF_2_4116"/>und gemäßigten Elemente immer mehr in den Hintergrund gedrängt worden seien. Endlich konkludierte ich für die Aufhebung der 
@@ -5634,7 +5577,7 @@
             <index xml:id="Bae_MF_2_4119">
               <term key="SprachenverordnungenGautsch" xml:id="Bae_MF_2_4120"/>
             </index>
-          </index>, die je später sie erfolgen würde, desto geringeren Eindruck einerseits desto größern Widerspruch andrerseits hervorrufen würde. Hie und da schien es mir, als gäbe mir der 
+          </index>, die je später sie erfolgen würde, desto geringeren Eindruck einerseits desto größeren Widerspruch andererseits hervorrufen würde. Hie und da schien es mir, als gäbe mir der 
           <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_MF_2_4121">Kaiser</persName> recht, einen praktischen Effekt erzielte ich aber nicht, denn seine Antwort war doch, wie schon bei früheren Gelegenheiten, daß nach Aufhebung der 
           <index xml:id="Bae_MF_2_4122">
             <term key="Reichsrat" xml:id="Bae_MF_2_4123">Sprachenverordnungen</term>
@@ -5661,14 +5604,12 @@
           <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_MF_2_4137">Kaisers</persName> verließ, hatte ich das Gefühl eben – angehört worden zu sein. 
         </p>
         <p xml:id="Bae_MF_2_4138">Ganz nichtssagend waren die Besprechungen der Minister unter sich. Gegenüber dem 
-          <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_MF_2_4139">Kaiser</persName> war die Sache formell damit geschlossen worden, daß vereinbart wurde am 
+          <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_MF_2_4139">Kaiser</persName> war die Sache formell damit geschlossen worden, daß vereinbart wurde, am 
           <date when="1898-08-24" xml:id="Bae_MF_2_4140">24. August</date> in 
-          <placeName key="Budapest" ref="https://www.geonames.org/3054638/budapest.html" xml:id="Bae_MF_2_4141">Budapest</placeName>
-          <app from="#Bae_TB_3_5115" type="equal" xml:id="Bae_MF_2_4142">
+          <placeName key="Budapest" ref="https://www.geonames.org/3054638/budapest.html" xml:id="Bae_MF_2_4141">Budapest</placeName> <app from="#Bae_TB_3_5115" type="equal" xml:id="Bae_MF_2_4142">
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_4143">ihn jetzt ersetzen. Er habe eine starke Majorität hinter sich, weil sie in den Wahlen durch Geld gemacht sei u. wenn auch in der Partei Aspiranten seien, so werde doch niemand nach einem Rücktritt Banffy's im Stande sein etwas anderes zu machen als er. Der Kaiser wiederholte vieles von dem was uns Banffy auch schon gesagt hatte. Dieser hatte ihm offenbar den Kampf mit der Unabhängigkeitspartei recht schwarz gemalt u. ihm eingeredet, dass wenn Banffy nicht mit seinen Propositionen durchdringt schwere staatsrechtliche Kämpfe in Ungarn bevorstehen. Vor solchen schien aber der Kaiser eine gewisse Scheu zu haben. Dann kam ich auf die innere Situation zu sprechen u.z. so ausfürlich wie nie zuvor. Schon mehrmals hatte ich die Ansicht ausgesprochen u. zu beweisen gesucht, dass eine Wendung im Innern nur durch die Aufhebung der S.Verordnungen herbeigeführt werden könne, diesmal versuchte ich es jedoch dem Kaiser zu zeigen, durch welche Umstände u. Regierungsfehler die Deutschen in die jetzige verzweifelte Stimmung versetzt worden seien. Ich ging bis zu dem vereitelten Ausgleich des Jahres 1890 zurück, schilderte die Enttäuschung, die sich seit dieser Zeit der Deutschböhmen bemächtigt; ich erzählte, wie ich selbst im Budgetausschuss im Novbr. 1896 gehört habe wie Badeni die Regelung der Sprachenfrage nur im gegenseitigen Einvernehmen angekündigt u. wie er dies einige Wochen später im böhm. Landtage durch den Statthalter abermals habe verkündigen lassen u. trotzdem im 1897 die SprachenV. nicht nur ohne Zustimmung der Deutschen, sondern gegen ihre Remonstrationen erlassen habe. Ich schilderte wie auf diese Weise die Radicalen immer mehr Oberwasser bekommen haben u. wie die ruhigen u. gemässigten Elemente immer mehr in den Hintergrund gedrängt worden seien. Endlich concludirte ich für die Aufhebung der S.V., die je später sie erfolgen würde, desto geringern Eindruck einerseits desto grössern Widerspruch andrerseits hervorrufen würde. Hie u. da schien es mir als gäbe mir der Kaiser recht, einen praktischen Effect erzielte ich aber nicht, denn seine Antwort war doch, wie schon bei früheren Gelegenheiten, dass nach Aufhebung der S.V. die Obstruction der Čechen anfangen würde u. dass für den Fortgang der parlamentarischen Geschäfte damit nichts gewonnen sei. Doch war seine Auffassung damals in Ischl wenigstens eine milde gegenüber den Deutschen, während bei einer frühern Gelegenheit er sich über das Benehmen der Steirer u. Kärnthner bitter beklagt hatte. Als ich nach einer mehr als halbstündigen Audienz das kleine Arbeitszimmer des Kaisers verlies hatte ich das Gefühl eben – angehört worden zu sein. Ganz nichtssagend waren die Besprechungen der Minister unter sich. Gegenüber dem Kaiser war die Sache formell damit geschlossen worden, dass vereinbart wurde am 24. August in Budapest</rdg>
           </app>
-          <anchor xml:id="Bae_MF_2_4144"/>mündliche 
-          <app from="#Bae_TB_3_5234" type="notEqual" xml:id="Bae_MF_2_4145">
+          <anchor xml:id="Bae_MF_2_4144"/>mündliche <app from="#Bae_TB_3_5234" type="notEqual" xml:id="Bae_MF_2_4145">
             <rdg wit="Bae_TB_3" xml:id="Bae_MF_2_4146">neuerliche</rdg>
           </app>
           <anchor xml:id="Bae_MF_2_4147"/>Verhandlungen zu pflegen. Hier in 
@@ -5676,8 +5617,7 @@
           <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_4149">Banffy</persName> auf dem seiner Note vom 
           <date when="1898-08-10" xml:id="Bae_MF_2_4150">10. August</date> und wir auf dem unseres 
           <orgName key="Ministerrat" ref="https://d-nb.info/gnd/4236755-4" xml:id="Bae_MF_2_4151">Ministerrates</orgName> vom 
-          <date when="1898-08-11" xml:id="Bae_MF_2_4152">11. August</date>
-          <choice xml:id="Bae_MF_2_4153">
+          <date when="1898-08-11" xml:id="Bae_MF_2_4152">11. August</date> <choice xml:id="Bae_MF_2_4153">
             <abbr xml:id="Bae_MF_2_4154">d.h.</abbr>
             <expan xml:id="Bae_MF_2_4155">das heißt</expan>
           </choice> auf unserem Verlangen den status quo zur Grundlage einer provisorischen Verlängerung des 
@@ -5714,8 +5654,7 @@
           <placeName key="PuertoRico" ref="https://www.geonames.org/4566966/puerto-rico.html" xml:id="Bae_MF_2_4180">Portorico</placeName> hergeben müssen, weil sie den Krieg verloren hätten und 
           <persName key="KallayBeni" ref="https://d-nb.info/gnd/119001993" xml:id="Bae_MF_2_4181">Kallay</persName> meinte cynisch: "wehrt Euch so lange Ihr könnt, aber schließlich werdet ihr nachgeben müssen". 
         </p>
-        <p xml:id="Bae_MF_2_4182">In 
-          <placeName key="BadIschl" ref="https://www.geonames.org/2782052/bad-ischl.html" xml:id="Bae_MF_2_4183">Ischl</placeName> mag das so sehr verschiedene Kaliber 
+        <p xml:id="Bae_MF_2_4182">In <placeName key="BadIschl" ref="https://www.geonames.org/2782052/bad-ischl.html" xml:id="Bae_MF_2_4183">Ischl</placeName> mag das so sehr verschiedene Kaliber 
           <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_4184">Banffys</persName> und 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_MF_2_4185">Thuns</persName> beim 
           <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_MF_2_4186">Kaiser</persName> so recht zum Ausdruck gekommen sein. Wie sehr dieses Kaliber verschieden ist, das sollte ich allerdings erst aus Anlaß der in den nächsten Tagen stattfindenden Ministerkonferenzen unter dem Vorsitz des 
@@ -5723,7 +5662,7 @@
           <placeName key="BadIschl" ref="https://www.geonames.org/2782052/bad-ischl.html" xml:id="Bae_MF_2_4188">Ischl</placeName> mag diese Verschiedenheit den Ausschlag gegeben haben. 
         </p>
         <p xml:id="Bae_MF_2_4189">Noch am 
-          <date when="1898-08-15" xml:id="Bae_MF_2_4190">15.</date> Nachmittags oder abends verließen die Minister 
+          <date when="1898-08-15" xml:id="Bae_MF_2_4190">15.</date> nachmittags oder Abend verließen die Minister 
           <placeName key="BadIschl" ref="https://www.geonames.org/2782052/bad-ischl.html" xml:id="Bae_MF_2_4191">Ischl</placeName>. Ich fuhr nach 
           <placeName key="Hallstatt" ref="https://www.geonames.org/7872012/hallstatt.html" xml:id="Bae_MF_2_4192">Hallstadt</placeName>, wo ich ein paar Stunden bei schönstem Wetter zubrachte, ein im wahren Sinne des Wortes erfrischendes Bad im See nahm, das mir nach den heissen Tagen in 
           <placeName key="BadIschl" ref="https://www.geonames.org/2782052/bad-ischl.html" xml:id="Bae_MF_2_4193">Ischl</placeName> doppelt wohl tat. Abends fuhr ich nach 
@@ -5773,11 +5712,7 @@
             <index xml:id="Bae_MF_2_4438">
               <term key="Ausgleich" xml:id="Bae_MF_2_4439"/>
             </index>
-          </index> verlängert wird, 
-          <choice xml:id="Bae_MF_2_4440">
-            <abbr xml:id="Bae_MF_2_4441">u.z.</abbr>
-            <expan xml:id="Bae_MF_2_4442">und zwar</expan>
-          </choice> bis auf irgend ein Jahr, nur nicht 
+          </index> verlängert wird, und zwar bis auf irgend ein Jahr, nur nicht 
           <date when="1903" xml:id="Bae_MF_2_4443">1903</date>. Zugleich wiederholte ich abermals meinen schon so oft an den 
           <orgName key="Ministerrat" ref="https://d-nb.info/gnd/4236755-4" xml:id="Bae_MF_2_4444">Ministerrat</orgName> und jüngst in 
           <placeName key="BadIschl" ref="https://www.geonames.org/2782052/bad-ischl.html" xml:id="Bae_MF_2_4445">Ischl</placeName> an den 
@@ -5832,8 +5767,7 @@
           <anchor xml:id="Bae_MF_2_4484"/>und dieselbe in Abschrift den beteiligten Ministern mitzuteilen, damit in einer Besprechung andern Tags definitiv über die Antwort an 
           <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_MF_2_4485">Ungarn</placeName> Beschluß gefaßt werden könne. Dies geschah auch am 
           <date when="1898-08-18" xml:id="Bae_MF_2_4486">18. August</date> und der Entwurf 
-          <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_MF_2_4487">Kaizls</persName>
-          <app from="#Bae_TB_4_8067" type="equal" xml:id="Bae_MF_2_4488">
+          <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_MF_2_4487">Kaizls</persName> <app from="#Bae_TB_4_8067" type="equal" xml:id="Bae_MF_2_4488">
             <rdg wit="Bae_TB_4" xml:id="Bae_MF_2_4489">u. dieselbe in Abschrift den beteiligten Ministern mitzuteilen, damit in einer Besprechung andern Tags definitiv über die Antwort an Ungarn Beschluss gefasst werden könne. Dies geschah auch am 18. August u. der Entwurf Kaizl's</rdg>
           </app>
           <anchor xml:id="Bae_MF_2_4490"/>
@@ -5886,28 +5820,19 @@
           <orgName key="Ministerratspraesidium" ref="https://d-nb.info/gnd/1129291480" xml:id="Bae_MF_2_4525">Ministerratspräsidium</orgName>. Es wurde in Anwesenheit 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_MF_2_4526">Thuns</persName>, 
           <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_MF_2_4527">Kaizls</persName> und mir, ferner 
-          <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_4528">Ban 
-            <del rendition="#s" xml:id="Bae_MF_2_4529">dd</del>
-            <add place="across" xml:id="Bae_MF_2_4530">ff</add>yss 
-          </persName>, 
-          <persName key="LukacsLaszlo" ref="https://d-nb.info/gnd/101976869X" xml:id="Bae_MF_2_4531">Lukac 
-            <del rendition="#s" xml:id="Bae_MF_2_4532">z</del>
-            <add place="across" xml:id="Bae_MF_2_4533">s</add>
-          </persName> und 
-          <persName key="DaranyiIgnac" ref="https://d-nb.info/gnd/143948474" xml:id="Bae_MF_2_4534">Dar 
-            <add place="across" xml:id="Bae_MF_2_4535">á</add>nyis 
-          </persName> intensiv bis 2 Uhr verhandelt. Dann war Diner bei 
+          <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_4528">Ban<del rendition="#s" xml:id="Bae_MF_2_4529">dd</del><add place="across" xml:id="Bae_MF_2_4530">ff</add>yss</persName>, 
+          <persName key="LukacsLaszlo" ref="https://d-nb.info/gnd/101976869X" xml:id="Bae_MF_2_4531">Lukac<del rendition="#s" xml:id="Bae_MF_2_4532">z</del><add place="across" xml:id="Bae_MF_2_4533">s</add></persName> und 
+          <persName key="DaranyiIgnac" ref="https://d-nb.info/gnd/143948474" xml:id="Bae_MF_2_4534">Dar<add place="across" xml:id="Bae_MF_2_4535">á</add>nyis</persName> intensiv bis 2 Uhr verhandelt. Dann war Diner bei 
           <pb facs="#F_K-11_Bae_MF_2_217" n="207v" xml:id="Bae_MF_2_4536"/>
           <note type="editorial" xml:id="Bae_MF_2_4537">Diese Seite ist leer.</note>
           <pb facs="#F_K-11_Bae_MF_2_218" n="208r" xml:id="Bae_MF_2_4538"/>
           <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_4539">Banffy</persName>, dessen 
-          <persName key="BanffyIlona" xml:id="Bae_MF_2_4540">Gattin</persName> präsidierte. Ausgesprochen ungarisches Mittagessen mit Krebsen, Paprika und Melonen gewürzt. Dann wurde weiter verhandelt bis 6 Uhr. Abends waren wir in einem Restaurant im Stadtwäldchen. Die Hitze war enorm, die Abkühlung am Abend gering. Andern Tags ( 
-          <date when="1898-08-25" xml:id="Bae_MF_2_4541">25.</date>) war noch eine Konferenz von 11-3 durch ein kleines Frühstück unterbrochen, Abends Diner bei 
-          <persName key="FejervaryGeza" ref="https://d-nb.info/gnd/130147729" xml:id="Bae_MF_2_4542">Féjervary</persName> wo ausser den Genannten auch der 
-          <persName key="ErdelySandor" xml:id="Bae_MF_2_4543">ungarische Justiz</persName> und der 
+          <persName key="BanffyIlona" xml:id="Bae_MF_2_4540">Gattin</persName> präsidierte. Ausgesprochen ungarisches Mittagessen mit Krebsen, Paprika und Melonen gewürzt. Dann wurde weiter verhandelt bis 6 Uhr. Abends waren wir in einem Restaurant im Stadtwäldchen. Die Hitze war enorm, die Abkühlung am Abend gering. Andern Tags (<date when="1898-08-25" xml:id="Bae_MF_2_4541">25.</date>) war noch eine Konferenz von 11–3 durch ein kleines Frühstück unterbrochen, Abend Diner bei 
+          <persName key="FejervaryGeza" ref="https://d-nb.info/gnd/130147729" xml:id="Bae_MF_2_4542">Féjerváry</persName> wo ausser den Genannten auch der 
+          <persName key="ErdelySandor" xml:id="Bae_MF_2_4543">ungarische Justiz-</persName> und der 
           <persName key="WlassicsGyula" ref="https://d-nb.info/gnd/117613789" xml:id="Bae_MF_2_4544">ungarische Unterrichtsminister</persName> anwesend waren. Vorher machte ich mit 
           <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_MF_2_4545">Kaizl</persName> eine Spazierfahrt auf der 
-          <placeName key="Ofen" ref="https://www.geonames.org/3054667/buda.html" xml:id="Bae_MF_2_4546">Ofner</placeName> Seite. Die Hitze war womöglich noch größer als am Tage vorher, beim Diner geradezu unerträglich. Abends fuhren wir nach 
+          <placeName key="Ofen" ref="https://www.geonames.org/3054667/buda.html" xml:id="Bae_MF_2_4546">Ofener</placeName> Seite. Die Hitze war womöglich noch größer als am Tage vorher, beim Diner geradezu unerträglich. Abends fuhren wir nach 
           <placeName key="Wien" ref="https://www.geonames.org/2761369/vienna.html" xml:id="Bae_MF_2_4547">Wien</placeName> zurück. 
         </p>
         <p xml:id="Bae_MF_2_4548">In der Konferenz wurde zunächst beschlossen, unsere letzte Note zur Grundlage der Diskussion zu nehmen. Dieselbe wurde absatzweise verlesen und darüber gesprochen. 
@@ -5963,8 +5888,7 @@
               <term key="Ausgleich" xml:id="Bae_MF_2_4585"/>
             </index>
           </index> die schlechte Stimmung in 
-          <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_MF_2_4586">Oesterreich</placeName>
-          <app from="#Bae_TB_4_8102" type="equal" xml:id="Bae_MF_2_4587">
+          <placeName key="Oesterreich" ref="https://www.geonames.org/2782113/republic-of-austria.html" xml:id="Bae_MF_2_4586">Oesterreich</placeName> <app from="#Bae_TB_4_8102" type="equal" xml:id="Bae_MF_2_4587">
             <rdg wit="Bae_TB_4" xml:id="Bae_MF_2_4588">wiedergeben. Thun griff ein paar Mal sehr gut in die Debatte ein. Insbesondere machte er von dem Argument wirksamen Gebrauch, dass wenn bei uns der neue Ausgleich mit § 14 gemacht würde, das Ganze ja dann der Ratihabition dh. das Parlament unterworfen sei u. dass, wenn dieses diese nachträgliche Zustimmung nicht erteile ein vacuum also der schlimmste Zustand eintreten würde. Auch hob er sehr mit Recht hervor, dass eine Octroyierung des Ausgleiches die schlechte Stimmung in Österreich</rdg>
           </app>
           <anchor xml:id="Bae_MF_2_4589"/>
@@ -5991,7 +5915,7 @@
             </index>
           </index> durchzubringen "koste was es wolle". Auch 
           <persName key="GautschPaul" ref="https://d-nb.info/gnd/137078080" xml:id="Bae_MF_2_4608">Gautsch</persName> hat das zugesagt. "Ich bitte nicht zu verstehen – fuhr 
-          <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_4609">Banffy</persName> in seinem ungarisch-deutsch fort – "daß wir hier zu verhandeln haben, sondern das Verhandelte durchzuführen. Es handelt sich nur um die Form, wenn Sie konstitutionell regieren wollen oder wenn Sie die Konstitution ändern müssen. Es ist sehr unbarmherzig wie ich rede und nicht sehr sittlich (sic!), aber es ist umsonst, daß sie uns einen Weg weisen wollen, den wir nicht gehen können. Es ist nicht ausgeschlossen, daß wir wieder 
+          <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_4609">Banffy</persName> in seinem ungarisch-deutsch fort – "daß wir hier zu verhandeln haben, sondern das Verhandelte durchzuführen. Es handelt sich mir um die Form, wenn Sie konstitutionell regieren wollen oder wenn Sie die Konstitution ändern müssen. Es ist sehr unbarmherzig wie ich rede und nicht sehr sittlich (sic!), aber es ist umsonst, daß sie uns einen Weg weisen wollen, den wir nicht gehen können. Es ist nicht ausgeschlossen, daß wir wieder 
           <index xml:id="Bae_MF_2_4610">
             <term key="UngarischerReichstag" xml:id="Bae_MF_2_4611">Obstruktion</term>
             <index xml:id="Bae_MF_2_4612">
@@ -5999,14 +5923,13 @@
             </index>
           </index> haben und am 
           <date when="1899-01-01" xml:id="Bae_MF_2_4614">1. Jänner</date> nicht fertig werden. Es ist nicht ausgeschlossen, daß wenn dieser Weg nicht gegangen werden kann, daß am 
-          <date when="1899-01-01" xml:id="Bae_MF_2_4615">1. Jänner</date> ein Nichts dastehen wird. Das ist das Höchste 
-          <add place="across" xml:id="Bae_MF_2_4616">,</add> was ich befürchte und nur desswegen bin ich bereit diese Propositionen zu vertreten. 
+          <date when="1899-01-01" xml:id="Bae_MF_2_4615">1. Jänner</date> ein Nichts dastehen wird. Das ist das Höchste<add place="across" xml:id="Bae_MF_2_4616">,</add> was ich befürchte und nur deswegen bin ich bereit diese Propositionen zu vertreten. 
           <index xml:id="Bae_MF_2_4617">
             <term key="OesterreichUngarn" xml:id="Bae_MF_2_4618">Handelsvertrag</term>
             <index xml:id="Bae_MF_2_4619">
               <term key="Zollbuendnis" xml:id="Bae_MF_2_4620"/>
             </index>
-          </index> ist viel schlechter als die selbständige Regelung, denn das ist das Verhältniss von zwei fremden Ländern. Ich akzeptiere, daß die 
+          </index> ist viel schlechter als die selbständige Regelung, denn das ist das Verhältnis von zwei fremden Ländern. Ich akzeptiere, daß die 
           <index xml:id="Bae_MF_2_4621">
             <term key="OesterreichUngarn" xml:id="Bae_MF_2_4622">Quote</term>
             <index xml:id="Bae_MF_2_4623">
@@ -6020,8 +5943,7 @@
               <term key="Quote" xml:id="Bae_MF_2_4629"/>
             </index>
           </index> erhöht werden, aber nur mäßig; aber taktisch halte ich es für diesen Moment nicht vorteilhaft und dieses eine Jahr 
-          <date when="1899" xml:id="Bae_MF_2_4630">1899</date> muß sie bleiben ( 
-          <choice xml:id="Bae_MF_2_4631">
+          <date when="1899" xml:id="Bae_MF_2_4630">1899</date> muß sie bleiben (<choice xml:id="Bae_MF_2_4631">
             <abbr xml:id="Bae_MF_2_4632">scit.</abbr>
             <expan xml:id="Bae_MF_2_4633">scilicet</expan>
           </choice> wie sie ist) und geopfert werden, denn um die ganze Sache zustande zu bringen, ist es viel wichtiger als diese paar Millionen die 
@@ -6050,10 +5972,7 @@
           <placeName key="Ungarn" ref="https://www.geonames.org/719819/hungary.html" xml:id="Bae_MF_2_4652">Ungarn</placeName> gewählt würden und die übrigen von den Aktionären. Diese Versuche fanden aber entschieden Ablehnung und wenn 
           <persName key="KaizlJoseph" ref="https://d-nb.info/gnd/130553727" xml:id="Bae_MF_2_4653">Kaizl</persName> uns auch später im 
           <orgName key="Ministerrat" ref="https://d-nb.info/gnd/4236755-4" xml:id="Bae_MF_2_4654">Ministerrat</orgName> erzählte 
-          <persName key="LukacsLaszlo" ref="https://d-nb.info/gnd/101976869X" xml:id="Bae_MF_2_4655">Lukac 
-            <del rendition="#s" xml:id="Bae_MF_2_4656">z</del>
-            <add place="across" xml:id="Bae_MF_2_4657">s</add>
-          </persName> habe im Privatgespräch sich nicht ganz ablehnend verhalten, so bezeichnete ich derlei Dinge wohl mit Recht als fata morgana angesichts der wiederholten offiziellen Erklärungen in der Konferenz. Auch das Fallenlassen der Erhöhungen der Bier- und Branntweinsteuer wurde erörtert. Die Ungarn traten dem nicht entgegen. Am ersten Tage hatte ich mich mehr zurückgehalten. Am zweiten jedoch rückte ich 
+          <persName key="LukacsLaszlo" ref="https://d-nb.info/gnd/101976869X" xml:id="Bae_MF_2_4655">Lukac<del rendition="#s" xml:id="Bae_MF_2_4656">z</del><add place="across" xml:id="Bae_MF_2_4657">s</add></persName> habe im Privatgespräch sich nicht ganz ablehnend verhalten, so bezeichnete ich derlei Dinge wohl mit Recht als fata morgana angesichts der wiederholten offiziellen Erklärungen in der Konferenz. Auch das Fallenlassen der Erhöhungen der Bier- und Branntweinsteuer wurde erörtert. Die Ungarn traten dem nicht entgegen. Am ersten Tage hatte ich mich mehr zurückgehalten. Am zweiten jedoch rückte ich 
           <app from="#Bae_TB_4_8108" type="equal" xml:id="Bae_MF_2_4658">
             <rdg wit="Bae_TB_4" xml:id="Bae_MF_2_4659">noch verschlimmere u. für alle Zukunft der Abschluss von Übereinkommen mit Ungarn dadh in Frage gestellt werden könne. Auf diese u. die übrigen Ausfürungen Thun's antwortete Banffy unter Berufung auf eine Conferenz im Novbr. 1897 mit Badeni in Gegenwart Goluchowski's und Kallay's, wo ersterer erklärt habe die Ausgleichsgesetze durchzubringen "koste was es wolle". Auch Gautsch hat das zugesagt. "Ich bitte nicht zu verstehen" – fuhr Bánffy in seinem ungarisch-deutsch fort – "dass wir hier zu verhandeln haben, sondern das Verhandelte durchzufüren. Es handelt sich nur um die Form, wenn Sie constitutionell regiren wollen oder wenn Sie die Constitution ändern müssen. Es ist sehr unbarmherzig wie ich rede u. nicht sehr sittlich (sic!), aber es ist umsonst, dass Sie uns einen Weg weisen wollen, den wir nicht gehen können. Es ist nicht ausgeschlossen, dass wir wieder Obstruction haben u. am 1. Jänner nicht fertig werden. Es ist nicht ausgeschlossen, dass wenn dieser Weg nicht gegangen werden kann, das am 1. Jänner ein Nichts dastehen wird. Das ist das Höchste was ich befürchte und nur desswegen bin ich bereit diese Propositionen zu vertreten. Handelsvertrag ist viel schlechter als die selbständige Regelung, denn das ist das Verhältniss von zwei fremden Staaten Ländern. Ich acceptire, dass die Quote mässig erhöht werden könnte. Die Schwierigkeit liegt darin, dass Österreich grosse Forderungen macht. Da die Verzehrungssteuern nicht erhöht werden, so hat das Ueberweisungsverfahren für uns ein geringeres Interesse. Daher könnte die Quote erhöht werden, aber nur mässig; aber taktisch halte ich es für diesen Moment nicht vorteilhaft und dieses eine Jahr 1899 muss sie bleiben (scil. wie sie ist) und geopfert werden, denn um die ganze Sache zu Stande zu bringen, ist es viel wichtiger als diese paar Millionen die Österreich eventuell pro 1899 verliert, dass es uns zu Gute kommt. Die Sache wird im Jahr 1899 leichter zu Stande kommen; da muss wieder der Versuch gemacht werden auf dem Wege der Quotendeputation, da wird es leichter gehen." Ich habe diesen Passus in der unveränderten Diction Bánffys aufgenommen, weil ich nicht im Stande wäre drastischer zu beweisen, dass ein Hauptbestreben bei dem ungarischen Beutezug das Bestreben war das junctim in die Luft zu sprengen. Auch Kaizl hielt sich in der Conferenz sehr tapfer. Er versuchte insbes. die Bankparität, die unglücklicherweise von Bilinski concedirt worden war zu critisiren, um irgend eine plausible Remedur zu schaffen. Er wies darauf hin, dass 60000 Bankaktien in öster. Händen seien, dagegen nur 3000 Stück in Ungarns u. dass es eine wesentliche Erleichterung für unsere Verhandlungen im öster. Parlament wäre, wenn irgend eine andere Form der Bankvertretung gefunden werden könnte, wenn vielleicht 4 Generalräthe von Österreich u. 4 von Ungarn gewählt würden u. die übrigen von den Aktionären. Diese Versuche fanden aber entschieden Ablehnung u. wenn Kaizl uns auch später im M.R. erzählte Lukacz habe im Privatgespräch sich nicht ganz ablehnend verhalten, so bezeichnete ich derlei Dinge wol mit Recht als fata morgana angesichts der wiederholten offiziellen Erklärungen in der Conferenz. Auch das Fallenlassen der Erhöhungen der Bier u. Branntweinsteuer wurde erörtert. Die Ungarn traten dem nicht entgegen. Am ersten Tage hatte ich mich mehr zurückgehalten. Am zweiten jedoch rückte ich</rdg>
           </app>
