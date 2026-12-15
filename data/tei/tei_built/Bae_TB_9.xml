@@ -157,7 +157,7 @@
             <choice xml:id="Bae_TB_9_103">
               <abbr xml:id="Bae_TB_9_104">M.</abbr>
               <expan xml:id="Bae_TB_9_105">Ministerium</expan>
-            </choice> des Äussern </orgName> versorgt das agreement wegen Gefar der Pfändung.
+            </choice> des Äussern</orgName> versorgt das agreement wegen Gefar der Pfändung.
             <orgName key="Ackerbauministerium" ref="https://d-nb.info/gnd/1095871-X"
             xml:id="Bae_TB_9_106">Ackerbau <choice xml:id="Bae_TB_9_107">
               <abbr xml:id="Bae_TB_9_108">M.</abbr>
@@ -283,7 +283,7 @@
             <abbr xml:id="Bae_TB_9_196">M.</abbr>
             <expan xml:id="Bae_TB_9_197">Ministeriums</expan>
           </choice> erörtert, von den Parteien zugesichert, dass diesem Cabinet die ersten
-          Staatsnotwendigkeiten (<index><term key="Budget">Budgetprovisorium</term><index><term key="Budgetprovisorium "/></index></index> <choice xml:id="Bae_TB_9_198">
+          Staatsnotwendigkeiten (<index><term key="Budget">Budgetprovisorium</term><index><term key="Budgetprovisorium"/></index></index> <choice xml:id="Bae_TB_9_198">
             <abbr xml:id="Bae_TB_9_199">u.</abbr>
             <expan xml:id="Bae_TB_9_200">und</expan>
           </choice> bosnische Vorlage) bewilligt werden <choice xml:id="Bae_TB_9_201">
@@ -523,7 +523,7 @@
             xml:id="Bae_TB_9_362">Salzburg</placeName> abreiste! </p>
         <p xml:id="Bae_TB_9_363">Schöne Gesellschaft!</p>
         <p xml:id="Bae_TB_9_364">Gestern war die Nobilitirung eines Herrn <!-- identity unknown -->
-          <persName key="FischerHermann" ref="no_ref" xml:id="Bae_TB_9_365">Fischer</persName> in <!-- identity unknown -->
+          <persName key="FischerHermann" xml:id="Bae_TB_9_365">Fischer</persName> in <!-- identity unknown -->
           <placeName key="Czernowitz" ref="https://www.geonames.org/710719/chernivtsi.html"
             xml:id="Bae_TB_9_366">Czernowitz</placeName> in der Zeitung, der das Prädikat Mosara (
             <persName key="FischerMoses" xml:id="Bae_TB_9_4266">Moses</persName>
@@ -632,7 +632,7 @@
         <p xml:id="Bae_TB_9_436">Eine vorberatende, permanent tagende Kommission hätte die Entwürfe
           zu vereinbaren. Es wären folgende Gegenstände zu erledigen:</p>
         <p xml:id="Bae_TB_9_437">Reform der böhmischen Landesverfassung (<index><term key="BoehmischerLandtag">Landesordnung</term><index><term key="Landesordnung"/></index></index> und
-          <index><term key="BoehmischerLandtag">Wahlreform</term><index><term key="Wahlreform "/></index></index>).</p>
+          <index><term key="BoehmischerLandtag">Wahlreform</term><index><term key="Wahlreform"/></index></index>).</p>
         <p xml:id="Bae_TB_9_438">2. Verwaltungsreform: Entwürfe, betreffend die Einführung von
           Kreisregierungen und Kreisvertretungen.</p>
         <p xml:id="Bae_TB_9_439">3. <index><term key="Nationalitaetenkonflikt">Sprachenfrage</term><index><term key="Sprachenfrage"/></index></index>: Entwürfe, betreffend den Sprachengebrauch bei den
@@ -1532,10 +1532,10 @@
             <abbr xml:id="Bae_TB_9_996">Ö.</abbr>
             <expan xml:id="Bae_TB_9_997">Österreich</expan>
           </choice></placeName> fürt seinen gefärlichsten Concurrenten seine Waren herein. Keine Gefaren der
-          Viehseuchen. Das Vieh lebt in <choice xml:id="Bae_TB_9_998">
+          Viehseuchen. Das Vieh lebt in <placeName key="Serbien" ref="https://www.geonames.org/6290252/serbia.html"><choice xml:id="Bae_TB_9_998">
             <abbr xml:id="Bae_TB_9_999">S.</abbr>
             <expan xml:id="Bae_TB_9_1000">Serbien</expan>
-          </choice> in natürlichen Verhältnissen, gesunde Weide, keine Fabriken <choice
+          </choice></placeName> in natürlichen Verhältnissen, gesunde Weide, keine Fabriken <choice
             xml:id="Bae_TB_9_1001">
             <abbr xml:id="Bae_TB_9_1002">o.</abbr>
             <expan xml:id="Bae_TB_9_1003">oder</expan>
