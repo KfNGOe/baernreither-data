@@ -374,7 +374,6 @@
           <anchor xml:id="Bae_TB_4_8088"/>(Ein von mir verfasstes Resumé (A. XXI.) gibt den 
           <pb facs="#F_K-4_Bae_TB_4_009" n="4v" xml:id="Bae_TB_4_245"/>
           <note type="editorial" xml:id="Bae_TB_4_246">Diese Seite ist leer.</note>
-          <note type="editorial" xml:id="Bae_TB_4_247">Diese Seite ist leer.</note>
           <pb facs="#F_K-4_Bae_TB_4_010" n="5r" xml:id="Bae_TB_4_248"/> Hauptinhalt wieder. 
           <app from="#Bae_MF_2_4551" type="missing" xml:id="Bae_TB_4_8089">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_4_8090"/>
@@ -2157,11 +2156,11 @@
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_4_9071">Banffy war durch diese Frage etwas verstimmt und meinte: gehen wir nicht zu tief in die Worte hinein – aber er sprach schließlich sehr bestimmt aus, daß das nicht so gemeint sei, sondern daß 1903 jeder der beiden Staaten durch einen selbständigen Akt der Gesetzgebung die in dem neuen § ausgesprochene Fortdauer des Bündnisses</rdg>
           </app>
           <anchor xml:id="Bae_TB_4_9072"/>aufheben 
-          <app from="#" type="notEqual" xml:id="Bae_TB_4_9073">
+          <app from="#Bae_MF_2_6538" type="notEqual" xml:id="Bae_TB_4_9073">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_4_9074">auftreten</rdg>
           </app>
           <anchor xml:id="Bae_TB_4_9075"/>könne. Ich hatte meine Frage an die Ungarn im vollen Bewusstsein gestellt, wie sie die Sache eigentlich meinen, ich wollte aber die 
-          <app from="#" type="equal" xml:id="Bae_TB_4_8259">
+          <app from="#Bae_MF_2_6541" type="equal" xml:id="Bae_TB_4_8259">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_4_8260">könne. Ich hatte meine Frage an die Ungarn im vollen Bewußtsein gestellt, wie sie die Sache eigentlich meinen, ich wollte aber die</rdg>
           </app>
           <anchor xml:id="Bae_TB_4_8261"/>Nichtigkeit 
@@ -3536,7 +3535,7 @@
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_4_9077">Ich bemühte mich Bylant, Wittek, Ruber durch Besuche und Besprechungen der politischen Lage wenn nicht zu meinen Ansichten zu bekehren, so doch zu einer selbständigen politischen Haltung zu bewegen, die mir im Ministerrat wenigstens einige Chancen geboten hätte. Vergebens. Gegen das Ende meiner Ministerschaft war es, als Wittek einem meiner Freunde – ich weiß mich nicht mehr zu erinnern wem – die Frage stellte: "nicht wahr der Baernreither ist doch unter uns der staatsmännische Kopf?" – es aber selbst zu sein, war gar nicht</rdg>
           </app>
           <anchor xml:id="Bae_TB_4_9078"/>die Ambition dieses Herrn.
-          <app from="#" type="notEqual" xml:id="Bae_TB_4_9079">
+          <app from="#Bae_MF_2_6551" type="notEqual" xml:id="Bae_TB_4_9079">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_4_9080">seine Ambition.</rdg>
           </app>
         </p>
@@ -3560,7 +3559,7 @@
             <expan xml:id="Bae_TB_4_2313">September</expan>
           </choice> unhaltbar geworden wäre, wenn nicht in den wichtigsten Fragen 
           <persName key="WelserZeno" ref="https://d-nb.info/gnd/1207883832" xml:id="Bae_TB_4_2314">Welsersheim</persName>, 
-          <app from="#" type="equal" xml:id="Bae_TB_4_8537">
+          <app from="#Bae_MF_2_6554" type="equal" xml:id="Bae_TB_4_8537">
             <rdg wit="Bae_MF_2" xml:id="Bae_TB_4_8538">Eine einzige Ausnahme machte Welsersheimb, freilich eine solche, die mir praktisch nichts nützte. Sein Standpunkt war: jederzeit seine politische Meinung sagen, aber als General und vom Kaiser bestellt, die Landwehr unter allen Verhältnissen treu zu verwalten – nie eine Konsequenz aus dieser Meinung zu ziehen. So wertlos mir daher seine mit den meinen übereinstimmenden Ansichten für die praktische Entscheidung der politischen Fragen waren, so unschätzbar war mir seine Unterstützung und stets bewiesene Freundschaft für meine moralische Stellung im Kabinett, die schon vor Ende September unhaltbar geworden wäre, wenn nicht in den wichtigsten Fragen Welsersheimb,</rdg>
           </app>
         </p>

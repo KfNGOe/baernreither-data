@@ -6878,8 +6878,7 @@
           <persName key="BanffyDezso" ref="https://d-nb.info/gnd/14386680X" xml:id="Bae_MF_2_5295">Banffy</persName> war ganz unbefangen, sprach alles in untertänigen Ausdrücken, blieb aber 
           <pb facs="#F_K-11_Bae_MF_2_245" n="221v" xml:id="Bae_MF_2_5296"/>
           <note type="editorial" xml:id="Bae_MF_2_5604">Diese Seite ist leer.</note>
-          <pb facs="#F_K-11_Bae_MF_2_246" n="222r" xml:id="Bae_MF_2_5297"/>in der Sache fest und wiederholte mehr als einmal, er könne es nicht anders machen, sei aber bereit
-          <add place="across" xml:id="Bae_MF_2_5298">,</add> jedem anderen Platz zu machen, der es an seiner Stelle versuchen wolle. 
+          <pb facs="#F_K-11_Bae_MF_2_246" n="222r" xml:id="Bae_MF_2_5297"/>in der Sache fest und wiederholte mehr als einmal, er könne es nicht anders machen, sei aber bereit<add place="across" xml:id="Bae_MF_2_5298">,</add> jedem anderen Platz zu machen, der es an seiner Stelle versuchen wolle. 
           <persName key="ThunFranz" ref="https://d-nb.info/gnd/117626651" xml:id="Bae_MF_2_5299">Thun</persName> dagegen war befangen, brachte nichts Gescheites heraus, als hätte ihm die Gegenwart des 
           <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_MF_2_5300">Kaisers</persName> Stimme und Gedanken verschlagen. Es kam mir vor, als ob der 
           <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_MF_2_5301">Kaiser</persName> den Ungarn gegenüber trotz ihrer freimütigen Sprache freundlicher sei als zu 
@@ -6993,11 +6992,11 @@
             <rdg wit="Bae_TB_4" xml:id="Bae_MF_2_6537">Banffy war durch diese Frage etwas verstimmt u. meinte: gehen wir nicht zu tief in die Worte hinein – aber er sprach schliesslich sehr bestimmt aus, dass das nicht so gemeint sei, sondern dass 1903 jeder der beiden Staaten durch einen selbständigen Akt der Gesetzgebung die in dem neuen § ausgesprochene Fortdauer des Bündnisses</rdg>
           </app>
           <anchor xml:id="Bae_MF_2_6538"/>auftreten 
-          <app from="#" type="notEqual" xml:id="Bae_MF_2_6539">
+          <app from="#Bae_TB_4_9072" type="notEqual" xml:id="Bae_MF_2_6539">
             <rdg wit="Bae_TB_4" xml:id="Bae_MF_2_6540">aufheben</rdg>
           </app>
           <anchor xml:id="Bae_MF_2_6541"/>könne. Ich hatte meine Frage an die Ungarn im vollen Bewußtsein gestellt, wie sie die Sache eigentlich meinen, ich wollte aber die 
-          <app from="#" type="equal" xml:id="Bae_MF_2_5383">
+          <app from="#Bae_TB_4_9075" type="equal" xml:id="Bae_MF_2_5383">
             <rdg wit="Bae_TB_4" xml:id="Bae_MF_2_5384">könne. Ich hatte meine Frage an die Ungarn im vollen Bewusstsein gestellt, wie sie die Sache eigentlich meinen, ich wollte aber die</rdg>
           </app>
           <anchor xml:id="Bae_MF_2_5385"/>
@@ -7518,7 +7517,7 @@
             <rdg wit="Bae_TB_4" xml:id="Bae_MF_2_6550">Ich bemühte mich Bylant, Wittek, Ruber durch Besuche u. Besprechungen der polit. Lage wenn nicht zu meinen Ansichten zu bekehren, so doch zu einer selbständigen polit. Haltung zu bewegen, die mir im M.R. wenigstens einige Chancen geboten hätte. Vergebens. Gegen das Ende meiner Ministerschaft war es, als Wittek einem meiner Freunde – ich weis mich nicht mehr zu erinnern wem – die Frage stellte: "nicht wahr der B. ist doch unter uns der staatsmännische Kopf?" – es aber selbst zu sein, war gar nicht</rdg>
           </app>
           <anchor xml:id="Bae_MF_2_6551"/>seine Ambition.
-          <app from="#" type="notEqual" xml:id="Bae_MF_2_6552">
+          <app from="#Bae_TB_4_9078" type="notEqual" xml:id="Bae_MF_2_6552">
             <rdg wit="Bae_TB_4" xml:id="Bae_MF_2_6553">die Ambition dieses Herrn.</rdg>
           </app>
         </p>
@@ -7533,7 +7532,7 @@
           <pb facs="#F_K-11_Bae_MF_2_270" n="234r" xml:id="Bae_MF_2_5774"/>Fragen waren, so unschätzbar war mir seine Unterstützung und stets bewiesene Freundschaft für meine 
           <hi rendition="#ul" xml:id="Bae_MF_2_5775">moralische</hi> Stellung im Kabinett, die schon vor Ende September unhaltbar geworden wäre, wenn nicht in den wichtigsten Fragen 
           <persName key="WelserZeno" ref="https://d-nb.info/gnd/1207883832" xml:id="Bae_MF_2_5776">Welsersheimb</persName>, 
-          <app from="#" type="equal" xml:id="Bae_MF_2_6346">
+          <app from="#Bae_TB_4_9081" type="equal" xml:id="Bae_MF_2_6346">
             <rdg wit="Bae_TB_4" xml:id="Bae_MF_2_6347">Eine einzige Ausnahme machte Welsersheim, freilich eine solche die mir praktisch nichts nützte. Sein Standpunkt war: jederzeit seine politische Meinung sagen, aber als General u. vom Kaiser bestellt, die Landwehr unter allen Verhältnissen treu zu verwalten - nie eine Consequenz aus dieser Meinung zu ziehen. So wertlos mir daher seine mit den meinen übereinstimmenden Ansichten für die praktische Entscheidung der politischen Fragen waren, so unschätzbar war mir seine Unterstützung u. stets bewiesene Freundschaft für meine moralische Stellung im Cabinet, die schon vor Ende Septbr. unhaltbar geworden wäre, wenn nicht in den wichtigsten Fragen Welsersheim,</rdg>
           </app>
           <anchor xml:id="Bae_MF_2_6348"/>der Vertreter der Armee und der dynastischen Interessen kat exochen, mit mir gestimmt hätte. Mehrmals hatten wir lange Unterredungen über die politische Lage, die wir im großen ganzen gleich beurteilten. Manche seiner Voten aus den früheren Jahren ließ er 
