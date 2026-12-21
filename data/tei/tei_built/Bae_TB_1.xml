@@ -1607,7 +1607,8 @@
             <abbr xml:id="Bae_TB_1_1154">u.</abbr>
             <expan xml:id="Bae_TB_1_1155">und</expan>
           </choice>
-          <persName key="ProskowetzEmanuel" ref="https://d-nb.info/gnd/139238069" xml:id="Bae_TB_1_1156">Proskowetz</persName> den Vorsitz führten zeigten <app from="#Bae_MF_1_611" type="equal" xml:id="Bae_TB_1_1157">
+          <persName key="ProskowetzEmanuel" ref="https://d-nb.info/gnd/139238069" xml:id="Bae_TB_1_1156">Proskowetz</persName> den Vorsitz führten zeigten 
+          <app from="#Bae_MF_1_611" type="equal" xml:id="Bae_TB_1_1157">
             <rdg wit="Bae_MF_1" xml:id="Bae_TB_1_1158">Kurz vor Eröffnung des Reichsrates beschäftigte uns die Klubbildung. Wir Großgrundbesitzer hielten sofort zusammen, dank der Obmännerkonferenz vom Februar, die den Grund gelegt hatte. Die zwei Mitglieder der mährischen Mittelpartei schloßen sich uns ebenfalls an. Doch blieben wir eine freie Vereinigung, weil wir immer noch auf Anschluß aus anderen Wählerkreisen hofften. Mehrfache Besprechungen, in denen Mauthner und Proskowetz den Vorsitz führten, zeigten</rdg>
           </app>
           <anchor xml:id="Bae_TB_1_1159"/>jedoch 
@@ -2003,7 +2004,8 @@
           <choice xml:id="Bae_TB_1_1424">
             <abbr xml:id="Bae_TB_1_1425">u.</abbr>
             <expan xml:id="Bae_TB_1_1426">und</expan>
-          </choice> nach vollziehenden Aufmarsches einer zum Äussersten entschlossenen Opposition zu gewinnen. In den folgenden Zeilen kann ich nur darüber berichten, was ich selbst erlebt, gesehen <choice xml:id="Bae_TB_1_1427">
+          </choice> nach vollziehenden Aufmarsches einer zum Äussersten entschlossenen Opposition zu gewinnen. In den folgenden Zeilen kann ich nur darüber berichten, was ich selbst erlebt, gesehen 
+          <choice xml:id="Bae_TB_1_1427">
             <abbr xml:id="Bae_TB_1_1428">u.</abbr>
             <expan xml:id="Bae_TB_1_1429">und</expan>
           </choice> getan. 
@@ -2381,7 +2383,7 @@
           <persName key="BadeniKasimir" ref="https://d-nb.info/gnd/118651625" xml:id="Bae_TB_1_1758">Badeni's</persName> Calcül, der eben mehr ein mechanischer als ein politischer war, war folgender: 
         </p>
         <p xml:id="Bae_TB_1_1759">Von den 425 Abgeordneten sind 34 Radicale verschiedener Art, die 
-          <hi rendition="#ul" xml:id="Bae_TB_1_1760">gegen jede</hi> Regierung sind. Dagegen 147 Abgeordnete (
+          <hi rendition="#ul" xml:id="Bae_TB_1_1760">gegen jede</hi> Regierung sind. Dagegen 147 Abgeordnete ( 
           <orgName key="Polenklub" ref="https://d-nb.info/gnd/1050830423" xml:id="Bae_TB_1_1762">Polen</orgName>, 
           <orgName key="KonservativerGrossgrundbesitz" xml:id="Bae_TB_1_1763">
             <choice xml:id="Bae_TB_1_1764">
@@ -2511,9 +2513,18 @@
             <expan xml:id="Bae_TB_1_1854">und</expan>
           </choice> werde ihn machen mit wem er könne, dann aber gehen, wenn er keine Majorität in seinem Sinne zusammenbringe. 
         </p>
-        <p xml:id="Bae_TB_1_1855">Das war sein Plan. <app from="#Bae_MF_1_859" type="equal" xml:id="Bae_TB_1_1856">
-          <rdg wit="Bae_MF_1" xml:id="Bae_TB_1_1857">Deutschen: die Sichern 147. Jungčechen 63. katholische Volkspartei 33. christl.-sociale 28. Majorität in Summa 261. Ihm lag die I.Kombination am Herzen. Von den Deutschböhmen verlangte er wegen der Sprachenverordnungen keine direkte Unterstützung, nur daß sie nicht explosiv wirken und die andern Deutschen nicht hindern mitzutun. Attems sollte Präsident werden und mit Kaizl und mir hoffte er ein modernes Regiment führen zu können. Vor der II. Kombination hatte er eine aufrichtige Scheu. Er meinte aber damals und schon früher, daß wenn alle Stricke reissen, er dazu werde greifen müssen. Dann sei Autonomie, nationale Vorteile an die Čechen, klerikale in den Alpenländern unausweichlich, das Verhältnis zu Ungarn gefährdet und sein eigener Sturz früher oder später sicher. Er habe aber dem Kaiser den ungarischen Ausgleich versprochen und werde ihn machen mit wem er könne, dann aber gehen, wenn er keine Majorität in seinem Sinne zusammenbringe. Das war sein Plan. </rdg>
-        </app><anchor/>Das <app from="#" type="notEqual"><rdg wit="Bae_MF_1">Alles</rdg></app><anchor/>war an dem Tage über den Haufen geworfen, als die Majorität sich hinter seinem Rücken zusammengefunden hatte.<app from="#" type="equal"><rdg wit="Bae_MF_1">war an dem Tage über den Haufen geworfen, als die Majorität sich hinter seinem Rücken zusammengefunden hatte.</rdg></app>
+        <p xml:id="Bae_TB_1_1855">Das war sein Plan. 
+          <app from="#Bae_MF_1_859" type="equal" xml:id="Bae_TB_1_1856">
+            <rdg wit="Bae_MF_1" xml:id="Bae_TB_1_1857">Deutschen: die Sichern 147. Jungčechen 63. katholische Volkspartei 33. christl.-sociale 28. Majorität in Summa 261. Ihm lag die I.Kombination am Herzen. Von den Deutschböhmen verlangte er wegen der Sprachenverordnungen keine direkte Unterstützung, nur daß sie nicht explosiv wirken und die andern Deutschen nicht hindern mitzutun. Attems sollte Präsident werden und mit Kaizl und mir hoffte er ein modernes Regiment führen zu können. Vor der II. Kombination hatte er eine aufrichtige Scheu. Er meinte aber damals und schon früher, daß wenn alle Stricke reissen, er dazu werde greifen müssen. Dann sei Autonomie, nationale Vorteile an die Čechen, klerikale in den Alpenländern unausweichlich, das Verhältnis zu Ungarn gefährdet und sein eigener Sturz früher oder später sicher. Er habe aber dem Kaiser den ungarischen Ausgleich versprochen und werde ihn machen mit wem er könne, dann aber gehen, wenn er keine Majorität in seinem Sinne zusammenbringe. Das war sein Plan. </rdg>
+          </app>
+          <anchor xml:id="Bae_TB_1_6131"/>Das 
+          <app from="#" type="notEqual" xml:id="Bae_TB_1_6132">
+            <rdg wit="Bae_MF_1" xml:id="Bae_TB_1_6133">Alles</rdg>
+          </app>
+          <anchor xml:id="Bae_TB_1_6134"/>war an dem Tage über den Haufen geworfen, als die Majorität sich hinter seinem Rücken zusammengefunden hatte.
+          <app from="#" type="equal" xml:id="Bae_TB_1_6135">
+            <rdg wit="Bae_MF_1" xml:id="Bae_TB_1_6136">war an dem Tage über den Haufen geworfen, als die Majorität sich hinter seinem Rücken zusammengefunden hatte.</rdg>
+          </app>
           <anchor xml:id="Bae_TB_1_5859"/>
           <!-- CA: anchor für den vorherigen addspan -->
         </p>
@@ -2738,7 +2749,7 @@
           <app from="#Bae_MF_1_937" type="equal" xml:id="Bae_TB_1_1941">
             <rdg wit="Bae_MF_1" xml:id="Bae_TB_1_1942">sollte. Die Deutschböhmen wollten nicht teilnehmen, ermächtigten uns aber einen letzten Versuch bei Badeni zu machen, um die Publizierung der Sprachenverordnungen hintanzuhalten. Der Wortführer am andern Morgen war Auersperg. Er sagte, daß es unmöglich sei, auf das Anbot eines Portefeuilles unter den obwaltenden Umständen einzugehen, die Partei wolle und könne mich nicht opfern ohne Nutzen für die Sache und ohne Nutzen für das Ministerium. Er sowohl wie insbesondere Stürgkh drangen in Badeni noch einen Versuch der Verständigung zwischen den Vertretern beider Nationalitäten zu machen und die Publikation aufzuschieben. Badeni antwortete ausweichend und die Besprechung war zu Ende. Noch am selben Tag richtete Graf Badeni aber an uns</rdg>
           </app>
-          <anchor xml:id="Bae_TB_1_1943"/>(
+          <anchor xml:id="Bae_TB_1_1943"/>( 
           <persName key="LudwigstorffAnton" ref="https://d-nb.info/gnd/132995271" xml:id="Bae_TB_1_1944">Ludwigstorff</persName>) 
           <app from="#Bae_MF_1_949" type="missing" xml:id="Bae_TB_1_1945">
             <rdg wit="Bae_MF_1" xml:id="Bae_TB_1_1946"/>
@@ -2795,7 +2806,7 @@
           <choice xml:id="Bae_TB_1_1998">
             <abbr xml:id="Bae_TB_1_1999">u.</abbr>
             <expan xml:id="Bae_TB_1_2000">und</expan>
-          </choice> dies veranlasste die Gesamtdemission des Cabinets
+          </choice> dies veranlasste die Gesamtdemission des Cabinets 
           <app from="#Bae_MF_1_960" type="equal" xml:id="Bae_TB_1_2001">
             <rdg wit="Bae_MF_1" xml:id="Bae_TB_1_2002">Man wird vielleicht der Meinung sein, die Antwort sei nicht ablehnend, sondern lavierend gewesen – ich war eben bei allen diesen Konzeptionen auf die größte Vorsicht angewiesen. Einmal wollte ich unsere Gruppe nicht ins Unrecht setzen lassen, anderseits hatten wir so viele Elemente unter uns, welche damals die Tragweite der Sprachenverordnungen noch nicht annähernd überblickten und die, wenn wir uns sofort entschieden gegen die Regierung gewendet hätten, ausgesprungen wären. Mein Ziel war aber die ganze kleine Armee zusammenzuhalten und ihre Bedeutung durch klares Eingreifen zur rechten Zeit zu erhöhen. Ich glaube, daß dies in den schwierigen und heissen Tagen, die kamen, gelungen ist. Wie wir – unverbürgt – hörten, habe Badeni auf diese Erklärung hin immer noch Verhandlungen und Pläne bauen wollen, aber der Ministerrat war der Meinung, daß die geplante Majoritätsbildung als gescheitert anzusehen sei und dies veranlasste die Gesamtdemission des Kabinetts</rdg>
           </app>
@@ -3210,7 +3221,10 @@
           <app from="#Bae_MF_1_4211" type="equal" xml:id="Bae_TB_1_2293">
             <rdg wit="Bae_MF_1" xml:id="Bae_TB_1_2294">andren Hand dazu geschrieben: "es wird als wünschenswert erklärt, daß der verfassungstreue Großgrundbesitz beitritt". Wir drückten unser lebhaftes Erstaunen über den Vorgang aus und wendeten uns fragend an Badeni, der mit Abrahamovicz und den andern in erregter Weise polnisch sprach. Ich verstand so viel, daß er sie fragte ob diese Resolution schon veröffentlicht sei, was sie verneinten. Natürlich stand sie am andern Tage in der Zeitung. Wir behielten uns alle weiteren Entschließungen vor und entfernten uns. Die Sache war klar. Bald darauf wurde auch das Communiqué der böhmischen Feudalen bekannt, dem das des Čechenclubs folgte, </rdg>
           </app>
-          <anchor/><app from="#" type="missing"><rdg wit="Bae_MF_1">beide im selben Sinne.</rdg></app>
+          <anchor xml:id="Bae_TB_1_6137"/>
+          <app from="#" type="missing" xml:id="Bae_TB_1_6138">
+            <rdg wit="Bae_MF_1" xml:id="Bae_TB_1_6139">beide im selben Sinne.</rdg>
+          </app>
         </p>
         <p xml:id="Bae_TB_1_2309">
           <anchor xml:id="Bae_TB_1_2310"/>Am Nachmittag war 
@@ -3263,7 +3277,7 @@
         <addSpan spanTo="#Bae_TB_1_5689" type="insertion" xml:id="Bae_TB_1_2389"/>
         <p xml:id="Bae_TB_1_2390">
           <anchor xml:id="Bae_TB_1_2391"/>[handschriftlich:] Erklärung unserer Vereingigung vom 
-          <date when="1897-04-06" xml:id="Bae_TB_1_2392">6. April</date>.
+          <date when="1897-04-06" xml:id="Bae_TB_1_2392">6. April</date>. 
         </p>
         <p xml:id="Bae_TB_1_6122">z. 
           <placeName key="Wien" ref="https://www.geonames.org/2761369/vienna.html" xml:id="Bae_TB_1_2393">Wien</placeName>, 
@@ -4535,7 +4549,7 @@
           <date when="1897-05-07" xml:id="Bae_TB_1_3280">7. Mai 97</date>
         </p>
         <p xml:id="Bae_TB_1_3281">Abg. 
-          <persName key="DubskyGuido" xml:id="Bae_TB_1_3282">Graf Dubsky</persName> (
+          <persName key="DubskyGuido" xml:id="Bae_TB_1_3282">Graf Dubsky</persName> ( 
           <orgName key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X" xml:id="Bae_TB_1_3283">verfassungstreuer Großgrundbesitz</orgName>) gibt im eigenen und im Namen seiner engeren Gesinnungsgenossen folgende Erklärung ab: Wir haben die seinerzeit angekündigte Absicht der Regierung, Maßregeln zur Herstellung eines Modus vivendi zwischen den beiden Nationalitäten in 
           <placeName key="Boehmen" ref="https://www.geonames.org/3078198/cechy.html" xml:id="Bae_TB_1_3284">Böhmen</placeName> zu ergreifen, womit die Versicherung verbunden war, daß dies nur im Einvernehmen mit den Vertretern beider Nationalitäten geschehen würde, deßwegen mit besonderer Befriedigung entgegengenommen, weil die großen wirthschaftlichen und culturellen Aufgaben, die das 
           <orgName key="Reichsrat" ref="https://d-nb.info/gnd/35882-4" xml:id="Bae_TB_1_3285">Parlament</orgName> zu lösen hat, ein möglichst einträchtliches Zusammengehen dieser beiden Nationalitäten dringend gebieten würde. Wir haben ein solches Zusammengehen auch im Interesse der Stärkung der Position unserer Reichshälfte bei den 
@@ -4885,7 +4899,7 @@
             <abbr xml:id="Bae_TB_1_3454">u.</abbr>
             <expan xml:id="Bae_TB_1_3455">und</expan>
           </choice>
-          <persName key="StuergkhKarl" ref="https://d-nb.info/gnd/117677957" xml:id="Bae_TB_1_3456">Stürgkh</persName> nicht zuziehe. Dieses pädagogische Element ist seinerzeit in der "
+          <persName key="StuergkhKarl" ref="https://d-nb.info/gnd/117677957" xml:id="Bae_TB_1_3456">Stürgkh</persName> nicht zuziehe. Dieses pädagogische Element ist seinerzeit in der " 
           <orgName key="VereinigteDeutscheLinke" ref="https://d-nb.info/gnd/1279124679" xml:id="Bae_TB_1_3457">Vereinigten Linken</orgName>" ganz vernachlässigt worden. Weder 
           <persName key="HerbstEduard" ref="https://d-nb.info/gnd/116729074" xml:id="Bae_TB_1_3458">Herbst</persName>, noch 
           <persName key="PlenerErnst" ref="https://d-nb.info/gnd/116209550" xml:id="Bae_TB_1_3459">Plener</persName> noch irgend einer dieser Parteimandarine hat "Schule" gemacht, politische 
@@ -5278,7 +5292,7 @@
           </index> gewesen, allerdings sich vorsichtig im Hintergrunde haltend. Jetzt hielt er Tiraden über die Würde des 
           <orgName key="Reichsrat" ref="https://d-nb.info/gnd/35882-4" xml:id="Bae_TB_1_3766">Parlaments</orgName>, 
           <app from="#Bae_MF_1_1769" type="equal" xml:id="Bae_TB_1_3767">
-            <rdg wit="Bae_MF_1" xml:id="Bae_TB_1_3768">wurde ein solcher gefunden oder geschaffen. Es gab Sitzungen, die ganz und gar ausgefüllt waren mit namentlichen Abstimmungen, andere, in denen Lärm und Skandal aller Art stundenlang tobten. Oft konnte man gar nicht erfahren, um was es sich handelte. Ich kam einmal ins Haus und stieß gerade auf einen jungen deutschnationalen Abgeordneten aus Mähren, der das allgemeine Getöse durch Aufschlagen seines Pultbrettes zu würzen bemüht war. Auf meine Frage, was los sei, antwortete er mit einem fast unwilligen Ausdruck seines Gesichtes über die Störung – "ich weiß nicht"! Aber selbst die Führer der Linken, der sonst so vernünftige Pergelt und andere, konnten mir nicht immer sagen, um was es sich handle. Irgend eine Entscheidung des Präsidiums, irgend ein Zwischenruf, eine Kraftstelle in einer Rede – entfesselten Szenen, Wutausbrüche, die ansteckend wirkten, ohne daß der eigentliche Grund bekannt war. Es ist wohl unzweifelhaft, daß die Gruppe Schönerer diese Szenen systematisch herbeizuführen suchte, aber die nervöse Erregung war so groß, daß es gar nicht mehr notwendig war, das Feuer zu schüren. Schönerer konnte einmal mitten in einem furchtbaren Geschrei sagen: "ich mach gar nichts mehr, mein Weizen blüht!" Anfangs machte Steinwender Miene, die Sache nicht mitmachen zu wollen. Aus seiner Wählerschaft kamen ihm aber so unzweideutige Zeichen von Mißfallen, daß er mit ins Horn stieß. Wenn man aber weiß, wie er unter vier Augen sprach, waren seine Tiraden, die er dann notgedrungen im Plenum des Hauses machte, geradezu widerlich. Die Christlich-Sozialen wollten anfangs die Obstruktion offenbar contrecarieren, wurden aber eingeschüchtert und es war sehr interessant – wenn ein solcher Wettkampf diese Bezeichnung verdient – wie diese durch die Methode des Schreiens und maßlosen Schimpfens im Hause zu einer gewissen Macht gelangte Partei vor dem noch größeren Geschrei und dem noch maßloseren Geschimpfe die Segel streichen und sich ganz ruhig verhalten mußte. Der dicke, unbeschreiblich gemeine Gregorig, der im niederösterreichischen Landtag Alles durch seine Zwischenrufe terrorisiert hatte, machte nur einmal einen sofort von allen Seiten niedergeschrienen Versuch und saß seither ruhig seine Zigarre rauchend im Couloir wie ein Bierwirt vor der leeren Boutique. Viele viele Mitglieder der beiden deutschen Parteien schüttelten den Kopf und niemals ist die Frage öfter an mich gerichtet worden: "was soll da draus werden"? Aber das Contagium war da, sofort wieder wirksam, als irgendwo ein Spektakel losging. Ein Dringlichkeitsantrag reichte dem andern die Hand. Nicht eine neutrale Frage kam an die Oberfläche. Zank und offener Streit mit dem Präsidium war die Hauptsache. Es war als ob man von allen Seiten die Absicht gehabt hätte, die Situation zu verschärfen. Solang Kathrein präsidierte, hatte das Präsidium seine Autorität noch halbwegs aufrecht erhalten. Der Tiroler ließ sich zu nackten Gewaltstreichen doch nicht verleiten. Nach seiner Erkrankung als David Abrahamowicz  und Kramař die Zügel allein in der Hand hatten, brach die Anarchie herein. Besonders Kramař wirkte aufregend. Wie konnte es auch anders sein? Vor zwei Jahren war er mit Kaizl der Generalstabchef der čechischen Obstruktion gewesen, allerdings sich vorsichtig im Hintergrunde haltend. Jetzt hielt er Tiraden über die Würde des Parlaments,</rdg>
+            <rdg wit="Bae_MF_1" xml:id="Bae_TB_1_3768">wurde ein solcher gefunden oder geschaffen. Es gab Sitzungen, die ganz und gar ausgefüllt waren mit namentlichen Abstimmungen, andere, in denen Lärm und Skandal aller Art stundenlang tobten. Oft konnte man gar nicht erfahren, um was es sich handelte. Ich kam einmal ins Haus und stieß gerade auf einen jungen deutschnationalen Abgeordneten aus Mähren, der das allgemeine Getöse durch Aufschlagen seines Pultbrettes zu würzen bemüht war. Auf meine Frage, was los sei, antwortete er mit einem fast unwilligen Ausdruck seines Gesichtes über die Störung – "ich weiß nicht"! Aber selbst die Führer der Linken, der sonst so vernünftige Pergelt und andere, konnten mir nicht immer sagen, um was es sich handle. Irgend eine Entscheidung des Präsidiums, irgend ein Zwischenruf, eine Kraftstelle in einer Rede – entfesselten Szenen, Wutausbrüche, die ansteckend wirkten, ohne daß der eigentliche Grund bekannt war. Es ist wohl unzweifelhaft, daß die Gruppe Schönerer diese Szenen systematisch herbeizuführen suchte, aber die nervöse Erregung war so groß, daß es gar nicht mehr notwendig war, das Feuer zu schüren. Schönerer konnte einmal mitten in einem furchtbaren Geschrei sagen: "ich mach gar nichts mehr, mein Weizen blüht!" Anfangs machte Steinwender Miene, die Sache nicht mitmachen zu wollen. Aus seiner Wählerschaft kamen ihm aber so unzweideutige Zeichen von Mißfallen, daß er mit ins Horn stieß. Wenn man aber weiß, wie er unter vier Augen sprach, waren seine Tiraden, die er dann notgedrungen im Plenum des Hauses machte, geradezu widerlich. Die Christlich-Sozialen wollten anfangs die Obstruktion offenbar contrecarieren, wurden aber eingeschüchtert und es war sehr interessant – wenn ein solcher Wettkampf diese Bezeichnung verdient – wie diese durch die Methode des Schreiens und maßlosen Schimpfens im Hause zu einer gewissen Macht gelangte Partei vor dem noch größeren Geschrei und dem noch maßloseren Geschimpfe die Segel streichen und sich ganz ruhig verhalten mußte. Der dicke, unbeschreiblich gemeine Gregorig, der im niederösterreichischen Landtag Alles durch seine Zwischenrufe terrorisiert hatte, machte nur einmal einen sofort von allen Seiten niedergeschrienen Versuch und saß seither ruhig seine Zigarre rauchend im Couloir wie ein Bierwirt vor der leeren Boutique. Viele viele Mitglieder der beiden deutschen Parteien schüttelten den Kopf und niemals ist die Frage öfter an mich gerichtet worden: "was soll da draus werden"? Aber das Contagium war da, sofort wieder wirksam, als irgendwo ein Spektakel losging. Ein Dringlichkeitsantrag reichte dem andern die Hand. Nicht eine neutrale Frage kam an die Oberfläche. Zank und offener Streit mit dem Präsidium war die Hauptsache. Es war als ob man von allen Seiten die Absicht gehabt hätte, die Situation zu verschärfen. Solang Kathrein präsidierte, hatte das Präsidium seine Autorität noch halbwegs aufrecht erhalten. Der Tiroler ließ sich zu nackten Gewaltstreichen doch nicht verleiten. Nach seiner Erkrankung als David Abrahamowicz und Kramař die Zügel allein in der Hand hatten, brach die Anarchie herein. Besonders Kramař wirkte aufregend. Wie konnte es auch anders sein? Vor zwei Jahren war er mit Kaizl der Generalstabchef der čechischen Obstruktion gewesen, allerdings sich vorsichtig im Hintergrunde haltend. Jetzt hielt er Tiraden über die Würde des Parlaments,</rdg>
           </app>
           <anchor xml:id="Bae_TB_1_3769"/>den 
           <app from="#Bae_MF_1_1806" type="notEqual" xml:id="Bae_TB_1_3770">
@@ -5528,7 +5542,8 @@
           <choice xml:id="Bae_TB_1_3940">
             <abbr xml:id="Bae_TB_1_3941">u.</abbr>
             <expan xml:id="Bae_TB_1_3942">und</expan>
-          </choice> einer Schilderung der Verhältnisse gegenüber unserm höchsten Herrn gezogen sind, sind ein großes Hindernis <add place="across" xml:id="Bae_TB_1_3943">für die Entwicklung</add> unserer politischen Verhältnisse. Unsere Zeit mit ihren vielfachen Strömungen, die leitenden Menschen sowie die Parteien – von all dem kann niemand ein richtiges Bild erlangen, wenn ihm das alles nur von einer oder wenigen Personen vermittelt wird. Diese Personen müssten Genie's an Auffassung, Gedächtniss, Kunst der Wiedergabe sein, 
+          </choice> einer Schilderung der Verhältnisse gegenüber unserm höchsten Herrn gezogen sind, sind ein großes Hindernis 
+          <add place="across" xml:id="Bae_TB_1_3943">für die Entwicklung</add> unserer politischen Verhältnisse. Unsere Zeit mit ihren vielfachen Strömungen, die leitenden Menschen sowie die Parteien – von all dem kann niemand ein richtiges Bild erlangen, wenn ihm das alles nur von einer oder wenigen Personen vermittelt wird. Diese Personen müssten Genie's an Auffassung, Gedächtniss, Kunst der Wiedergabe sein, 
           <pb facs="#F_K-6_Bae_TB_1_117" n="58v" xml:id="Bae_TB_1_5749"/>
           <note type="editorial" xml:id="Bae_TB_1_5813">Diese Seite ist leer.</note>
           <pb facs="#F_K-6_Bae_TB_1_118" n="59r" xml:id="Bae_TB_1_3944"/> wenn sie ein halbwegs richtiges Bild von den Dingen entwerfen könnten, deren richtige Erkenntniss Voraussetzung einer richtigen Entscheidung ist. Ich sehe von einer einseitigen Färbung dabei ganz ab. Tritt diese dazu – 
@@ -5647,7 +5662,15 @@
         <p xml:id="Bae_TB_1_4024">
           <pb facs="#F_K-6_Bae_TB_1_121" n="60v" xml:id="Bae_TB_1_5751"/>
           <note type="editorial" xml:id="Bae_TB_1_5815">Diese Seite ist leer.</note>
-          <pb facs="#F_K-6_Bae_TB_1_122" n="61r" xml:id="Bae_TB_1_4025"/>Die Stimmung unter den Deutschen war in den Sommermonaten eine in Erbitterung steigende. Ursachen gab es allerdings genug. Die <app from="#Bae_MF_1_1907" type="equal"><rdg wit="Bae_MF_1">Die Hoffnungen jener, die erwarteten, der Sommer werde eine Beruhigung der Gemüter, Verhandlungen zwischen Deutschen und Čechen und dadurch eine mögliche Situation für den Herbst schaffen, sind vollständig enttäuscht worden. Die Regierung hat nach Schluß des Reichsrats nicht nur Fehler auf Fehler begangen, sondern auch einen festen Grund für eine Aenderung der Situation nicht gefunden. Ihr Fluch ist die Unkenntnis der Verhältnisse, ihre Schwäche, ihre Conivenz gegen die Čechen und ihr Mangel an Ansehen und Autorität. Wenn man die von der Regierung seit Schluß des Reichsrats ergriffenen Maßregeln überblickt, möchte man glauben, daß es ihr nur um die Herbeischaffung von Material für Dringlichkeitsanträge im Herbste zu tun gewesen wäre. Verbote von Versammlungen, Zeitungskonfiskationen und der kleine stets wirkungslose Krieg gegen Aeusserungen der Volksstimmung, füllten die Wochen nach dem Sessionsschluß, ohne daß auf der andern Seite in irgend einer Weise das Vertrauen geweckt worden wäre, als suche die Regierung einen ehrlichen Ausweg aus dem Labyrinth. Der Tag von Eger war die Krönung dieser geschäftigen, aber untätigen Regierungskunst und während selbst noch in den letzten Tagen der Reichsratssession viele deutsche Abgeordnete nicht unbedingt abgeneigt gewesen wären, mit Badeni selbst über eine Remedur zu verhandeln, ist jetzt nach Verlauf der drei Monate keine Rede mehr davon. Die Stimmung unter den Deutschen war in den Sommermonaten eine in Erbitterung steigende. Ursachen gab es allerdings genug. Die</rdg></app><anchor/>polizeilichen <app from="#" type="notEqual"><rdg wit="Bae_MF_1">politischen</rdg></app><anchor/>Missgriffe reizten allerorten die Bevölkerung, der ins Ungemessene gehende Uebermut der 
+          <pb facs="#F_K-6_Bae_TB_1_122" n="61r" xml:id="Bae_TB_1_4025"/>Die Stimmung unter den Deutschen war in den Sommermonaten eine in Erbitterung steigende. Ursachen gab es allerdings genug. Die 
+          <app from="#Bae_MF_1_1907" type="equal" xml:id="Bae_TB_1_6140">
+            <rdg wit="Bae_MF_1" xml:id="Bae_TB_1_6141">Die Hoffnungen jener, die erwarteten, der Sommer werde eine Beruhigung der Gemüter, Verhandlungen zwischen Deutschen und Čechen und dadurch eine mögliche Situation für den Herbst schaffen, sind vollständig enttäuscht worden. Die Regierung hat nach Schluß des Reichsrats nicht nur Fehler auf Fehler begangen, sondern auch einen festen Grund für eine Aenderung der Situation nicht gefunden. Ihr Fluch ist die Unkenntnis der Verhältnisse, ihre Schwäche, ihre Conivenz gegen die Čechen und ihr Mangel an Ansehen und Autorität. Wenn man die von der Regierung seit Schluß des Reichsrats ergriffenen Maßregeln überblickt, möchte man glauben, daß es ihr nur um die Herbeischaffung von Material für Dringlichkeitsanträge im Herbste zu tun gewesen wäre. Verbote von Versammlungen, Zeitungskonfiskationen und der kleine stets wirkungslose Krieg gegen Aeusserungen der Volksstimmung, füllten die Wochen nach dem Sessionsschluß, ohne daß auf der andern Seite in irgend einer Weise das Vertrauen geweckt worden wäre, als suche die Regierung einen ehrlichen Ausweg aus dem Labyrinth. Der Tag von Eger war die Krönung dieser geschäftigen, aber untätigen Regierungskunst und während selbst noch in den letzten Tagen der Reichsratssession viele deutsche Abgeordnete nicht unbedingt abgeneigt gewesen wären, mit Badeni selbst über eine Remedur zu verhandeln, ist jetzt nach Verlauf der drei Monate keine Rede mehr davon. Die Stimmung unter den Deutschen war in den Sommermonaten eine in Erbitterung steigende. Ursachen gab es allerdings genug. Die</rdg>
+          </app>
+          <anchor xml:id="Bae_TB_1_6142"/>polizeilichen 
+          <app from="#" type="notEqual" xml:id="Bae_TB_1_6143">
+            <rdg wit="Bae_MF_1" xml:id="Bae_TB_1_6144">politischen</rdg>
+          </app>
+          <anchor xml:id="Bae_TB_1_6145"/>Missgriffe reizten allerorten die Bevölkerung, der ins Ungemessene gehende Uebermut der 
           <orgName key="TschechenKlub" xml:id="Bae_TB_1_4026">Čechen</orgName> provocirte überall Skandale 
           <choice xml:id="Bae_TB_1_4027">
             <abbr xml:id="Bae_TB_1_4028">u.</abbr>
@@ -5672,7 +5695,7 @@
           <choice xml:id="Bae_TB_1_4043">
             <abbr xml:id="Bae_TB_1_4044">u.</abbr>
             <expan xml:id="Bae_TB_1_4045">und</expan>
-          </choice> nach diesem Zeit
+          </choice> nach diesem Zeit 
           <del rendition="#s" xml:id="Bae_TB_1_4046">punkt</del>
           <add place="across" xml:id="Bae_TB_1_4047">raum</add>, in einer Menge kleiner Thatsachen und Vorkommnisse konnte ich entnehmen, dass die Erbitterung und der Verzweiflungsstandpunkt: es möge kommen was da wolle – geradezu erschreckend 
           <del rendition="#s" xml:id="Bae_TB_1_4048">zunahm</del> zugenommen habe. Die "Führung" – wenn man das überhaupt mit diesem Namen bezeichnen kann – hat jetzt 
@@ -5762,7 +5785,7 @@
         <app from="#Bae_TB_1_4079" type="insertion" xml:id="Bae_TB_1_5913">
           <rdg xml:id="Bae_TB_1_5914">…</rdg>
         </app>
-        <p xml:id="Bae_TB_1_4103">Die von ihm angekündigte Erklärung blieb aber bis jetzt (
+        <p xml:id="Bae_TB_1_4103">Die von ihm angekündigte Erklärung blieb aber bis jetzt ( 
           <date when="1897-09-08" xml:id="Bae_TB_1_4104">8.9.</date>) aus 
           <choice xml:id="Bae_TB_1_4105">
             <abbr xml:id="Bae_TB_1_4106">u.</abbr>
@@ -6062,7 +6085,7 @@
             <expan xml:id="Bae_TB_1_4328">und</expan>
           </choice> dem Antikencabinet in 
           <placeName key="Wien" ref="https://www.geonames.org/2761369/vienna.html" xml:id="Bae_TB_1_4329">Wien</placeName>. Nach Tisch wurde 
-          <add place="across" xml:id="Bae_TB_1_4330">vor allem das Glöckchen des Eremiten geläutet aber</add> natürlich auch von Politik gesprochen, aber ganz ohne Plan. Nichtsdestoweniger war in allen Zeitungen von diesem Diner die Rede. Die "
+          <add place="across" xml:id="Bae_TB_1_4330">vor allem das Glöckchen des Eremiten geläutet aber</add> natürlich auch von Politik gesprochen, aber ganz ohne Plan. Nichtsdestoweniger war in allen Zeitungen von diesem Diner die Rede. Die " 
           <orgName key="Reichswehr" xml:id="Bae_TB_1_4331">Reichswehr</orgName>" erblickte in diesem Symposion den "Anfang des Anfangs" nämlich eines 
           <choice xml:id="Bae_TB_1_4332">
             <abbr xml:id="Bae_TB_1_4333">polit.</abbr>
@@ -6104,7 +6127,7 @@
         <addSpan spanTo="#Bae_TB_1_5695" type="insertion" xml:id="Bae_TB_1_4377"/>
         <p xml:id="Bae_TB_1_4379">Auf Grund dieser Entscheidung des k. k. Ober-Landesgerichtes in 
           <placeName key="Wien" ref="https://www.geonames.org/2761369/vienna.html" xml:id="Bae_TB_1_4380">Wien</placeName> wiederholen wir im Folgenden aus dem von der k. k. Staatsanwaltschaft 
-          <placeName key="Wien" ref="https://www.geonames.org/2761369/vienna.html" xml:id="Bae_TB_1_4381">Wien</placeName> mit Beschlag belegten Morgenblatte der "
+          <placeName key="Wien" ref="https://www.geonames.org/2761369/vienna.html" xml:id="Bae_TB_1_4381">Wien</placeName> mit Beschlag belegten Morgenblatte der " 
           <orgName key="NeueFreiePresse" ref="https://d-nb.info/gnd/7640546-1" xml:id="Bae_TB_1_4382">Neuen Freien Presse</orgName>" vom 
           <date when="1897-06-11" xml:id="Bae_TB_1_4383">11.</date> d. den Erlaß, den 
           <persName key="BadeniKasimir" ref="https://d-nb.info/gnd/118651625" xml:id="Bae_TB_1_4384">Minister-Präsident Graf Badeni</persName> am 
@@ -6773,7 +6796,7 @@
           <orgName key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X" xml:id="Bae_TB_1_4726">Großgrundbesitzes</orgName> nicht angehören. Ich constatire dies blos deßhalb, um dadurch festzustellen, daß das Vorgehen des 
           <orgName key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X" xml:id="Bae_TB_1_4727">Großgrundbesitzes</orgName> von der Zustimmung der fortschrittlichen Parteileitung überhaupt nicht abhängig ist. Beide Parteien sind unabhängig und selbstständig, unser Verhältniß ist nicht subordinirt, sondern coordinirt. 
         </p>
-        <p xml:id="Bae_TB_1_4728"> Einige Blätter sagen, daß die Publicirung des bekannten Communiqués im "
+        <p xml:id="Bae_TB_1_4728"> Einige Blätter sagen, daß die Publicirung des bekannten Communiqués im " 
           <orgName key="Fremdenblatt" ref="https://d-nb.info/gnd/1086227905" xml:id="Bae_TB_1_4729">Fremden-Blatt</orgName>" ein Beweis für das Kraftbewußtsein des 
           <persName key="BadeniKasimir" ref="https://d-nb.info/gnd/118651625" xml:id="Bae_TB_1_4730">Grafen Badeni</persName> ist – ich bekenne, daß ich aus dem Geständnisse einer Niederlage eher auf Ohnmacht geschlossen hätte. Gerade aber diese rathlose Ohnmacht, die den entschiedenen Gegnern unserer Verfassung den Muth verleiht, ganz offen ihre grundstürzenden Ideen auszusprechen, welche Ideen schon durch die starke Betonung allein geeignet sind, den inneren Verband und die äußere Machtstellung der Monarchie zu erschüttern, drängt uns heute mehr denn je, uns daran zu erinnern, daß wir uns verfassungstreu nennen. Im Hinblick auf die stolzen Traditionen unserer Partei, die nie Anderes verfolgte, als unter allen Umständen treu zum 
           <persName key="KaiserFranzJosef" ref="https://d-nb.info/gnd/118535013" xml:id="Bae_TB_1_4731">Kaiser</persName> und Reich zu stehen, fordere ich Sie auf, meine Herren, Ihre Anschauungen über die Tage rückhaltlos zum Ausdrucke zu bringen. (Allgemeiner Beifall.) 
@@ -7250,7 +7273,15 @@
         <p xml:id="Bae_TB_1_5131">
           <pb facs="#F_K-6_Bae_TB_1_157" n="80v" xml:id="Bae_TB_1_5762"/>
           <note type="editorial" xml:id="Bae_TB_1_5826">Diese Seite ist leer.</note>
-          <pb facs="#F_K-6_Bae_TB_1_158" n="81r" xml:id="Bae_TB_1_5132"/>Die primären, numerischen Prämissen kommen <app from="#Bae_MF_1_2186" type="equal"><rdg wit="Bae_MF_1">Auch haben sich die Čechen nicht auf der Höhe des Gedankens befunden. Sie verläugnen heute alles um den Preis nationaler Expansion. Bliebe die zweite Allianz mit den Klerikalen. Die Schwierigkeit liegt in den Alpenländern. Dort ist der Klerikalismus der große Gegensatz, um den sich seit Beginn des Verfassungslebens alles dreht. Nur eine große imminente nationale Gefahr könnte die beiden Teile nähern. Die Deutschen erblicken sie aber noch nicht klar genug. Die deutsche Majorität in Steiermark und Kärnten ist gegenüber den Slaven noch stark. Alles wird bei uns provinziell betrachtet. Gewiß ist, daß die lauwarme Vertretung deutscher Interessen in der Vergangenheit viel verschuldet hat. Man mag also von einem geeinigten kräftigen Auftreten der Sudetendeutschen zusammen mit den Alpendeutschen immerhin einen Erfolg erwarten, aber gerade wenn er eintreten wird, wenn es klar sein wird, daß man den Deutschen weder ihre nationale Existenz noch ihren berechtigten Einfluß auf die Geschicke der Monarchie nehmen kann (selbst wenn man wollte), wenn alles das durch den jetzigen Kampf zur Evidenz klar gestellt sein wird – dann bleiben dennoch bei der Regelung der Verhältnisse, bei der Herstellung normaler parlamentarischer Verhältnisse alle die oben von mir aufgestellten Prämissen aufrecht und wirksam. Immer wird es sich um die Auswahl von Allianzen handeln, um den Zusammenschluss mit Anderen. Vielleicht gewinnen die Deutschen die bevorstehende grosse Defensivschlacht mit den drei Fronten gegen die Slaven, Klerikalen und die Regierung – ich wünsche es ihnen gewiß von Herzen, – aber der Kampf in dieser Intensität kann nicht dauernd sein, ohne den Staat aufzulösen und der Friede wird ohne nationale oder klerikale Opfer nicht geschlossen werden. Vielleicht gelingt es durch den – Gott sei Dank – noch nicht kompromittierten Gedanken der "nationalen Autonomie", durch die Schaffung nationaler Gruppen, einen nationalen modus vivendi herzustellen, selbst um den Preis, den wir alten Oesterreicher jedenfalls hoch finden werden, daß innerhalb der nichtdeutschen Gruppen das Deutsche so gut wie ganz eliminiert werden wird. Aber es bleiben dann naturgemäß noch eine Menge Fragen übrig, die sich auf Dinge beziehen, welche nicht in diesen Gruppen abgeschlossen enthalten sind. Die verbindende Amtssprache, die Besetzung der höhern Stellen, die Verteilung der finanziellen Mittel und Vieles andere wird immer in einem Parlamente zur Entscheidung kommen, welches durch das allgemeine Stimmrecht beeinflußt, die freisinnigen Deutschen in der Minorität sehen wird. Die primären, numerischen Prämissen kommen</rdg></app><anchor/>aber unter <app from="#" type="notEqual"><rdg wit="Bae_MF_1">eben nicht unter</rdg></app><anchor/>allen Umständen zur Geltung. Nehmen wir an, die 
+          <pb facs="#F_K-6_Bae_TB_1_158" n="81r" xml:id="Bae_TB_1_5132"/>Die primären, numerischen Prämissen kommen 
+          <app from="#Bae_MF_1_2186" type="equal" xml:id="Bae_TB_1_6146">
+            <rdg wit="Bae_MF_1" xml:id="Bae_TB_1_6147">Auch haben sich die Čechen nicht auf der Höhe des Gedankens befunden. Sie verläugnen heute alles um den Preis nationaler Expansion. Bliebe die zweite Allianz mit den Klerikalen. Die Schwierigkeit liegt in den Alpenländern. Dort ist der Klerikalismus der große Gegensatz, um den sich seit Beginn des Verfassungslebens alles dreht. Nur eine große imminente nationale Gefahr könnte die beiden Teile nähern. Die Deutschen erblicken sie aber noch nicht klar genug. Die deutsche Majorität in Steiermark und Kärnten ist gegenüber den Slaven noch stark. Alles wird bei uns provinziell betrachtet. Gewiß ist, daß die lauwarme Vertretung deutscher Interessen in der Vergangenheit viel verschuldet hat. Man mag also von einem geeinigten kräftigen Auftreten der Sudetendeutschen zusammen mit den Alpendeutschen immerhin einen Erfolg erwarten, aber gerade wenn er eintreten wird, wenn es klar sein wird, daß man den Deutschen weder ihre nationale Existenz noch ihren berechtigten Einfluß auf die Geschicke der Monarchie nehmen kann (selbst wenn man wollte), wenn alles das durch den jetzigen Kampf zur Evidenz klar gestellt sein wird – dann bleiben dennoch bei der Regelung der Verhältnisse, bei der Herstellung normaler parlamentarischer Verhältnisse alle die oben von mir aufgestellten Prämissen aufrecht und wirksam. Immer wird es sich um die Auswahl von Allianzen handeln, um den Zusammenschluss mit Anderen. Vielleicht gewinnen die Deutschen die bevorstehende grosse Defensivschlacht mit den drei Fronten gegen die Slaven, Klerikalen und die Regierung – ich wünsche es ihnen gewiß von Herzen, – aber der Kampf in dieser Intensität kann nicht dauernd sein, ohne den Staat aufzulösen und der Friede wird ohne nationale oder klerikale Opfer nicht geschlossen werden. Vielleicht gelingt es durch den – Gott sei Dank – noch nicht kompromittierten Gedanken der "nationalen Autonomie", durch die Schaffung nationaler Gruppen, einen nationalen modus vivendi herzustellen, selbst um den Preis, den wir alten Oesterreicher jedenfalls hoch finden werden, daß innerhalb der nichtdeutschen Gruppen das Deutsche so gut wie ganz eliminiert werden wird. Aber es bleiben dann naturgemäß noch eine Menge Fragen übrig, die sich auf Dinge beziehen, welche nicht in diesen Gruppen abgeschlossen enthalten sind. Die verbindende Amtssprache, die Besetzung der höhern Stellen, die Verteilung der finanziellen Mittel und Vieles andere wird immer in einem Parlamente zur Entscheidung kommen, welches durch das allgemeine Stimmrecht beeinflußt, die freisinnigen Deutschen in der Minorität sehen wird. Die primären, numerischen Prämissen kommen</rdg>
+          </app>
+          <anchor xml:id="Bae_TB_1_6148"/>aber unter 
+          <app from="#" type="notEqual" xml:id="Bae_TB_1_6149">
+            <rdg wit="Bae_MF_1" xml:id="Bae_TB_1_6150">eben nicht unter</rdg>
+          </app>
+          <anchor xml:id="Bae_TB_1_6151"/>allen Umständen zur Geltung. Nehmen wir an, die 
           <index xml:id="Bae_TB_1_5133">
             <term key="Reichsrat" xml:id="Bae_TB_1_5134">Sprachenverordnung</term>
             <index xml:id="Bae_TB_1_5135">
@@ -7503,7 +7534,7 @@
               <term key="Ausgleichskonferenz" xml:id="Bae_TB_1_5344"/>
             </index>
           </index> vom 
-          <persName key="BadeniKasimir" ref="https://d-nb.info/gnd/118651625" xml:id="Bae_TB_1_5345">Minister-Präsidenten Grafen Badeni</persName> versendet. Diese Thatsache wird in einem Communiqué des "
+          <persName key="BadeniKasimir" ref="https://d-nb.info/gnd/118651625" xml:id="Bae_TB_1_5345">Minister-Präsidenten Grafen Badeni</persName> versendet. Diese Thatsache wird in einem Communiqué des " 
           <orgName key="Fremdenblatt" ref="https://d-nb.info/gnd/1086227905" xml:id="Bae_TB_1_5346">Fremden-Blatt</orgName>" mit Folgendem verzeichnet: 
         </p>
         <p xml:id="Bae_TB_1_5347"> Der Herr 
@@ -7782,7 +7813,8 @@
             <abbr xml:id="Bae_TB_1_5509">u.</abbr>
             <expan xml:id="Bae_TB_1_5510">und</expan>
           </choice> hauptsächlich 
-          <hi rendition="#ul" xml:id="Bae_TB_1_5511">durch</hi> <persName key="DumreicherArmand" ref="https://d-nb.info/gnd/116251093" xml:id="Bae_TB_1_5512">Dumreicher</persName> in die Tiefen der italienischen Kunstgeschichte einige wertvolle Einblicke erhielt. Diesmal sind es die beiden der Zeit 
+          <hi rendition="#ul" xml:id="Bae_TB_1_5511">durch</hi>
+          <persName key="DumreicherArmand" ref="https://d-nb.info/gnd/116251093" xml:id="Bae_TB_1_5512">Dumreicher</persName> in die Tiefen der italienischen Kunstgeschichte einige wertvolle Einblicke erhielt. Diesmal sind es die beiden der Zeit 
           <choice xml:id="Bae_TB_1_5513">
             <abbr xml:id="Bae_TB_1_5514">u.</abbr>
             <expan xml:id="Bae_TB_1_5515">und</expan>
@@ -8002,7 +8034,7 @@
             <choice xml:id="Bae_TB_1_6128">
               <abbr xml:id="Bae_TB_1_6129">Sptber</abbr>
               <expan xml:id="Bae_TB_1_6130">September</expan>
-            </choice> 1897
+            </choice> 1897 
           </date>
           <app from="#Bae_MF_1_2436" type="equal" xml:id="Bae_TB_1_5678">
             <rdg wit="Bae_MF_1" xml:id="Bae_TB_1_5679">Maße vollzieht sich bei uns der Lockerungsprozeß des Staates! Lünz, am 18. September 1897</rdg>
