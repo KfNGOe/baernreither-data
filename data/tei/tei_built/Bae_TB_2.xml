@@ -2156,7 +2156,8 @@
               <abbr xml:id="Bae_TB_2_1425">Abg.</abbr>
               <expan xml:id="Bae_TB_2_1426">Abgeordneter</expan>
             </choice> Dr. Bärnreither 
-          </persName> (<orgName key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X" xml:id="Bae_TB_2_1427">verfassungstreuer Großgrundbesitz</orgName>) erklärt, daß sich seit der Zeit, in welcher ein analoger Antrag, wie der jetzt in Verhandlung stehende, gestellt wurde, in der Sache selbst, insbesondere in Bezug auf die juristische Seite der Frage nichts geändert habe und daß daher die Stellung seiner Gesinnungsgenossen auch heute einen Antrag auf motivirte Tagesordnung, in welcher sie die Erlassung der 
+          </persName> (
+          <orgName key="VerfassungstreuerGrossgrundbesitz" ref="https://d-nb.info/gnd/2120665-X" xml:id="Bae_TB_2_1427">verfassungstreuer Großgrundbesitz</orgName>) erklärt, daß sich seit der Zeit, in welcher ein analoger Antrag, wie der jetzt in Verhandlung stehende, gestellt wurde, in der Sache selbst, insbesondere in Bezug auf die juristische Seite der Frage nichts geändert habe und daß daher die Stellung seiner Gesinnungsgenossen auch heute einen Antrag auf motivirte Tagesordnung, in welcher sie die Erlassung der 
           <index xml:id="Bae_TB_2_1428">
             <term key="Reichsrat" xml:id="Bae_TB_2_1429">Sprachenverordnungen</term>
             <index xml:id="Bae_TB_2_1430">
@@ -2674,7 +2675,15 @@
           </index>, da es sich um eine Regierungsvorlage handelte. 
         </p>
         <p xml:id="Bae_TB_2_1821">Die pièce de resistance im wahren Sinne des Wortes war bei dieser ersten Lesung die große Rede 
-          <persName key="LecherOtto" ref="https://d-nb.info/gnd/141657472" xml:id="Bae_TB_2_1822">Lechers</persName>. <app from="#Bae_MF_1_3153" type="equal"><rdg wit="Bae_MF_1">– daß man den Dingen derartig seinen Lauf ließ. An der ersten Lesung des Provisoriums beteiligten wir uns nicht. Bei der Abstimmung, wo es sich nur um den Ausschuss handelte, stimmten wir gar nicht, da die Meinungen im Klub über diese übrigens untergeordnete Frage sehr geteilt waren. Die Zuweisung selbst musste ja erfolgen nach der Geschäftsordnung, da es sich um eine Regierungsvorlage handelte. Die pièce de resistance im wahren Sinne des Wortes war bei dieser ersten Lesung die große Rede Lechers.</rdg></app><anchor/><app from="#" type="missing"><rdg wit="Bae_MF_1">der eine ganze Nacht durchaus sachlich über den Ausgleich sprach.</rdg></app><anchor/>Ihre eigentliche, zu wenig gewürdigte Bedeutung lag parlamentarisch darin, dass durch dieselbe die 
+          <persName key="LecherOtto" ref="https://d-nb.info/gnd/141657472" xml:id="Bae_TB_2_1822">Lechers</persName>. 
+          <app from="#Bae_MF_1_3153" type="equal" xml:id="Bae_TB_2_6582">
+            <rdg wit="Bae_MF_1" xml:id="Bae_TB_2_6583">– daß man den Dingen derartig seinen Lauf ließ. An der ersten Lesung des Provisoriums beteiligten wir uns nicht. Bei der Abstimmung, wo es sich nur um den Ausschuss handelte, stimmten wir gar nicht, da die Meinungen im Klub über diese übrigens untergeordnete Frage sehr geteilt waren. Die Zuweisung selbst musste ja erfolgen nach der Geschäftsordnung, da es sich um eine Regierungsvorlage handelte. Die pièce de resistance im wahren Sinne des Wortes war bei dieser ersten Lesung die große Rede Lechers.</rdg>
+          </app>
+          <anchor xml:id="Bae_TB_2_6584"/>
+          <app from="#" type="missing" xml:id="Bae_TB_2_6585">
+            <rdg wit="Bae_MF_1" xml:id="Bae_TB_2_6586">der eine ganze Nacht durchaus sachlich über den Ausgleich sprach.</rdg>
+          </app>
+          <anchor xml:id="Bae_TB_2_6587"/>Ihre eigentliche, zu wenig gewürdigte Bedeutung lag parlamentarisch darin, dass durch dieselbe die 
           <index xml:id="Bae_TB_2_1823">
             <term key="Reichsrat" xml:id="Bae_TB_2_1824">Obstruction</term>
             <index xml:id="Bae_TB_2_1825">
